@@ -144,10 +144,8 @@ export default function Blog() {
                     data-testid="button-read-featured"
                   >
                     <Link href={`/blog/${samplePosts[0].slug}`}>
-                      <a>
-                        Read Article
-                        <ArrowRight className="ml-2 h-4 w-4" />
-                      </a>
+                      Read Article
+                      <ArrowRight className="ml-2 h-4 w-4" />
                     </Link>
                   </Button>
                 </div>
@@ -199,10 +197,8 @@ export default function Blog() {
                     data-testid={`button-read-${post.id}`}
                   >
                     <Link href={`/blog/${post.slug}`}>
-                      <a>
-                        Read More
-                        <ArrowRight className="ml-2 h-4 w-4" />
-                      </a>
+                      Read More
+                      <ArrowRight className="ml-2 h-4 w-4" />
                     </Link>
                   </Button>
                 </CardFooter>

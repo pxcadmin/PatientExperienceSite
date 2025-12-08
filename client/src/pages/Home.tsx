@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { ArrowRight, CheckCircle2, Users, TrendingUp, Award, Clock, Star } from "lucide-react";
 import { Link } from "wouter";
+import { motion } from "framer-motion";
 
 export default function Home() {
   return (
@@ -9,7 +10,12 @@ export default function Home() {
       {/* Hero Section - BLACK background with cyan/violet text accents */}
       <section className="relative min-h-[85vh] flex items-center justify-center overflow-hidden bg-black">
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center">
-          <div className="space-y-8">
+          <motion.div 
+            className="space-y-8"
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, ease: "easeOut" }}
+          >
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-white">
               The Practice You <span className="text-[#B2EBF9]">Deserve</span> Is Waiting
             </h1>
@@ -39,11 +45,11 @@ export default function Home() {
                 data-testid="button-learn-system"
               >
                 <Link href="/services">
-                  <a>Learn About The Unified PX System</a>
+                  Learn About The Unified PX System
                 </Link>
               </Button>
             </div>
-          </div>
+          </motion.div>
         </div>
       </section>
 
@@ -265,10 +271,8 @@ export default function Home() {
               data-testid="button-learn-more-system"
             >
               <Link href="/services">
-                <a>
-                  Learn More About Our System
-                  <ArrowRight className="ml-2 h-5 w-5" />
-                </a>
+                Learn More About Our System
+                <ArrowRight className="ml-2 h-5 w-5" />
               </Link>
             </Button>
           </div>
@@ -342,10 +346,8 @@ export default function Home() {
             data-testid="button-book-final-cta"
           >
             <Link href="/contact">
-              <a>
-                Book Your Free Puzzle Pyramid Strategy Session Now
-                <ArrowRight className="ml-2 h-6 w-6" />
-              </a>
+              Book Your Free Puzzle Pyramid Strategy Session Now
+              <ArrowRight className="ml-2 h-6 w-6" />
             </Link>
           </Button>
         </div>

@@ -229,10 +229,8 @@ export default function About() {
               data-testid="button-book-session-about"
             >
               <Link href="/contact">
-                <a>
-                  Book Your Free Strategy Session
-                  <ArrowRight className="ml-2 h-5 w-5" />
-                </a>
+                Book Your Free Strategy Session
+                <ArrowRight className="ml-2 h-5 w-5" />
               </Link>
             </Button>
             <Button 
@@ -243,7 +241,7 @@ export default function About() {
               data-testid="button-learn-services"
             >
               <Link href="/services">
-                <a>Learn About Our Services</a>
+                Learn About Our Services
               </Link>
             </Button>
           </div>

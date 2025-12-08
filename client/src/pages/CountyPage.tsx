@@ -42,7 +42,7 @@ export default function CountyPage() {
           asChild
         >
           <Link href="/services">
-            <a>Back to Services</a>
+            Back to Services
           </Link>
         </Button>
       </div>
@@ -196,10 +196,8 @@ export default function CountyPage() {
               data-testid="button-contact-county"
             >
               <Link href="/contact">
-                <a>
-                  Book Your Free Strategy Session
-                  <ArrowRight className="ml-2 h-5 w-5" />
-                </a>
+                Book Your Free Strategy Session
+                <ArrowRight className="ml-2 h-5 w-5" />
               </Link>
             </Button>
             <Button 

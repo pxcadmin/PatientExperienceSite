@@ -61,10 +61,8 @@ export default function Services() {
             data-testid="button-contact-services"
           >
             <Link href="/contact">
-              <a>
-                Start Your Transformation
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </a>
+              Start Your Transformation
+              <ArrowRight className="ml-2 h-5 w-5" />
             </Link>
           </Button>
         </div>
@@ -297,7 +295,7 @@ export default function Services() {
               data-testid="button-book-session-services"
             >
               <Link href="/contact">
-                <a>Book Your Free Strategy Session</a>
+                Book Your Free Strategy Session
               </Link>
             </Button>
           </div>
@@ -320,10 +318,8 @@ export default function Services() {
             data-testid="button-get-started"
           >
             <Link href="/contact">
-              <a>
-                Get Started Today
-                <ArrowRight className="ml-2 h-6 w-6" />
-              </a>
+              Get Started Today
+              <ArrowRight className="ml-2 h-6 w-6" />
             </Link>
           </Button>
         </div>

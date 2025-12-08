@@ -26,45 +26,33 @@ export function Footer() {
             <h3 className="font-semibold mb-4 text-white">Quick Links</h3>
             <ul className="space-y-2">
               <li>
-                <Link href="/">
-                  <a className="text-sm text-[#AEA1EA] hover:text-[#B2EBF9] transition-colors" data-testid="footer-link-home">
-                    Home
-                  </a>
+                <Link href="/" className="text-sm text-[#AEA1EA] hover:text-[#B2EBF9] transition-colors" data-testid="footer-link-home">
+                  Home
                 </Link>
               </li>
               <li>
-                <Link href="/about">
-                  <a className="text-sm text-[#AEA1EA] hover:text-[#B2EBF9] transition-colors" data-testid="footer-link-about">
-                    About
-                  </a>
+                <Link href="/about" className="text-sm text-[#AEA1EA] hover:text-[#B2EBF9] transition-colors" data-testid="footer-link-about">
+                  About
                 </Link>
               </li>
               <li>
-                <Link href="/services">
-                  <a className="text-sm text-[#AEA1EA] hover:text-[#B2EBF9] transition-colors" data-testid="footer-link-services">
-                    Services
-                  </a>
+                <Link href="/services" className="text-sm text-[#AEA1EA] hover:text-[#B2EBF9] transition-colors" data-testid="footer-link-services">
+                  Services
                 </Link>
               </li>
               <li>
-                <Link href="/blog">
-                  <a className="text-sm text-[#AEA1EA] hover:text-[#B2EBF9] transition-colors" data-testid="footer-link-blog">
-                    Blog
-                  </a>
+                <Link href="/blog" className="text-sm text-[#AEA1EA] hover:text-[#B2EBF9] transition-colors" data-testid="footer-link-blog">
+                  Blog
                 </Link>
               </li>
               <li>
-                <Link href="/shop">
-                  <a className="text-sm text-[#AEA1EA] hover:text-[#B2EBF9] transition-colors" data-testid="footer-link-shop">
-                    The Puzzle Shop
-                  </a>
+                <Link href="/shop" className="text-sm text-[#AEA1EA] hover:text-[#B2EBF9] transition-colors" data-testid="footer-link-shop">
+                  The Puzzle Shop
                 </Link>
               </li>
               <li>
-                <Link href="/contact">
-                  <a className="text-sm text-[#AEA1EA] hover:text-[#B2EBF9] transition-colors" data-testid="footer-link-contact">
-                    Contact
-                  </a>
+                <Link href="/contact" className="text-sm text-[#AEA1EA] hover:text-[#B2EBF9] transition-colors" data-testid="footer-link-contact">
+                  Contact
                 </Link>
               </li>
             </ul>
