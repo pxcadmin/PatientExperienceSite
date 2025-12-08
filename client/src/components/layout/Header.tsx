@@ -61,7 +61,7 @@ export function Header() {
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center space-x-1">
+          <nav className="hidden md:flex items-center space-x-2">
             {navLinks.map((link) => {
               if (link.hasDropdown) {
                 return (
@@ -69,11 +69,12 @@ export function Header() {
                     <DropdownMenuTrigger asChild>
                       <Button
                         variant="ghost"
-                        className="text-white hover:text-[#B2EBF9] hover:bg-white/5"
+                        className="text-[#AEA1EA] hover:text-[#B2EBF9] hover:bg-white/5 text-xl font-bold"
+                        style={{ fontFamily: 'Nunito, sans-serif' }}
                         data-testid="button-services-menu"
                       >
                         {link.label}
-                        <ChevronDown className="ml-1 h-4 w-4" />
+                        <ChevronDown className="ml-1 h-5 w-5" />
                       </Button>
                     </DropdownMenuTrigger>
                     <DropdownMenuContent align="start" className="w-56 max-h-96 overflow-y-auto bg-black border-white/10">
@@ -115,7 +116,8 @@ export function Header() {
                 <Button
                   key={link.href}
                   variant="ghost"
-                  className={`text-white hover:text-[#B2EBF9] hover:bg-white/5 ${location === link.href ? "bg-white/10 text-[#B2EBF9]" : ""}`}
+                  className={`text-[#AEA1EA] hover:text-[#B2EBF9] hover:bg-white/5 text-xl font-bold ${location === link.href ? "bg-white/10 text-[#B2EBF9]" : ""}`}
+                  style={{ fontFamily: 'Nunito, sans-serif' }}
                   asChild
                   data-testid={`link-${link.label.toLowerCase().replace(/\s+/g, '-')}`}
                 >
@@ -130,7 +132,8 @@ export function Header() {
           {/* CTA Button */}
           <div className="hidden md:flex items-center space-x-2">
             <Button
-              className="bg-[#FB0000] hover:bg-[#FB0000] text-white transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]"
+              className="bg-[#FB0000] hover:bg-[#FB0000] text-white text-xl font-bold transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]"
+              style={{ fontFamily: 'Nunito, sans-serif' }}
               asChild
               data-testid="button-book-session"
             >
@@ -157,7 +160,8 @@ export function Header() {
               <Button
                 key={link.href}
                 variant="ghost"
-                className="w-full justify-start text-white hover:text-[#B2EBF9] hover:bg-white/5"
+                className="w-full justify-start text-[#AEA1EA] hover:text-[#B2EBF9] hover:bg-white/5 text-lg font-bold"
+                style={{ fontFamily: 'Nunito, sans-serif' }}
                 onClick={() => setMobileMenuOpen(false)}
                 asChild
                 data-testid={`mobile-link-${link.label.toLowerCase().replace(/\s+/g, '-')}`}
@@ -168,7 +172,8 @@ export function Header() {
               </Button>
             ))}
             <Button
-              className="w-full bg-[#FB0000] hover:bg-[#FB0000] text-white"
+              className="w-full bg-[#FB0000] hover:bg-[#FB0000] text-white text-lg font-bold"
+              style={{ fontFamily: 'Nunito, sans-serif' }}
               asChild
               data-testid="mobile-button-book-session"
             >
