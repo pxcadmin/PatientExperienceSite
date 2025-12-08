@@ -11,6 +11,14 @@ export default {
         sm: ".25rem", /* 4px */
       },
       colors: {
+        // PXC Brand Colors - Direct hex values
+        pxc: {
+          red: "#FB0000",
+          cyan: "#B2EBF9",
+          violet: "#AEA1EA",
+          black: "#000000",
+          white: "#FFFFFF",
+        },
         // Flat / base colors (regular buttons)
         background: "hsl(var(--background) / <alpha-value>)",
         foreground: "hsl(var(--foreground) / <alpha-value>)",

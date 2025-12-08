@@ -45,16 +45,21 @@ export default function Services() {
 
   return (
     <div className="flex flex-col">
-      {/* Hero Section */}
-      <section className="relative py-20 bg-gradient-to-br from-background via-background to-card">
+      {/* Hero Section - BLACK background */}
+      <section className="relative py-20 bg-black">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6">
-            The <span className="text-primary">Unified PX System™</span>
+          <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 text-white">
+            The <span className="text-[#B2EBF9]">Unified PX System</span>
           </h1>
-          <p className="text-xl text-muted-foreground mb-8 max-w-3xl mx-auto">
+          <p className="text-xl text-[#AEA1EA] mb-8 max-w-3xl mx-auto">
             A proprietary three-framework methodology that transforms practices from the inside out through a synergistic combination of AI-driven efficiency and human-centric leadership.
           </p>
-          <Button size="lg" asChild data-testid="button-contact-services">
+          <Button 
+            size="lg" 
+            className="bg-[#FB0000] hover:bg-[#FB0000] text-white transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]"
+            asChild 
+            data-testid="button-contact-services"
+          >
             <Link href="/contact">
               <a>
                 Start Your Transformation
@@ -65,15 +70,14 @@ export default function Services() {
         </div>
       </section>
 
-      {/* The Puzzle Pyramid */}
-      <section className="py-20 bg-card">
+      {/* The Puzzle Pyramid - WHITE background */}
+      <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <div className="text-5xl mb-4">🧩</div>
-            <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-              The <span className="text-primary">Puzzle Pyramid™</span>
+            <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-black">
+              The <span className="text-[#FB0000]">Puzzle Pyramid</span>
             </h2>
-            <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
               Our proprietary deployment methodology that ensures each piece fits perfectly into your practice's unique structure
             </p>
           </div>
@@ -114,25 +118,25 @@ export default function Services() {
                 ],
               },
             ].map((phase, i) => (
-              <Card key={i} className="hover-elevate">
+              <Card key={i} className="hover-elevate border-gray-200">
                 <CardHeader>
                   <div className="flex items-center space-x-3 mb-2">
-                    <div className="flex-shrink-0 w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
-                      <span className="text-primary font-bold text-xl">{i + 1}</span>
+                    <div className="flex-shrink-0 w-12 h-12 rounded-full bg-[#FB0000]/10 flex items-center justify-center">
+                      <span className="text-[#FB0000] font-bold text-xl">{i + 1}</span>
                     </div>
                     <div>
-                      <div className="text-sm font-bold text-primary">{phase.phase}</div>
-                      <CardTitle className="text-lg">{phase.title}</CardTitle>
+                      <div className="text-sm font-bold text-[#FB0000]">{phase.phase}</div>
+                      <CardTitle className="text-lg text-black">{phase.title}</CardTitle>
                     </div>
                   </div>
-                  <CardDescription>{phase.description}</CardDescription>
+                  <CardDescription className="text-gray-600">{phase.description}</CardDescription>
                 </CardHeader>
                 <CardContent>
                   <ul className="space-y-2">
                     {phase.features.map((feature, j) => (
                       <li key={j} className="flex items-start space-x-2 text-sm">
-                        <span className="text-primary mt-1">•</span>
-                        <span className="text-muted-foreground">{feature}</span>
+                        <span className="text-[#FB0000] mt-1">•</span>
+                        <span className="text-gray-600">{feature}</span>
                       </li>
                     ))}
                   </ul>
@@ -143,35 +147,34 @@ export default function Services() {
         </div>
       </section>
 
-      {/* The IMPACT Framework */}
-      <section className="py-20">
+      {/* The IMPACT Framework - BLACK background */}
+      <section className="py-20 bg-black">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <div className="text-5xl mb-4">⚙️</div>
-            <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-              The <span className="text-primary">IMPACT Framework™</span>
+            <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-white">
+              The <span className="text-[#B2EBF9]">IMPACT Framework</span>
             </h2>
-            <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+            <p className="text-lg text-[#AEA1EA] max-w-3xl mx-auto">
               Six pillars of lasting transformation that address every aspect of your practice
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {impactFramework.map((pillar, i) => (
-              <Card key={i} className="hover-elevate">
+              <Card key={i} className="hover-elevate bg-white/5 border-white/10">
                 <CardHeader>
                   <div className="flex items-start space-x-3">
-                    <div className="flex-shrink-0 w-14 h-14 rounded-lg bg-primary/10 flex items-center justify-center">
-                      <span className="text-primary font-bold text-2xl">{pillar.letter}</span>
+                    <div className="flex-shrink-0 w-14 h-14 rounded-lg bg-[#FB0000]/20 flex items-center justify-center">
+                      <span className="text-[#FB0000] font-bold text-2xl">{pillar.letter}</span>
                     </div>
                     <div className="flex-1 min-w-0">
-                      <pillar.icon className="h-6 w-6 text-primary mb-2" />
-                      <CardTitle className="text-lg leading-tight">{pillar.title}</CardTitle>
+                      <pillar.icon className="h-6 w-6 text-[#B2EBF9] mb-2" />
+                      <CardTitle className="text-lg leading-tight text-white">{pillar.title}</CardTitle>
                     </div>
                   </div>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-sm text-muted-foreground">{pillar.description}</p>
+                  <p className="text-sm text-[#AEA1EA]">{pillar.description}</p>
                 </CardContent>
               </Card>
             ))}
@@ -179,21 +182,20 @@ export default function Services() {
         </div>
       </section>
 
-      {/* The AI-Fueled PX Cycle */}
-      <section className="py-20 bg-card">
+      {/* The AI-Fueled PX Cycle - WHITE background */}
+      <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <div className="text-5xl mb-4">🔁</div>
-            <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-              The <span className="text-primary">AI-Fueled People Powered PX Cycle™</span>
+            <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-black">
+              The <span className="text-[#FB0000]">AI-Fueled People Powered PX Cycle</span>
             </h2>
-            <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
               The continuous improvement cycle that keeps progress alive and compounds over time
             </p>
           </div>
 
           <div className="max-w-4xl mx-auto">
-            <Card>
+            <Card className="border-gray-200">
               <CardContent className="pt-6">
                 <div className="space-y-6">
                   {[
@@ -202,24 +204,24 @@ export default function Services() {
                     { label: "EXCEL", desc: "Run Smarter - Use AI-streamlined workflows to reduce friction and boost satisfaction" },
                     { label: "IMPACT", desc: "Lead Change - Expand influence, track ROI, and scale what works" },
                   ].map((step, i) => (
-                    <div key={i} className="flex items-start space-x-4 pb-6 last:pb-0 border-b last:border-0">
-                      <div className="flex-shrink-0 w-12 h-12 rounded-full bg-accent/10 flex items-center justify-center">
-                        <span className="text-accent font-bold">{i + 1}</span>
+                    <div key={i} className="flex items-start space-x-4 pb-6 last:pb-0 border-b border-gray-200 last:border-0">
+                      <div className="flex-shrink-0 w-12 h-12 rounded-full bg-[#B2EBF9]/20 flex items-center justify-center">
+                        <span className="text-[#0075C4] font-bold">{i + 1}</span>
                       </div>
                       <div className="flex-1">
-                        <div className="font-bold text-foreground mb-1">{step.label}</div>
-                        <p className="text-sm text-muted-foreground">{step.desc}</p>
+                        <div className="font-bold text-black mb-1">{step.label}</div>
+                        <p className="text-sm text-gray-600">{step.desc}</p>
                       </div>
                       {i < 3 && (
-                        <div className="flex-shrink-0 text-2xl text-muted-foreground">→</div>
+                        <div className="flex-shrink-0 text-2xl text-gray-400">→</div>
                       )}
                     </div>
                   ))}
-                  <div className="bg-primary/5 border border-primary/20 rounded-lg p-6 text-center mt-8">
-                    <div className="text-xl font-bold text-primary mb-2">
-                      The Patient-Staff Powerhouse™
+                  <div className="bg-[#FB0000]/5 border border-[#FB0000]/20 rounded-lg p-6 text-center mt-8">
+                    <div className="text-xl font-bold text-[#FB0000] mb-2">
+                      The Patient-Staff Powerhouse
                     </div>
-                    <p className="text-sm text-muted-foreground">
+                    <p className="text-sm text-gray-600">
                       At the center of it all: thriving culture, loyal patients, and scalable operations. The cycle ensures improvements don't fade—they compound.
                     </p>
                   </div>
@@ -230,14 +232,14 @@ export default function Services() {
         </div>
       </section>
 
-      {/* Implementation Journey */}
-      <section className="py-20">
+      {/* Implementation Journey - BLACK background */}
+      <section className="py-20 bg-black">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-              Your <span className="text-primary">Restoration Journey</span>
+            <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-white">
+              Your <span className="text-[#B2EBF9]">Restoration Journey</span>
             </h2>
-            <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+            <p className="text-lg text-[#AEA1EA] max-w-3xl mx-auto">
               A proven, step-by-step process from chaos to clarity
             </p>
           </div>
@@ -248,17 +250,17 @@ export default function Services() {
               { step: "2", title: "Practice Diagnosis", desc: "Comprehensive assessment of patient journey, staff engagement, and workflows" },
               { step: "3", title: "Treatment Plan", desc: "Custom roadmap with prioritized actions and ROI projections" },
               { step: "4", title: "System Implementation", desc: "Deploy Unified PX System with ongoing assessment and adjustment" },
-              { step: "5", title: "Practice Playground™", desc: "Ongoing support, training, and community for sustainable excellence" },
+              { step: "5", title: "Practice Playground", desc: "Ongoing support, training, and community for sustainable excellence" },
             ].map((item, i) => (
-              <Card key={i} className="hover-elevate text-center">
+              <Card key={i} className="hover-elevate text-center bg-white/5 border-white/10">
                 <CardHeader>
-                  <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-4">
-                    <span className="text-3xl font-bold text-primary">{item.step}</span>
+                  <div className="w-16 h-16 rounded-full bg-[#FB0000]/20 flex items-center justify-center mx-auto mb-4">
+                    <span className="text-3xl font-bold text-[#FB0000]">{item.step}</span>
                   </div>
-                  <CardTitle className="text-lg">{item.title}</CardTitle>
+                  <CardTitle className="text-lg text-white">{item.title}</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-sm text-muted-foreground">{item.desc}</p>
+                  <p className="text-sm text-[#AEA1EA]">{item.desc}</p>
                 </CardContent>
               </Card>
             ))}
@@ -266,23 +268,34 @@ export default function Services() {
         </div>
       </section>
 
-      {/* Service Areas CTA */}
-      <section className="py-20 bg-card">
+      {/* Service Areas CTA - WHITE background */}
+      <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl sm:text-4xl font-bold mb-6">
-            Serving <span className="text-primary">Central & Southern Florida</span>
+          <h2 className="text-3xl sm:text-4xl font-bold mb-6 text-black">
+            Serving <span className="text-[#FB0000]">Central & Southern Florida</span>
           </h2>
-          <p className="text-lg text-muted-foreground mb-8 max-w-2xl mx-auto">
+          <p className="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">
             We proudly serve medical practices across all counties in Central and Southern Florida with location-specific expertise and support.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" asChild data-testid="button-view-locations">
+            <Button 
+              size="lg" 
+              className="bg-[#FB0000] hover:bg-[#FB0000] text-white transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]"
+              asChild 
+              data-testid="button-view-locations"
+            >
               <a href="#locations">
                 View Service Areas
                 <ArrowRight className="ml-2 h-5 w-5" />
               </a>
             </Button>
-            <Button size="lg" variant="outline" asChild data-testid="button-book-session-services">
+            <Button 
+              size="lg" 
+              variant="outline" 
+              className="border-[#FB0000] text-[#FB0000] hover:bg-[#FB0000]/10"
+              asChild 
+              data-testid="button-book-session-services"
+            >
               <Link href="/contact">
                 <a>Book Your Free Strategy Session</a>
               </Link>
@@ -291,16 +304,21 @@ export default function Services() {
         </div>
       </section>
 
-      {/* Final CTA */}
-      <section className="py-20">
+      {/* Final CTA - BLACK background */}
+      <section className="py-20 bg-black">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl sm:text-4xl font-bold mb-6">
-            Ready to Experience the <span className="text-primary">PXC Difference</span>?
+          <h2 className="text-3xl sm:text-4xl font-bold mb-6 text-white">
+            Ready to Experience the <span className="text-[#B2EBF9]">PXC Difference</span>?
           </h2>
-          <p className="text-lg text-muted-foreground mb-8 max-w-2xl mx-auto">
+          <p className="text-lg text-[#AEA1EA] mb-8 max-w-2xl mx-auto">
             Join the growing community of medical practices that have discovered sustainable growth, enhanced reputation, and profound fulfillment.
           </p>
-          <Button size="lg" className="text-lg px-10 py-7 h-auto" asChild data-testid="button-get-started">
+          <Button 
+            size="lg" 
+            className="text-lg px-10 py-7 h-auto bg-[#FB0000] hover:bg-[#FB0000] text-white transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]" 
+            asChild 
+            data-testid="button-get-started"
+          >
             <Link href="/contact">
               <a>
                 Get Started Today

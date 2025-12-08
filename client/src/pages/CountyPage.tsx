@@ -34,10 +34,13 @@ export default function CountyPage() {
 
   if (!county) {
     return (
-      <div className="flex flex-col items-center justify-center min-h-[60vh] px-4">
-        <h1 className="text-4xl font-bold mb-4">County Not Found</h1>
-        <p className="text-muted-foreground mb-8">The county you're looking for doesn't exist.</p>
-        <Button asChild>
+      <div className="flex flex-col items-center justify-center min-h-[60vh] px-4 bg-black">
+        <h1 className="text-4xl font-bold mb-4 text-white">County Not Found</h1>
+        <p className="text-[#AEA1EA] mb-8">The county you're looking for doesn't exist.</p>
+        <Button 
+          className="bg-[#FB0000] hover:bg-[#FB0000] text-white transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]"
+          asChild
+        >
           <Link href="/services">
             <a>Back to Services</a>
           </Link>
@@ -48,20 +51,25 @@ export default function CountyPage() {
 
   return (
     <div className="flex flex-col">
-      {/* Hero Section */}
-      <section className="relative min-h-[70vh] flex items-center justify-center overflow-hidden bg-gradient-to-br from-background via-background to-muted/20">
+      {/* Hero Section - BLACK background */}
+      <section className="relative min-h-[70vh] flex items-center justify-center overflow-hidden bg-black">
         <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center">
           <div className="flex items-center justify-center space-x-2 mb-4">
-            <MapPin className="h-6 w-6 text-primary" />
-            <span className="text-lg text-muted-foreground">{county.region}</span>
+            <MapPin className="h-6 w-6 text-[#FB0000]" />
+            <span className="text-lg text-[#AEA1EA]">{county.region}</span>
           </div>
-          <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6">
-            Transform Your <span className="text-[#00ebff]">{county.name}</span> Practice
+          <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 text-white">
+            Transform Your <span className="text-[#B2EBF9]">{county.name}</span> Practice
           </h1>
-          <p className="text-xl text-muted-foreground mb-8 max-w-3xl mx-auto">
+          <p className="text-xl text-[#AEA1EA] mb-8 max-w-3xl mx-auto">
             Serving medical practices in {county.name} with AI-powered patient experience solutions, proven leadership development, and sustainable growth frameworks.
           </p>
-          <Button size="lg" className="text-lg px-8 py-6 h-auto" asChild data-testid="button-book-county">
+          <Button 
+            size="lg" 
+            className="text-lg px-8 py-6 h-auto bg-[#FB0000] hover:bg-[#FB0000] text-white transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]" 
+            asChild 
+            data-testid="button-book-county"
+          >
             <a href="#book-session">
               Book Your Free Strategy Session
               <ArrowRight className="ml-2 h-5 w-5" />
@@ -70,57 +78,57 @@ export default function CountyPage() {
         </div>
       </section>
 
-      {/* County Stats */}
-      <section className="py-12 bg-card">
+      {/* County Stats - WHITE background */}
+      <section className="py-12 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-8">
-            <h2 className="text-2xl font-bold mb-2">
+            <h2 className="text-2xl font-bold mb-2 text-black">
               {county.name} Healthcare Market
             </h2>
-            <p className="text-muted-foreground">
+            <p className="text-gray-600">
               Serving the growing healthcare needs of {county.region}
             </p>
           </div>
           <div className="grid sm:grid-cols-3 gap-6">
-            <Card className="text-center hover-elevate">
+            <Card className="text-center hover-elevate border-gray-200">
               <CardHeader>
-                <Users className="h-12 w-12 mx-auto mb-2 text-primary" />
-                <CardTitle className="text-3xl">{county.population}</CardTitle>
+                <Users className="h-12 w-12 mx-auto mb-2 text-[#FB0000]" />
+                <CardTitle className="text-3xl text-black">{county.population}</CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-sm text-muted-foreground">Population Served</p>
+                <p className="text-sm text-gray-600">Population Served</p>
               </CardContent>
             </Card>
-            <Card className="text-center hover-elevate">
+            <Card className="text-center hover-elevate border-gray-200">
               <CardHeader>
-                <TrendingUp className="h-12 w-12 mx-auto mb-2 text-primary" />
-                <CardTitle className="text-3xl">{county.medicalPractices}</CardTitle>
+                <TrendingUp className="h-12 w-12 mx-auto mb-2 text-[#FB0000]" />
+                <CardTitle className="text-3xl text-black">{county.medicalPractices}</CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-sm text-muted-foreground">Medical Practices</p>
+                <p className="text-sm text-gray-600">Medical Practices</p>
               </CardContent>
             </Card>
-            <Card className="text-center hover-elevate">
+            <Card className="text-center hover-elevate border-gray-200">
               <CardHeader>
-                <MapPin className="h-12 w-12 mx-auto mb-2 text-primary" />
-                <CardTitle className="text-3xl">Local</CardTitle>
+                <MapPin className="h-12 w-12 mx-auto mb-2 text-[#FB0000]" />
+                <CardTitle className="text-3xl text-black">Local</CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-sm text-muted-foreground">Expert Support</p>
+                <p className="text-sm text-gray-600">Expert Support</p>
               </CardContent>
             </Card>
           </div>
         </div>
       </section>
 
-      {/* Services Offered */}
-      <section className="py-20">
+      {/* Services Offered - BLACK background */}
+      <section className="py-20 bg-black">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-              Services for <span className="text-primary">{county.name}</span> Practices
+            <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-white">
+              Services for <span className="text-[#B2EBF9]">{county.name}</span> Practices
             </h2>
-            <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+            <p className="text-lg text-[#AEA1EA] max-w-3xl mx-auto">
               Location-specific expertise tailored to your community's unique healthcare landscape
             </p>
           </div>
@@ -128,39 +136,39 @@ export default function CountyPage() {
           <div className="grid md:grid-cols-2 gap-8">
             {[
               {
-                title: "The Unified PX System™",
-                description: "Our complete three-framework methodology customized for {county.name} practices.",
-                features: ["Puzzle Pyramid™ Deployment", "IMPACT Framework™ Integration", "AI-Fueled PX Cycle™ Activation"],
+                title: "The Unified PX System",
+                description: `Our complete three-framework methodology customized for ${county.name} practices.`,
+                features: ["Puzzle Pyramid Deployment", "IMPACT Framework Integration", "AI-Fueled PX Cycle Activation"],
               },
               {
                 title: "Local Market Expertise",
-                description: "Deep understanding of {county.region} healthcare market dynamics and patient demographics.",
+                description: `Deep understanding of ${county.region} healthcare market dynamics and patient demographics.`,
                 features: ["Competitive landscape analysis", "Local referral network optimization", "Community engagement strategies"],
               },
               {
                 title: "Practice Transformation",
-                description: "Comprehensive assessment and implementation support for {county.name} medical practices.",
+                description: `Comprehensive assessment and implementation support for ${county.name} medical practices.`,
                 features: ["Staff engagement & retention", "Patient experience optimization", "Workflow automation"],
               },
               {
                 title: "Ongoing Support",
                 description: "Continuous guidance and community access for sustained excellence.",
-                features: ["Monthly coaching calls", "Practice Professionals Playground™", "24/7 resource access"],
+                features: ["Monthly coaching calls", "Practice Professionals Playground", "24/7 resource access"],
               },
             ].map((service, i) => (
-              <Card key={i} className="hover-elevate">
+              <Card key={i} className="hover-elevate bg-white/5 border-white/10">
                 <CardHeader>
-                  <CardTitle className="text-xl">{service.title.replace("{county.name}", county.name).replace("{county.region}", county.region)}</CardTitle>
-                  <p className="text-sm text-muted-foreground">
-                    {service.description.replace("{county.name}", county.name).replace("{county.region}", county.region)}
+                  <CardTitle className="text-xl text-[#B2EBF9]">{service.title}</CardTitle>
+                  <p className="text-sm text-[#AEA1EA]">
+                    {service.description}
                   </p>
                 </CardHeader>
                 <CardContent>
                   <ul className="space-y-2">
                     {service.features.map((feature, j) => (
                       <li key={j} className="flex items-start space-x-2 text-sm">
-                        <span className="text-primary mt-1">•</span>
-                        <span>{feature}</span>
+                        <span className="text-[#FB0000] mt-1">•</span>
+                        <span className="text-white">{feature}</span>
                       </li>
                     ))}
                   </ul>
@@ -171,17 +179,22 @@ export default function CountyPage() {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-br from-primary/10 via-accent/10 to-primary/10" id="book-session">
+      {/* CTA Section - BLACK background with red accents */}
+      <section className="py-20 bg-black border-t border-[#FB0000]/20" id="book-session">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl sm:text-4xl font-bold mb-6">
+          <h2 className="text-3xl sm:text-4xl font-bold mb-6 text-white">
             Ready to Transform Your {county.name} Practice?
           </h2>
-          <p className="text-lg text-muted-foreground mb-8 max-w-2xl mx-auto">
-            Join other successful practices in {county.region} that have discovered the power of The Unified PX System™.
+          <p className="text-lg text-[#AEA1EA] mb-8 max-w-2xl mx-auto">
+            Join other successful practices in {county.region} that have discovered the power of The Unified PX System.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" asChild data-testid="button-contact-county">
+            <Button 
+              size="lg" 
+              className="bg-[#FB0000] hover:bg-[#FB0000] text-white transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]"
+              asChild 
+              data-testid="button-contact-county"
+            >
               <Link href="/contact">
                 <a>
                   Book Your Free Strategy Session
@@ -189,7 +202,13 @@ export default function CountyPage() {
                 </a>
               </Link>
             </Button>
-            <Button size="lg" variant="outline" className="bg-background/50 backdrop-blur" asChild data-testid="button-call-county">
+            <Button 
+              size="lg" 
+              variant="outline" 
+              className="border-[#B2EBF9] text-[#B2EBF9] hover:bg-[#B2EBF9]/10" 
+              asChild 
+              data-testid="button-call-county"
+            >
               <a href="tel:+1234567890">
                 <Phone className="mr-2 h-5 w-5" />
                 Call Us Now

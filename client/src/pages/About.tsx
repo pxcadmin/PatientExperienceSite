@@ -16,71 +16,71 @@ export default function About() {
 
   return (
     <div className="flex flex-col">
-      {/* Hero Section */}
-      <section className="relative py-20 bg-gradient-to-br from-background via-background to-card">
+      {/* Hero Section - BLACK background */}
+      <section className="relative py-20 bg-black">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6">
-            Built by <span className="text-primary">Insiders</span>, Powered by <span className="text-accent">AI</span>
+          <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 text-white">
+            Built by <span className="text-[#B2EBF9]">Insiders</span>, Powered by <span className="text-[#AEA1EA]">AI</span>
           </h1>
-          <p className="text-xl text-muted-foreground mb-8 max-w-3xl mx-auto">
+          <p className="text-xl text-[#AEA1EA] mb-8 max-w-3xl mx-auto">
             PXC was born from two decades of direct experience within the demanding world of healthcare. We didn't just study the challenges—we lived them.
           </p>
         </div>
       </section>
 
-      {/* Origin Story */}
-      <section className="py-20 bg-card">
+      {/* Origin Story - WHITE background */}
+      <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl sm:text-4xl font-bold mb-4">
+            <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-black">
               Origin Story: From Front Lines to Future-Forward
             </h2>
           </div>
           
-          <div className="prose prose-lg max-w-none text-muted-foreground space-y-6">
+          <div className="prose prose-lg max-w-none text-gray-700 space-y-6">
             <p className="text-lg leading-relaxed">
-              <strong className="text-foreground">Patient eXperience Consulting (PXC)</strong> was born from two decades of direct experience within the demanding world of healthcare. Our founder, <strong className="text-foreground">Jennifer Radu</strong>, didn't just study the challenges; she lived them.
+              <strong className="text-black">Patient eXperience Consulting (PXC)</strong> was born from two decades of direct experience within the demanding world of healthcare. Our founder, <strong className="text-black">Jennifer Radu</strong>, didn't just study the challenges; she lived them.
             </p>
             <p className="text-lg leading-relaxed">
               Having navigated the complexities of medical practices firsthand, she understood the deep-seated frustrations: the relentless staff turnover, the disheartening dip in patient satisfaction, the administrative overwhelm that steals precious time from patient care, and the pervasive threat of burnout.
             </p>
             <p className="text-lg leading-relaxed">
-              This intimate understanding fueled a singular vision: <strong className="text-foreground">to transform these pain points into pathways for unparalleled success.</strong> PXC emerged as a beacon for practices seeking not just solutions, but a revolution in patient and staff experience, grounded in real-world insight and forward-thinking innovation.
+              This intimate understanding fueled a singular vision: <strong className="text-black">to transform these pain points into pathways for unparalleled success.</strong> PXC emerged as a beacon for practices seeking not just solutions, but a revolution in patient and staff experience, grounded in real-world insight and forward-thinking innovation.
             </p>
           </div>
         </div>
       </section>
 
-      {/* Core Purpose */}
-      <section className="py-20">
+      {/* Core Purpose - BLACK background */}
+      <section className="py-20 bg-black">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-3xl sm:text-4xl font-bold mb-6">
-                <span className="text-primary">Reclaiming Passion,</span> Redefining Practice
+              <h2 className="text-3xl sm:text-4xl font-bold mb-6 text-white">
+                <span className="text-[#B2EBF9]">Reclaiming Passion,</span> Redefining Practice
               </h2>
-              <div className="space-y-4 text-muted-foreground">
+              <div className="space-y-4 text-[#AEA1EA]">
                 <p className="text-lg">
-                  PXC exists to empower medical practice owners, managers, and decision-making physicians to <strong className="text-foreground">reclaim the passion</strong> that first drew them to healthcare.
+                  PXC exists to empower medical practice owners, managers, and decision-making physicians to <strong className="text-white">reclaim the passion</strong> that first drew them to healthcare.
                 </p>
                 <p className="text-lg">
                   Our purpose is to eradicate the cycle of inefficiency and dissatisfaction, replacing it with a thriving ecosystem where patients feel valued, staff feel supported, and leaders feel in control.
                 </p>
                 <p className="text-lg">
-                  We believe that exceptional patient care and a flourishing practice are not mutually exclusive; <strong className="text-foreground">they are intrinsically linked.</strong>
+                  We believe that exceptional patient care and a flourishing practice are not mutually exclusive; <strong className="text-white">they are intrinsically linked.</strong>
                 </p>
               </div>
             </div>
-            <Card className="bg-primary/5 border-primary/20">
+            <Card className="bg-[#FB0000]/10 border-[#FB0000]/30">
               <CardHeader>
-                <CardTitle className="text-2xl">Our Mission</CardTitle>
+                <CardTitle className="text-2xl text-white">Our Mission</CardTitle>
               </CardHeader>
-              <CardContent className="space-y-4 text-muted-foreground">
+              <CardContent className="space-y-4 text-[#AEA1EA]">
                 <p>
                   To empower healthcare practices to elevate their patient experience by delivering expert consulting services, focusing on analyzing and implementing best practices in patient care, ensuring a compassionate and seamless healthcare journey for every individual.
                 </p>
                 <p>
-                  We are dedicated to transforming overwhelmed and retention-challenged practices into <strong className="text-primary">thriving, patient and staff-centric powerhouses.</strong>
+                  We are dedicated to transforming overwhelmed and retention-challenged practices into <strong className="text-[#B2EBF9]">thriving, patient and staff-centric powerhouses.</strong>
                 </p>
               </CardContent>
             </Card>
@@ -88,47 +88,47 @@ export default function About() {
         </div>
       </section>
 
-      {/* Jennifer Radu */}
-      <section className="py-20 bg-card">
+      {/* Jennifer Radu - WHITE background */}
+      <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-              Meet <span className="text-primary">Jennifer Radu</span>
+            <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-black">
+              Meet <span className="text-[#FB0000]">Jennifer Radu</span>
             </h2>
-            <p className="text-lg text-muted-foreground">
+            <p className="text-lg text-gray-600">
               Visionary Founder with 20+ Years of Healthcare Experience
             </p>
           </div>
           
-          <Card>
+          <Card className="border-gray-200">
             <CardContent className="pt-6">
               <div className="space-y-6">
-                <p className="text-lg text-muted-foreground">
-                  Jennifer Radu is a healthcare insider turned AI-integration strategist with over <strong className="text-foreground">two decades of hands-on medical practice management experience.</strong>
+                <p className="text-lg text-gray-700">
+                  Jennifer Radu is a healthcare insider turned AI-integration strategist with over <strong className="text-black">two decades of hands-on medical practice management experience.</strong>
                 </p>
-                <div className="bg-accent/10 border-l-4 border-accent p-6 rounded-r-lg">
-                  <p className="text-lg italic text-foreground mb-4">
+                <div className="bg-[#B2EBF9]/10 border-l-4 border-[#B2EBF9] p-6 rounded-r-lg">
+                  <p className="text-lg italic text-black mb-4">
                     "I started PXC after watching brilliant doctors burn out, talented staff walk out, and clinics lose heart."
                   </p>
-                  <p className="text-muted-foreground">
+                  <p className="text-gray-700">
                     "With my 20+ years in medicine—the last decade spent rebuilding practices as a clinician and turnaround strategist—I've made it my mission to give practice owners the real roadmap they never got in medical school. You deserve more than tools. You deserve a partner, a proven system, and a transformation that lasts."
                   </p>
-                  <p className="text-sm text-muted-foreground mt-4">
+                  <p className="text-sm text-gray-500 mt-4">
                     — Jennifer Radu, Founder & CEO
                   </p>
                 </div>
                 <div className="grid sm:grid-cols-3 gap-4 pt-4">
-                  <div className="text-center p-4 bg-muted/50 rounded-lg">
-                    <div className="text-3xl font-bold text-primary mb-2">20+</div>
-                    <div className="text-sm text-muted-foreground">Years Experience</div>
+                  <div className="text-center p-4 bg-gray-50 rounded-lg">
+                    <div className="text-3xl font-bold text-[#FB0000] mb-2">20+</div>
+                    <div className="text-sm text-gray-600">Years Experience</div>
                   </div>
-                  <div className="text-center p-4 bg-muted/50 rounded-lg">
-                    <div className="text-3xl font-bold text-primary mb-2">200+</div>
-                    <div className="text-sm text-muted-foreground">Professionals Trained</div>
+                  <div className="text-center p-4 bg-gray-50 rounded-lg">
+                    <div className="text-3xl font-bold text-[#FB0000] mb-2">200+</div>
+                    <div className="text-sm text-gray-600">Professionals Trained</div>
                   </div>
-                  <div className="text-center p-4 bg-muted/50 rounded-lg">
-                    <div className="text-3xl font-bold text-primary mb-2">30+</div>
-                    <div className="text-sm text-muted-foreground">Practices Transformed</div>
+                  <div className="text-center p-4 bg-gray-50 rounded-lg">
+                    <div className="text-3xl font-bold text-[#FB0000] mb-2">30+</div>
+                    <div className="text-sm text-gray-600">Practices Transformed</div>
                   </div>
                 </div>
               </div>
@@ -137,27 +137,27 @@ export default function About() {
         </div>
       </section>
 
-      {/* Brand Values */}
-      <section className="py-20">
+      {/* Brand Values - BLACK background */}
+      <section className="py-20 bg-black">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-              Our Core <span className="text-primary">Values</span>
+            <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-white">
+              Our Core <span className="text-[#B2EBF9]">Values</span>
             </h2>
-            <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+            <p className="text-lg text-[#AEA1EA] max-w-3xl mx-auto">
               These principles guide every decision we make and every partnership we build
             </p>
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {brandValues.map((value, i) => (
-              <Card key={i} className="hover-elevate">
+              <Card key={i} className="hover-elevate bg-white/5 border-white/10">
                 <CardHeader>
-                  <value.icon className="h-12 w-12 text-primary mb-4" />
-                  <CardTitle>{value.title}</CardTitle>
+                  <value.icon className="h-12 w-12 text-[#FB0000] mb-4" />
+                  <CardTitle className="text-white">{value.title}</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-muted-foreground">{value.desc}</p>
+                  <p className="text-[#AEA1EA]">{value.desc}</p>
                 </CardContent>
               </Card>
             ))}
@@ -165,46 +165,46 @@ export default function About() {
         </div>
       </section>
 
-      {/* What Makes Us Different */}
-      <section className="py-20 bg-card">
+      {/* What Makes Us Different - WHITE background */}
+      <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl sm:text-4xl font-bold text-center mb-12">
-            The <span className="text-primary">PXC Edge</span>: AI-Fueled, People-Powered, Proven
+          <h2 className="text-3xl sm:text-4xl font-bold text-center mb-12 text-black">
+            The <span className="text-[#FB0000]">PXC Edge</span>: AI-Fueled, People-Powered, Proven
           </h2>
           
           <div className="space-y-6">
-            <Card>
+            <Card className="border-gray-200">
               <CardHeader>
-                <CardTitle>People-First, AI-Powered</CardTitle>
+                <CardTitle className="text-black">People-First, AI-Powered</CardTitle>
               </CardHeader>
-              <CardContent className="text-muted-foreground">
+              <CardContent className="text-gray-700">
                 We use AI not to replace human connection, but to free it—eliminating bottlenecks and giving staff more time to care.
               </CardContent>
             </Card>
 
-            <Card>
+            <Card className="border-gray-200">
               <CardHeader>
-                <CardTitle>Hands-On Transformation</CardTitle>
+                <CardTitle className="text-black">Hands-On Transformation</CardTitle>
               </CardHeader>
-              <CardContent className="text-muted-foreground">
+              <CardContent className="text-gray-700">
                 We don't hand you binders and disappear. We roll up our sleeves and implement alongside your team.
               </CardContent>
             </Card>
 
-            <Card>
+            <Card className="border-gray-200">
               <CardHeader>
-                <CardTitle>Rooted in Lived Experience</CardTitle>
+                <CardTitle className="text-black">Rooted in Lived Experience</CardTitle>
               </CardHeader>
-              <CardContent className="text-muted-foreground">
+              <CardContent className="text-gray-700">
                 Founded by Jennifer Radu, with over 20 years of hands-on medical practice management experience. We've lived the chaos firsthand—and we've built systems to replace it with clarity and growth.
               </CardContent>
             </Card>
 
-            <Card>
+            <Card className="border-gray-200">
               <CardHeader>
-                <CardTitle>Sustainable Excellence</CardTitle>
+                <CardTitle className="text-black">Sustainable Excellence</CardTitle>
               </CardHeader>
-              <CardContent className="text-muted-foreground">
+              <CardContent className="text-gray-700">
                 Our frameworks are designed to evolve with your practice, so improvements last. We build systems that run without you constantly managing them.
               </CardContent>
             </Card>
@@ -212,17 +212,22 @@ export default function About() {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="py-20">
+      {/* CTA Section - BLACK background */}
+      <section className="py-20 bg-black">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl sm:text-4xl font-bold mb-6">
+          <h2 className="text-3xl sm:text-4xl font-bold mb-6 text-white">
             Ready to Transform Your Practice?
           </h2>
-          <p className="text-lg text-muted-foreground mb-8 max-w-2xl mx-auto">
-            Join the growing community of medical practices that have discovered the power of The Unified PX System™.
+          <p className="text-lg text-[#AEA1EA] mb-8 max-w-2xl mx-auto">
+            Join the growing community of medical practices that have discovered the power of The Unified PX System.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" asChild data-testid="button-book-session-about">
+            <Button 
+              size="lg" 
+              className="bg-[#FB0000] hover:bg-[#FB0000] text-white transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]"
+              asChild 
+              data-testid="button-book-session-about"
+            >
               <Link href="/contact">
                 <a>
                   Book Your Free Strategy Session
@@ -230,7 +235,13 @@ export default function About() {
                 </a>
               </Link>
             </Button>
-            <Button size="lg" variant="outline" asChild data-testid="button-learn-services">
+            <Button 
+              size="lg" 
+              variant="outline" 
+              className="border-[#B2EBF9] text-[#B2EBF9] hover:bg-[#B2EBF9]/10"
+              asChild 
+              data-testid="button-learn-services"
+            >
               <Link href="/services">
                 <a>Learn About Our Services</a>
               </Link>

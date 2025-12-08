@@ -4,7 +4,6 @@ import { Badge } from "@/components/ui/badge";
 import { Calendar, ArrowRight, User } from "lucide-react";
 import { Link } from "wouter";
 
-// Sample blog posts for display
 const samplePosts = [
   {
     id: "1",
@@ -79,20 +78,20 @@ const categories = ["All", "Patient Experience", "Staff Management", "Leadership
 export default function Blog() {
   return (
     <div className="flex flex-col">
-      {/* Hero Section */}
-      <section className="relative py-20 bg-gradient-to-br from-background via-background to-card">
+      {/* Hero Section - BLACK background */}
+      <section className="relative py-20 bg-black">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6">
-            PXC <span className="text-primary">Insights</span>
+          <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 text-white">
+            PXC <span className="text-[#B2EBF9]">Insights</span>
           </h1>
-          <p className="text-xl text-muted-foreground mb-8 max-w-3xl mx-auto">
+          <p className="text-xl text-[#AEA1EA] mb-8 max-w-3xl mx-auto">
             Expert guidance on patient experience, practice management, and healthcare transformation from the team at Patient eXperience Consulting.
           </p>
         </div>
       </section>
 
-      {/* Category Filter */}
-      <section className="py-8 bg-card border-b">
+      {/* Category Filter - WHITE background */}
+      <section className="py-8 bg-white border-b border-gray-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-wrap gap-2 justify-center">
             {categories.map((category) => (
@@ -100,7 +99,10 @@ export default function Blog() {
                 key={category}
                 variant={category === "All" ? "default" : "outline"}
                 size="sm"
-                className="hover-elevate"
+                className={category === "All" 
+                  ? "bg-[#FB0000] hover:bg-[#FB0000] text-white" 
+                  : "border-gray-300 text-gray-700 hover:border-[#FB0000] hover:text-[#FB0000]"
+                }
                 data-testid={`button-category-${category.toLowerCase().replace(/\s+/g, '-')}`}
               >
                 {category}
@@ -110,23 +112,23 @@ export default function Blog() {
         </div>
       </section>
 
-      {/* Featured Post */}
+      {/* Featured Post - WHITE background */}
       {samplePosts.find(p => p.featured) && (
-        <section className="py-12">
+        <section className="py-12 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="mb-4">
-              <Badge variant="default" className="mb-2">Featured Article</Badge>
+              <Badge className="mb-2 bg-[#FB0000] text-white">Featured Article</Badge>
             </div>
-            <Card className="hover-elevate">
+            <Card className="hover-elevate border-gray-200">
               <div className="grid md:grid-cols-2 gap-6">
-                <div className="bg-muted/50 rounded-l-lg flex items-center justify-center p-12">
+                <div className="bg-gray-100 rounded-l-lg flex items-center justify-center p-12">
                   <div className="text-6xl">📊</div>
                 </div>
                 <div className="p-6 flex flex-col justify-center">
-                  <Badge className="w-fit mb-2">{samplePosts[0].category}</Badge>
-                  <h2 className="text-3xl font-bold mb-4">{samplePosts[0].title}</h2>
-                  <p className="text-muted-foreground mb-6">{samplePosts[0].excerpt}</p>
-                  <div className="flex items-center space-x-4 text-sm text-muted-foreground mb-6">
+                  <Badge className="w-fit mb-2 bg-[#B2EBF9] text-black">{samplePosts[0].category}</Badge>
+                  <h2 className="text-3xl font-bold mb-4 text-black">{samplePosts[0].title}</h2>
+                  <p className="text-gray-600 mb-6">{samplePosts[0].excerpt}</p>
+                  <div className="flex items-center space-x-4 text-sm text-gray-500 mb-6">
                     <div className="flex items-center space-x-1">
                       <User className="h-4 w-4" />
                       <span>{samplePosts[0].author}</span>
@@ -136,7 +138,11 @@ export default function Blog() {
                       <span>{samplePosts[0].publishedDate.toLocaleDateString()}</span>
                     </div>
                   </div>
-                  <Button asChild data-testid="button-read-featured">
+                  <Button 
+                    className="w-fit bg-[#FB0000] hover:bg-[#FB0000] text-white transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]"
+                    asChild 
+                    data-testid="button-read-featured"
+                  >
                     <Link href={`/blog/${samplePosts[0].slug}`}>
                       <a>
                         Read Article
@@ -151,14 +157,14 @@ export default function Blog() {
         </section>
       )}
 
-      {/* Blog Grid */}
-      <section className="py-12 pb-20">
+      {/* Blog Grid - BLACK background */}
+      <section className="py-12 pb-20 bg-black">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold mb-8">Latest Articles</h2>
+          <h2 className="text-3xl font-bold mb-8 text-white">Latest Articles</h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {samplePosts.filter(p => !p.featured).map((post) => (
-              <Card key={post.id} className="hover-elevate flex flex-col" data-testid={`card-post-${post.id}`}>
-                <div className="bg-muted/50 h-48 rounded-t-lg flex items-center justify-center">
+              <Card key={post.id} className="hover-elevate flex flex-col bg-white/5 border-white/10" data-testid={`card-post-${post.id}`}>
+                <div className="bg-white/10 h-48 rounded-t-lg flex items-center justify-center">
                   <div className="text-5xl">
                     {post.category === "Technology" && "💻"}
                     {post.category === "Patient Experience" && "😊"}
@@ -169,12 +175,12 @@ export default function Blog() {
                   </div>
                 </div>
                 <CardHeader>
-                  <Badge className="w-fit mb-2">{post.category}</Badge>
-                  <CardTitle className="line-clamp-2">{post.title}</CardTitle>
-                  <CardDescription className="line-clamp-3">{post.excerpt}</CardDescription>
+                  <Badge className="w-fit mb-2 bg-[#B2EBF9] text-black">{post.category}</Badge>
+                  <CardTitle className="line-clamp-2 text-white">{post.title}</CardTitle>
+                  <CardDescription className="line-clamp-3 text-[#AEA1EA]">{post.excerpt}</CardDescription>
                 </CardHeader>
                 <CardContent className="mt-auto">
-                  <div className="flex items-center space-x-4 text-sm text-muted-foreground">
+                  <div className="flex items-center space-x-4 text-sm text-[#AEA1EA]">
                     <div className="flex items-center space-x-1">
                       <User className="h-4 w-4" />
                       <span>{post.author}</span>
@@ -186,7 +192,12 @@ export default function Blog() {
                   </div>
                 </CardContent>
                 <CardFooter>
-                  <Button variant="outline" className="w-full" asChild data-testid={`button-read-${post.id}`}>
+                  <Button 
+                    variant="outline" 
+                    className="w-full border-[#B2EBF9] text-[#B2EBF9] hover:bg-[#B2EBF9]/10" 
+                    asChild 
+                    data-testid={`button-read-${post.id}`}
+                  >
                     <Link href={`/blog/${post.slug}`}>
                       <a>
                         Read More
@@ -201,23 +212,26 @@ export default function Blog() {
         </div>
       </section>
 
-      {/* Newsletter CTA */}
-      <section className="py-20 bg-card">
+      {/* Newsletter CTA - WHITE background */}
+      <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl sm:text-4xl font-bold mb-6">
-            Stay <span className="text-primary">Informed</span>
+          <h2 className="text-3xl sm:text-4xl font-bold mb-6 text-black">
+            Stay <span className="text-[#FB0000]">Informed</span>
           </h2>
-          <p className="text-lg text-muted-foreground mb-8 max-w-2xl mx-auto">
+          <p className="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">
             Get the latest insights on patient experience and practice transformation delivered to your inbox.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center max-w-md mx-auto">
             <input
               type="email"
               placeholder="Your email address"
-              className="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+              className="flex h-10 w-full rounded-md border border-gray-300 bg-white px-3 py-2 text-sm text-black placeholder:text-gray-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FB0000] focus-visible:ring-offset-2"
               data-testid="input-newsletter-email"
             />
-            <Button size="default" className="whitespace-nowrap" data-testid="button-subscribe">
+            <Button 
+              className="whitespace-nowrap bg-[#FB0000] hover:bg-[#FB0000] text-white transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]" 
+              data-testid="button-subscribe"
+            >
               Subscribe
             </Button>
           </div>

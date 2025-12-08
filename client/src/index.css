@@ -2,174 +2,186 @@
 @tailwind components;
 @tailwind utilities;
 
-/* PXC BRAND COLORS - Dark Mode Only Website */
+/* 
+  PXC BRAND COLORS - EXACT PALETTE
+  ================================
+  #FB0000 - Pure Red (ALL buttons, CTAs, glowing shapes)
+  #B2EBF9 - Light Cyan (text accent on black backgrounds)
+  #AEA1EA - Light Violet (text accent on black backgrounds)
+  #000000 - Pure Black (primary background)
+  #FFFFFF - White (secondary background, text on dark)
+  
+  BACKGROUND RULES:
+  - Black background: use cyan (#B2EBF9) and violet (#AEA1EA) text
+  - Blue background: use black and red text
+  - White background: use dark/black text
+  - RED = Always buttons/CTAs only
+*/
+
 :root {
   --button-outline: rgba(255,255,255, .10);
   --badge-outline: rgba(255,255,255, .05);
-
   --opaque-button-border-intensity: 9;
+  --elevate-1: rgba(255,255,255, .06);
+  --elevate-2: rgba(255,255,255, .12);
 
-  --elevate-1: rgba(255,255,255, .04);
-  --elevate-2: rgba(255,255,255, .09);
+  /* PXC Brand Colors in HSL format */
+  --pxc-red: 0 100% 49%;
+  --pxc-cyan: 195 85% 84%;
+  --pxc-violet: 260 58% 78%;
+  --pxc-black: 0 0% 0%;
+  --pxc-white: 0 0% 100%;
+  --pxc-blue-bg: 195 85% 84%;
 
-  /* Bright shiny black background */
-  --background: 0deg 0% 5.88%;
-  --foreground: 0deg 100% 50%;
+  /* Pure Black Background */
+  --background: 0 0% 0%;
+  /* White text on black - but we'll use cyan/violet accents */
+  --foreground: 0 0% 100%;
   
   /* Borders - subtle on dark */
-  --border: 280.92deg 100% 57.45%;
+  --border: 0 0% 20%;
   
-  /* Card backgrounds - slightly elevated from background */
-  --card: 0deg 0% 3.92%;
-  --card-foreground: 184deg 100% 50%;
-  --card-border: 0 0% 12%;
+  /* Card backgrounds - slightly elevated from pure black */
+  --card: 0 0% 6%;
+  --card-foreground: 0 0% 100%;
+  --card-border: 0 0% 15%;
   
-  /* Sidebar (not used but configured) */
-  --sidebar: 180 6.6667% 97.0588%;
-  --sidebar-foreground: 210 25% 7.8431%;
-  --sidebar-border: 205.0000 25.0000% 90.5882%;
-  --sidebar-primary: 203.8863 88.2845% 53.1373%;
+  /* Sidebar - dark theme */
+  --sidebar: 0 0% 4%;
+  --sidebar-foreground: 0 0% 100%;
+  --sidebar-border: 0 0% 15%;
+  --sidebar-primary: 0 100% 49%;
   --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 211.5789 51.3514% 92.7451%;
-  --sidebar-accent-foreground: 203.8863 88.2845% 53.1373%;
-  --sidebar-ring: 202.8169 89.1213% 53.1373%;
+  --sidebar-accent: 0 0% 10%;
+  --sidebar-accent-foreground: 195 85% 84%;
+  --sidebar-ring: 0 100% 49%;
   
   /* Popover */
-  --popover: 283.53deg 100% 80%;
-  --popover-foreground: 0deg 100% 50%;
-  --popover-border: 0 0% 15%;
+  --popover: 0 0% 5%;
+  --popover-foreground: 0 0% 100%;
+  --popover-border: 0 0% 20%;
   
-  /* Primary - Bold Red for CTAs */
-  --primary: 0deg 0% 0%;
-  --primary-foreground: 184deg 100% 50%;
+  /* Primary - Bold Red for ALL CTAs and Buttons */
+  --primary: 0 100% 49%;
+  --primary-foreground: 0 0% 100%;
   
-  /* Secondary - Light gray for secondary buttons */
-  --secondary: 184deg 100% 50%;
-  --secondary-foreground: 0deg 100% 50%;
+  /* Secondary - For secondary elements (not buttons) */
+  --secondary: 0 0% 15%;
+  --secondary-foreground: 0 0% 100%;
   
   /* Muted - Darker elements */
-  --muted: 184deg 100% 50%;
-  --muted-foreground: 282deg 89.29% 89.02%;
+  --muted: 0 0% 12%;
+  --muted-foreground: 0 0% 65%;
   
-  /* Accent - Blue accent color */
-  --accent: 288.32deg 94.96% 76.67%;
-  --accent-foreground: 184deg 100% 50%;
+  /* Accent - Cyan accent color */
+  --accent: 195 85% 84%;
+  --accent-foreground: 0 0% 0%;
   
-  /* Destructive - Red for errors */
-  --destructive: 0deg 100% 50%;
-  --destructive-foreground: 288.32deg 94.96% 76.67%;
+  /* Destructive - Red for errors (same as primary since red is brand) */
+  --destructive: 0 100% 49%;
+  --destructive-foreground: 0 0% 100%;
   
   /* Input fields */
-  --input: 280.39deg 100% 70%;
-  --ring: 184deg 100% 50%;
+  --input: 0 0% 15%;
+  --ring: 0 100% 49%;
   
   /* Charts - using brand colors */
-  --chart-1: 275.06deg 100% 50%;
-  --chart-2: 183.06deg 100% 50%;
-  --chart-3: 0deg 100% 48.04%;
-  --chart-4: 269.06deg 80% 84.31%;
-  --chart-5: 229.52deg 100% 55.1%;
+  --chart-1: 0 100% 49%;
+  --chart-2: 195 85% 84%;
+  --chart-3: 260 58% 78%;
+  --chart-4: 0 0% 50%;
+  --chart-5: 195 60% 60%;
 
+  /* Fonts */
   --font-sans: 'Open Sans', sans-serif;
   --font-serif: 'Nunito', sans-serif;
-  --font-mono: 'Oxanium', sans-serif;
-  --radius: 1.3rem;
-  --shadow-2xs: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00);
-  --shadow-xs: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00);
-  --shadow-sm: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00), 0px 1px 2px -1px hsl(202.8169 89.1213% 53.1373% / 0.00);
-  --shadow: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00), 0px 1px 2px -1px hsl(202.8169 89.1213% 53.1373% / 0.00);
-  --shadow-md: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00), 0px 2px 4px -1px hsl(202.8169 89.1213% 53.1373% / 0.00);
-  --shadow-lg: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00), 0px 4px 6px -1px hsl(202.8169 89.1213% 53.1373% / 0.00);
-  --shadow-xl: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00), 0px 8px 10px -1px hsl(202.8169 89.1213% 53.1373% / 0.00);
-  --shadow-2xl: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00);
+  --font-mono: 'Oxanium', monospace;
+  
+  --radius: 0.5rem;
+  
+  /* Shadows - subtle red glow for brand elements */
+  --shadow-2xs: 0px 1px 2px 0px rgba(0,0,0,0.3);
+  --shadow-xs: 0px 1px 3px 0px rgba(0,0,0,0.4);
+  --shadow-sm: 0px 2px 4px 0px rgba(0,0,0,0.4);
+  --shadow: 0px 4px 6px -1px rgba(0,0,0,0.5);
+  --shadow-md: 0px 6px 10px -2px rgba(0,0,0,0.5);
+  --shadow-lg: 0px 10px 15px -3px rgba(0,0,0,0.5);
+  --shadow-xl: 0px 20px 25px -5px rgba(0,0,0,0.5);
+  --shadow-2xl: 0px 25px 50px -12px rgba(0,0,0,0.6);
+  
+  /* Red glow for CTAs */
+  --glow-red: 0px 0px 20px rgba(251, 0, 0, 0.4);
+  --glow-red-intense: 0px 0px 30px rgba(251, 0, 0, 0.6);
+  
   --tracking-normal: 0em;
   --spacing: 0.25rem;
 
-  --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  --primary-border: hsl(0 100% 55%);
+  --secondary-border: hsl(0 0% 25%);
+  --muted-border: hsl(0 0% 20%);
+  --accent-border: hsl(195 85% 90%);
+  --destructive-border: hsl(0 100% 55%);
+  --sidebar-primary-border: hsl(0 100% 55%);
+  --sidebar-accent-border: hsl(0 0% 20%);
 }
 
 .dark {
-  /* Same as root - dark-only website */
+  /* Same as root - this is a dark-only website */
   --button-outline: rgba(255,255,255, .10);
   --badge-outline: rgba(255,255,255, .05);
   --opaque-button-border-intensity: 9;
-  --elevate-1: rgba(255,255,255, .04);
-  --elevate-2: rgba(255,255,255, .09);
+  --elevate-1: rgba(255,255,255, .06);
+  --elevate-2: rgba(255,255,255, .12);
+  
   --background: 0 0% 0%;
-  --foreground: 200 6.6667% 91.1765%;
-  --border: 210 5.2632% 14.9020%;
-  --card: 228 9.8039% 10%;
-  --card-foreground: 0 0% 85.0980%;
-  --card-border: 0 0% 12%;
-  --sidebar: 228 9.8039% 10%;
-  --sidebar-foreground: 0 0% 85.0980%;
-  --sidebar-border: 205.7143 15.7895% 26.0784%;
-  --sidebar-primary: 202.8169 89.1213% 53.1373%;
+  --foreground: 0 0% 100%;
+  --border: 0 0% 20%;
+  --card: 0 0% 6%;
+  --card-foreground: 0 0% 100%;
+  --card-border: 0 0% 15%;
+  --sidebar: 0 0% 4%;
+  --sidebar-foreground: 0 0% 100%;
+  --sidebar-border: 0 0% 15%;
+  --sidebar-primary: 0 100% 49%;
   --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 205.7143 70% 7.8431%;
-  --sidebar-accent-foreground: 203.7736 87.6033% 52.5490%;
-  --sidebar-ring: 202.8169 89.1213% 53.1373%;
-  --popover: 0 0% 0%;
-  --popover-foreground: 200 6.6667% 91.1765%;
-  --popover-border: 0 0% 15%;
-  --primary: 203.7736 87.6033% 52.5490%;
+  --sidebar-accent: 0 0% 10%;
+  --sidebar-accent-foreground: 195 85% 84%;
+  --sidebar-ring: 0 100% 49%;
+  --popover: 0 0% 5%;
+  --popover-foreground: 0 0% 100%;
+  --popover-border: 0 0% 20%;
+  --primary: 0 100% 49%;
   --primary-foreground: 0 0% 100%;
-  --secondary: 195.0000 15.3846% 94.9020%;
-  --secondary-foreground: 210 25% 7.8431%;
-  --muted: 0 0% 9.4118%;
-  --muted-foreground: 210 3.3898% 46.2745%;
-  --accent: 205.7143 70% 7.8431%;
-  --accent-foreground: 203.7736 87.6033% 52.5490%;
-  --destructive: 356.3033 90.5579% 54.3137%;
+  --secondary: 0 0% 15%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 0 0% 12%;
+  --muted-foreground: 0 0% 65%;
+  --accent: 195 85% 84%;
+  --accent-foreground: 0 0% 0%;
+  --destructive: 0 100% 49%;
   --destructive-foreground: 0 0% 100%;
-  --input: 207.6923 27.6596% 18.4314%;
-  --ring: 202.8169 89.1213% 53.1373%;
-  --chart-1: 203.8863 88.2845% 53.1373%;
-  --chart-2: 159.7826 100% 36.0784%;
-  --chart-3: 42.0290 92.8251% 56.2745%;
-  --chart-4: 147.1429 78.5047% 41.9608%;
-  --chart-5: 341.4894 75.2000% 50.9804%;
-  --shadow-2xs: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00);
-  --shadow-xs: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00);
-  --shadow-sm: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00), 0px 1px 2px -1px hsl(202.8169 89.1213% 53.1373% / 0.00);
-  --shadow: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00), 0px 1px 2px -1px hsl(202.8169 89.1213% 53.1373% / 0.00);
-  --shadow-md: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00), 0px 2px 4px -1px hsl(202.8169 89.1213% 53.1373% / 0.00);
-  --shadow-lg: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00), 0px 4px 6px -1px hsl(202.8169 89.1213% 53.1373% / 0.00);
-  --shadow-xl: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00), 0px 8px 10px -1px hsl(202.8169 89.1213% 53.1373% / 0.00);
-  --shadow-2xl: 0px 2px 0px 0px hsl(202.8169 89.1213% 53.1373% / 0.00);
-  --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --radius: 1.3rem;
+  --input: 0 0% 15%;
+  --ring: 0 100% 49%;
+  --chart-1: 0 100% 49%;
+  --chart-2: 195 85% 84%;
+  --chart-3: 260 58% 78%;
+  --chart-4: 0 0% 50%;
+  --chart-5: 195 60% 60%;
+  
+  --radius: 0.5rem;
   --spacing: 0.25rem;
-  --font-mono: Menlo, monospace;
-  --font-sans: Open Sans, sans-serif;
-  --font-serif: Georgia, serif;
+  --font-mono: 'Oxanium', monospace;
+  --font-sans: 'Open Sans', sans-serif;
+  --font-serif: 'Nunito', sans-serif;
   --tracking-normal: 0em;
+  
+  --primary-border: hsl(0 100% 55%);
+  --secondary-border: hsl(0 0% 25%);
+  --muted-border: hsl(0 0% 20%);
+  --accent-border: hsl(195 85% 90%);
+  --destructive-border: hsl(0 100% 55%);
+  --sidebar-primary-border: hsl(0 100% 55%);
+  --sidebar-accent-border: hsl(0 0% 20%);
 }
 
 @layer base {
@@ -179,6 +191,25 @@
 
   body {
     @apply font-sans antialiased bg-background text-foreground;
+  }
+  
+  /* Custom scrollbar for dark theme */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: hsl(0 0% 5%);
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: hsl(0 0% 25%);
+    border-radius: 4px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(0 0% 35%);
   }
 }
 
@@ -191,6 +222,66 @@
     content: attr(data-placeholder);
     color: hsl(var(--muted-foreground));
     pointer-events: none;
+  }
+
+  /* PXC Brand Text Colors */
+  .text-pxc-cyan {
+    color: #B2EBF9;
+  }
+  
+  .text-pxc-violet {
+    color: #AEA1EA;
+  }
+  
+  .text-pxc-red {
+    color: #FB0000;
+  }
+  
+  /* PXC Brand Background Colors */
+  .bg-pxc-black {
+    background-color: #000000;
+  }
+  
+  .bg-pxc-white {
+    background-color: #FFFFFF;
+  }
+  
+  .bg-pxc-blue {
+    background-color: #B2EBF9;
+  }
+  
+  .bg-pxc-red {
+    background-color: #FB0000;
+  }
+
+  /* Red CTA Button with Glow and Jump Effect */
+  .btn-pxc-red {
+    @apply bg-[#FB0000] text-white font-semibold px-6 py-3 rounded-md transition-all duration-200;
+    box-shadow: 0px 0px 15px rgba(251, 0, 0, 0.3);
+  }
+  
+  .btn-pxc-red:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0px 8px 25px rgba(251, 0, 0, 0.5);
+  }
+  
+  .btn-pxc-red:active {
+    transform: translateY(-2px) scale(1.01);
+  }
+
+  /* Red Glow Effect */
+  .glow-red {
+    box-shadow: 0px 0px 20px rgba(251, 0, 0, 0.4);
+  }
+  
+  .glow-red-intense {
+    box-shadow: 0px 0px 30px rgba(251, 0, 0, 0.6);
+  }
+  
+  /* Subtle red border glow */
+  .border-glow-red {
+    border: 1px solid rgba(251, 0, 0, 0.3);
+    box-shadow: 0px 0px 10px rgba(251, 0, 0, 0.2);
   }
 
   .no-default-hover-elevate {}

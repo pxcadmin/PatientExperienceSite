@@ -45,17 +45,17 @@ export function Header() {
   ];
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80">
+    <header className="sticky top-0 z-50 w-full border-b border-white/10 bg-black/95 backdrop-blur supports-[backdrop-filter]:bg-black/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 items-center justify-between">
           {/* Logo */}
           <Link href="/" data-testid="link-home">
             <div className="flex items-center space-x-2 hover-elevate rounded-md px-2 py-1 cursor-pointer">
               <div className="text-xl font-bold">
-                <span className="text-primary">PX</span>
-                <span className="text-foreground">C</span>
+                <span className="text-[#FB0000]">PX</span>
+                <span className="text-white">C</span>
               </div>
-              <div className="hidden sm:block text-xs text-muted-foreground">
+              <div className="hidden sm:block text-xs text-[#AEA1EA]">
                 Patient eXperience Consulting
               </div>
             </div>
@@ -70,38 +70,38 @@ export function Header() {
                     <DropdownMenuTrigger asChild>
                       <Button
                         variant="ghost"
-                        className="hover-elevate"
+                        className="text-white hover:text-[#B2EBF9] hover:bg-white/5"
                         data-testid="button-services-menu"
                       >
                         {link.label}
                         <ChevronDown className="ml-1 h-4 w-4" />
                       </Button>
                     </DropdownMenuTrigger>
-                    <DropdownMenuContent align="start" className="w-56 max-h-96 overflow-y-auto">
-                      <DropdownMenuItem asChild>
+                    <DropdownMenuContent align="start" className="w-56 max-h-96 overflow-y-auto bg-black border-white/10">
+                      <DropdownMenuItem asChild className="text-white hover:text-[#B2EBF9] hover:bg-white/5 focus:bg-white/5 focus:text-[#B2EBF9]">
                         <Link href="/services" data-testid="link-services-overview">
                           Services Overview
                         </Link>
                       </DropdownMenuItem>
                       <div className="px-2 py-1.5">
-                        <div className="text-xs font-semibold text-muted-foreground mb-1">
+                        <div className="text-xs font-semibold text-[#AEA1EA] mb-1">
                           Central Florida
                         </div>
                       </div>
                       {FLORIDA_COUNTIES.filter(c => c.region === "Central Florida").map((county) => (
-                        <DropdownMenuItem key={county.slug} asChild>
+                        <DropdownMenuItem key={county.slug} asChild className="text-white hover:text-[#B2EBF9] hover:bg-white/5 focus:bg-white/5 focus:text-[#B2EBF9]">
                           <Link href={`/services/${county.slug}`} data-testid={`link-county-${county.slug}`}>
                             {county.name}
                           </Link>
                         </DropdownMenuItem>
                       ))}
                       <div className="px-2 py-1.5 mt-2">
-                        <div className="text-xs font-semibold text-muted-foreground mb-1">
+                        <div className="text-xs font-semibold text-[#AEA1EA] mb-1">
                           Southern Florida
                         </div>
                       </div>
                       {FLORIDA_COUNTIES.filter(c => c.region === "Southern Florida").map((county) => (
-                        <DropdownMenuItem key={county.slug} asChild>
+                        <DropdownMenuItem key={county.slug} asChild className="text-white hover:text-[#B2EBF9] hover:bg-white/5 focus:bg-white/5 focus:text-[#B2EBF9]">
                           <Link href={`/services/${county.slug}`} data-testid={`link-county-${county.slug}`}>
                             {county.name}
                           </Link>
@@ -116,7 +116,7 @@ export function Header() {
                 <Button
                   key={link.href}
                   variant="ghost"
-                  className={`hover-elevate ${location === link.href ? "bg-muted" : ""}`}
+                  className={`text-white hover:text-[#B2EBF9] hover:bg-white/5 ${location === link.href ? "bg-white/10 text-[#B2EBF9]" : ""}`}
                   asChild
                   data-testid={`link-${link.label.toLowerCase().replace(/\s+/g, '-')}`}
                 >
@@ -131,8 +131,7 @@ export function Header() {
           {/* CTA Button */}
           <div className="hidden md:flex items-center space-x-2">
             <Button
-              variant="default"
-              size="default"
+              className="bg-[#FB0000] hover:bg-[#FB0000] text-white transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]"
               asChild
               data-testid="button-book-session"
             >
@@ -144,7 +143,7 @@ export function Header() {
 
           {/* Mobile Menu Button */}
           <button
-            className="md:hidden p-2 hover-elevate rounded-md"
+            className="md:hidden p-2 hover-elevate rounded-md text-white"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             data-testid="button-mobile-menu"
           >
@@ -154,12 +153,12 @@ export function Header() {
 
         {/* Mobile Menu */}
         {mobileMenuOpen && (
-          <div className="md:hidden py-4 space-y-2 border-t border-border mt-2">
+          <div className="md:hidden py-4 space-y-2 border-t border-white/10 mt-2">
             {navLinks.map((link) => (
               <Button
                 key={link.href}
                 variant="ghost"
-                className="w-full justify-start hover-elevate"
+                className="w-full justify-start text-white hover:text-[#B2EBF9] hover:bg-white/5"
                 onClick={() => setMobileMenuOpen(false)}
                 asChild
                 data-testid={`mobile-link-${link.label.toLowerCase().replace(/\s+/g, '-')}`}
@@ -170,8 +169,7 @@ export function Header() {
               </Button>
             ))}
             <Button
-              variant="default"
-              className="w-full"
+              className="w-full bg-[#FB0000] hover:bg-[#FB0000] text-white"
               asChild
               data-testid="mobile-button-book-session"
             >
