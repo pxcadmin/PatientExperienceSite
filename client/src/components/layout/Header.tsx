@@ -48,14 +48,14 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-white/10 bg-black/95 backdrop-blur supports-[backdrop-filter]:bg-black/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex h-16 items-center justify-between">
+        <div className="flex h-28 items-center justify-between">
           {/* Logo */}
           <Link href="/" data-testid="link-home">
             <div className="flex items-center hover-elevate rounded-md cursor-pointer">
               <img 
                 src={logoImage} 
                 alt="Patient Experience Consulting - From Patients to Profits" 
-                className="h-12 w-auto"
+                className="h-24 w-auto"
               />
             </div>
           </Link>
