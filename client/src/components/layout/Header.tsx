@@ -48,9 +48,9 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-white/10 bg-black/95 backdrop-blur supports-[backdrop-filter]:bg-black/80">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex h-52 items-center justify-between">
-          {/* Logo */}
-          <Link href="/" data-testid="link-home">
+        <div className="flex h-52 items-center">
+          {/* Logo - Left */}
+          <Link href="/" data-testid="link-home" className="mr-8">
             <div className="flex items-center hover-elevate rounded-md cursor-pointer">
               <img 
                 src={logoImage} 
@@ -60,8 +60,11 @@ export function Header() {
             </div>
           </Link>
 
-          {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center space-x-2">
+          {/* Spacer */}
+          <div className="flex-1" />
+
+          {/* Desktop Navigation - Center */}
+          <nav className="hidden md:flex items-center space-x-4">
             {navLinks.map((link) => {
               if (link.hasDropdown) {
                 return (
@@ -129,8 +132,11 @@ export function Header() {
             })}
           </nav>
 
-          {/* CTA Button */}
-          <div className="hidden md:flex items-center space-x-2">
+          {/* Spacer */}
+          <div className="flex-1" />
+
+          {/* CTA Button - Right */}
+          <div className="hidden md:flex items-center ml-8">
             <Button
               className="bg-[#FB0000] hover:bg-[#FB0000] text-white text-xl font-bold transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]"
               style={{ fontFamily: 'Nunito, sans-serif' }}
