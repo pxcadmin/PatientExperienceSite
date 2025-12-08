@@ -1,5 +1,6 @@
 import { Link } from "wouter";
 import { Mail, Phone, MapPin } from "lucide-react";
+import logoImage from "@assets/3D_LOGO_1765187876831.png";
 
 export function Footer() {
   return (
@@ -8,10 +9,11 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
           {/* Company Info */}
           <div className="space-y-4">
-            <div className="text-xl font-bold">
-              <span className="text-[#FB0000]">PX</span>
-              <span className="text-white">C</span>
-            </div>
+            <img 
+              src={logoImage} 
+              alt="Patient Experience Consulting" 
+              className="h-16 w-auto"
+            />
             <p className="text-sm text-[#AEA1EA]">
               Transforming medical practices through AI-powered patient experience, proven leadership systems, and scalable growth frameworks.
             </p>

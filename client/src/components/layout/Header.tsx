@@ -8,6 +8,7 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
+import logoImage from "@assets/3D_LOGO_1765187876831.png";
 
 const FLORIDA_COUNTIES = [
   // Central Florida
@@ -50,14 +51,12 @@ export function Header() {
         <div className="flex h-16 items-center justify-between">
           {/* Logo */}
           <Link href="/" data-testid="link-home">
-            <div className="flex items-center space-x-2 hover-elevate rounded-md px-2 py-1 cursor-pointer">
-              <div className="text-xl font-bold">
-                <span className="text-[#FB0000]">PX</span>
-                <span className="text-white">C</span>
-              </div>
-              <div className="hidden sm:block text-xs text-[#AEA1EA]">
-                Patient eXperience Consulting
-              </div>
+            <div className="flex items-center hover-elevate rounded-md cursor-pointer">
+              <img 
+                src={logoImage} 
+                alt="Patient Experience Consulting - From Patients to Profits" 
+                className="h-12 w-auto"
+              />
             </div>
           </Link>
 
