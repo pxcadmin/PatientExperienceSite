@@ -52,7 +52,6 @@ export default function Home() {
           </motion.div>
         </div>
       </section>
-
       {/* Defining Moment Section - WHITE background with dark text */}
       <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -75,7 +74,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Universal Truth Section - BLACK background */}
       <section className="py-20 bg-black">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -114,7 +112,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Transformation Metrics - WHITE background */}
       <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -185,14 +182,13 @@ export default function Home() {
                 <CardContent className="pt-6">
                   <item.icon className="h-12 w-12 mx-auto mb-4 text-[#FB0000]" />
                   <div className="text-xl font-bold text-black mb-2">{item.label}</div>
-                  <div className="text-sm text-gray-600">{item.desc}</div>
+                  <div className="text-sm text-[#2aa2c9]">{item.desc}</div>
                 </CardContent>
               </Card>
             ))}
           </div>
         </div>
       </section>
-
       {/* The Unified PX System Overview - BLACK background */}
       <section className="py-20 bg-black">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -278,7 +274,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Final CTA Section - BLACK background with red accent elements */}
       <section className="py-20 bg-black border-t border-[#FB0000]/20" id="book-session">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
