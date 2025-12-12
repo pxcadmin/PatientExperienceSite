@@ -181,7 +181,7 @@ export default function Home() {
               <Card key={i} className="text-center hover-elevate border-gray-200">
                 <CardContent className="pt-6">
                   <item.icon className="h-12 w-12 mx-auto mb-4 text-[#FB0000]" />
-                  <div className="text-xl font-bold text-black mb-2">{item.label}</div>
+                  <div className="text-xl mb-2 text-[#00eaff] font-bold">{item.label}</div>
                   <div className="text-sm text-[#2aa2c9]">{item.desc}</div>
                 </CardContent>
               </Card>
