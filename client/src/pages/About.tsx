@@ -183,7 +183,7 @@ export default function About() {
                   <div className="text-3xl font-bold text-[#FB0000] mb-2">20+</div>
                   <div className="text-sm text-gray-600">Years Experience</div>
                 </div>
-                <div className="text-center p-4 bg-gray-50 rounded-lg border border-gray-200">
+                <div className="text-center p-4 rounded-lg border border-gray-200 bg-[#000000]">
                   <div className="text-3xl font-bold text-[#FB0000] mb-2">200+</div>
                   <div className="text-sm text-gray-600">Professionals Trained</div>
                 </div>
