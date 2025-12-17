@@ -33,7 +33,7 @@ export default function About() {
             People First. AI Empowered. Results That Sustain.
           </p>
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 text-white">
-            Built by <span className="text-[#B2EBF9]">Insiders</span>, Powered by <span className="text-[#FB0000]">Transformation</span>
+            Built by <span className="text-[#47d8ff]">Insiders</span>, Powered by <span className="text-[#FB0000]">Transformation</span>
           </h1>
           <p className="text-xl text-[#AEA1EA] mb-8 max-w-3xl mx-auto">
             We guide overwhelmed practice owners from burnout and breakdown to people-first, high-performing practices where staff stay, patients return, and the business runs without you.
