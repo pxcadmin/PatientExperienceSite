@@ -99,7 +99,7 @@ export default function About() {
                   Our purpose is to eradicate the cycle of inefficiency and dissatisfaction, replacing it with a thriving ecosystem where patients feel valued, staff feel supported, and leaders feel in control.
                 </p>
                 <p className="text-lg">
-                  We believe that exceptional patient care and a flourishing practice are not mutually exclusive; <strong className="text-white">they are intrinsically linked.</strong>
+                  We believe that exceptional patient care and a flourishing practice are not mutually exclusive; <strong className="text-[#47d8ff]">they are intrinsically linked.</strong>
                 </p>
               </div>
             </div>
