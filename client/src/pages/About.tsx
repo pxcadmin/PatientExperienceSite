@@ -160,7 +160,7 @@ export default function About() {
             {/* Right Column - Content */}
             <div>
               <Card className="border-gray-200 mb-6">
-                <CardContent className="p-6 pt-6 font-medium text-[#ffffff]">
+                <CardContent className="p-6 pt-6 font-medium text-[#000000]">
                   <div className="space-y-6">
                     <p className="text-lg text-[#d985ff] bg-[#ff0000bf]">
                       Jennifer Radu is a healthcare insider turned AI-integration strategist with over <strong className="text-black">two decades of hands-on medical practice management experience.</strong>
