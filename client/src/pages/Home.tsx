@@ -352,13 +352,13 @@ export default function Home() {
 
           <div className="grid md:grid-cols-2 gap-8">
             {/* Right Fit */}
-            <Card className="bg-white/5 border-[#B2EBF9]/30 border-2">
+            <Card className="bg-white/5 border-[#47d8ff]/30 border-2">
               <CardHeader>
                 <div className="flex items-center space-x-3">
-                  <div className="w-12 h-12 rounded-full bg-[#B2EBF9]/20 flex items-center justify-center">
-                    <Check className="h-6 w-6 text-[#B2EBF9]" />
+                  <div className="w-12 h-12 rounded-full bg-[#47d8ff]/20 flex items-center justify-center">
+                    <Check className="h-6 w-6 text-[#47d8ff]" />
                   </div>
-                  <CardTitle className="text-[#B2EBF9]">You're a Perfect Fit If...</CardTitle>
+                  <CardTitle className="text-[#47d8ff]">You're a Perfect Fit If...</CardTitle>
                 </div>
               </CardHeader>
               <CardContent className="space-y-4">
@@ -372,7 +372,7 @@ export default function Home() {
                   "You want a self-sustaining practice so you can focus on care, not chaos",
                 ].map((item, i) => (
                   <div key={i} className="flex items-start space-x-3">
-                    <CheckCircle2 className="h-5 w-5 text-[#B2EBF9] flex-shrink-0 mt-0.5" />
+                    <CheckCircle2 className="h-5 w-5 text-[#47d8ff] flex-shrink-0 mt-0.5" />
                     <span className="text-sm text-white">{item}</span>
                   </div>
                 ))}
@@ -462,14 +462,14 @@ export default function Home() {
           <div className="mt-12 bg-black rounded-lg p-8">
             <div className="grid md:grid-cols-3 gap-8 text-center">
               <div>
-                <div className="text-3xl font-bold text-[#B2EBF9] mb-2">Binders & Reports</div>
+                <div className="text-3xl font-bold text-[#47d8ff] mb-2">Binders & Reports</div>
                 <div className="text-[#AEA1EA]">What others give you</div>
               </div>
               <div className="flex items-center justify-center">
                 <ArrowRight className="h-8 w-8 text-[#FB0000]" />
               </div>
               <div>
-                <div className="text-3xl font-bold text-[#B2EBF9] mb-2">Transformation Partner</div>
+                <div className="text-3xl font-bold text-[#47d8ff] mb-2">Transformation Partner</div>
                 <div className="text-[#AEA1EA]">What PXC delivers</div>
               </div>
             </div>
@@ -498,7 +498,7 @@ export default function Home() {
 
             <div>
               <h2 className="text-3xl sm:text-4xl font-bold mb-6 text-white">
-                Meet <span className="text-[#B2EBF9]">Jennifer Radu</span>
+                Meet <span className="text-[#47d8ff]">Jennifer Radu</span>
               </h2>
               <p className="text-lg text-[#AEA1EA] mb-4">
                 With over 20 years of frontline healthcare experience—from elementary school teacher to managing 8 urgent care clinics simultaneously—I've seen the chaos firsthand.
@@ -521,7 +521,7 @@ export default function Home() {
                   </span>
                 ))}
               </div>
-              <blockquote className="border-l-4 border-[#B2EBF9] pl-4 italic text-[#AEA1EA]">
+              <blockquote className="border-l-4 border-[#47d8ff] pl-4 italic text-[#AEA1EA]">
                 "I am on a mission to reignite the passion that drew providers to medicine in the first place. With the right systems and the right heart, we can build a healthcare future that is as compassionate as it is cutting-edge."
               </blockquote>
             </div>
