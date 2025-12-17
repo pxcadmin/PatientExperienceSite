@@ -144,14 +144,14 @@ export default function About() {
                   <img 
                     src={jenniferStage} 
                     alt="Jennifer Radu on stage" 
-                    className="w-full h-32 object-cover pl-[38px] pr-[38px]"
+                    className="w-full h-32 object-contain rounded-lg"
                   />
                 </div>
                 <div className="rounded-lg overflow-hidden shadow-lg">
                   <img 
                     src={podcastInterview} 
                     alt="Jennifer Radu podcast interview" 
-                    className="w-full h-32 object-cover"
+                    className="w-full h-32 object-contain rounded-lg"
                   />
                 </div>
               </div>
