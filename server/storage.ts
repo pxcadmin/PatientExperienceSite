@@ -60,25 +60,29 @@ export class MemStorage implements IStorage {
   }
 
   private initializeSampleData() {
-    const sampleBlogPosts: InsertBlogPost[] = [
+    const sampleBlogPosts: BlogPost[] = [
       {
+        id: randomUUID(),
         title: "The Hidden Cost of Staff Turnover in Medical Practices",
         slug: "hidden-cost-staff-turnover",
         excerpt: "Staff turnover costs medical practices far more than just recruitment expenses. Discover the true impact on patient care, team morale, and your bottom line.",
         content: "Full article content would go here...",
         category: "Staff Management",
         author: "Jennifer Radu",
+        publishedDate: new Date(),
         featuredImage: null,
         tags: ["staff", "management", "turnover"],
         featured: true,
       },
       {
+        id: randomUUID(),
         title: "5 AI Tools That Are Transforming Patient Experience",
         slug: "ai-tools-patient-experience",
         excerpt: "From intelligent scheduling to personalized communication, these AI-powered tools are helping practices deliver exceptional patient experiences.",
         content: "Full article content would go here...",
         category: "Technology",
         author: "Jennifer Radu",
+        publishedDate: new Date(),
         featuredImage: null,
         tags: ["AI", "technology", "patient experience"],
         featured: false,
@@ -86,17 +90,12 @@ export class MemStorage implements IStorage {
     ];
 
     sampleBlogPosts.forEach(post => {
-      const id = randomUUID();
-      const blogPost: BlogPost = {
-        ...post,
-        id,
-        publishedDate: new Date(),
-      };
-      this.blogPosts.set(id, blogPost);
+      this.blogPosts.set(post.id, post);
     });
 
-    const sampleProducts: InsertProduct[] = [
+    const sampleProducts: Product[] = [
       {
+        id: randomUUID(),
         title: "From Patients to Profits Master Course",
         slug: "master-course",
         description: "A comprehensive 16-week roadmap proven and polished over years, providing industry best standards and proprietary frameworks.",
@@ -108,6 +107,7 @@ export class MemStorage implements IStorage {
         duration: "16 weeks",
       },
       {
+        id: randomUUID(),
         title: "Puzzle Pyramid Strategy Session",
         slug: "strategy-session",
         description: "45-minute virtual deep dive into your practice's bottlenecks and pain points.",
@@ -121,13 +121,12 @@ export class MemStorage implements IStorage {
     ];
 
     sampleProducts.forEach(product => {
-      const id = randomUUID();
-      const prod: Product = { ...product, id };
-      this.products.set(id, prod);
+      this.products.set(product.id, product);
     });
 
-    const sampleCounties: InsertCountyPage[] = [
+    const sampleCounties: CountyPage[] = [
       {
+        id: randomUUID(),
         countyName: "Orange County",
         slug: "orange",
         region: "Central Florida",
@@ -137,6 +136,7 @@ export class MemStorage implements IStorage {
         servicesOffered: ["Unified PX System", "IMPACT Framework", "Practice Diagnosis", "AI Integration"],
       },
       {
+        id: randomUUID(),
         countyName: "Miami-Dade County",
         slug: "miami-dade",
         region: "Southern Florida",
@@ -148,9 +148,7 @@ export class MemStorage implements IStorage {
     ];
 
     sampleCounties.forEach(county => {
-      const id = randomUUID();
-      const countyPage: CountyPage = { ...county, id };
-      this.countyPages.set(id, countyPage);
+      this.countyPages.set(county.id, county);
     });
   }
 
@@ -176,9 +174,17 @@ export class MemStorage implements IStorage {
   async createBlogPost(insertPost: InsertBlogPost): Promise<BlogPost> {
     const id = randomUUID();
     const post: BlogPost = {
-      ...insertPost,
       id,
+      title: insertPost.title,
+      slug: insertPost.slug,
+      excerpt: insertPost.excerpt,
+      content: insertPost.content,
+      category: insertPost.category,
+      author: insertPost.author ?? "Jennifer Radu",
       publishedDate: new Date(),
+      featuredImage: insertPost.featuredImage ?? null,
+      tags: insertPost.tags ?? null,
+      featured: insertPost.featured ?? false,
     };
     this.blogPosts.set(id, post);
     return post;
@@ -188,7 +194,18 @@ export class MemStorage implements IStorage {
     const existing = this.blogPosts.get(id);
     if (!existing) return undefined;
     
-    const updated: BlogPost = { ...existing, ...updates };
+    const updated: BlogPost = {
+      ...existing,
+      title: updates.title ?? existing.title,
+      slug: updates.slug ?? existing.slug,
+      excerpt: updates.excerpt ?? existing.excerpt,
+      content: updates.content ?? existing.content,
+      category: updates.category ?? existing.category,
+      author: updates.author ?? existing.author,
+      featuredImage: updates.featuredImage !== undefined ? (updates.featuredImage ?? null) : existing.featuredImage,
+      tags: updates.tags !== undefined ? (updates.tags ?? null) : existing.tags,
+      featured: updates.featured !== undefined ? (updates.featured ?? false) : existing.featured,
+    };
     this.blogPosts.set(id, updated);
     return updated;
   }
@@ -216,7 +233,18 @@ export class MemStorage implements IStorage {
 
   async createProduct(insertProduct: InsertProduct): Promise<Product> {
     const id = randomUUID();
-    const product: Product = { ...insertProduct, id };
+    const product: Product = {
+      id,
+      title: insertProduct.title,
+      slug: insertProduct.slug,
+      description: insertProduct.description,
+      price: insertProduct.price,
+      category: insertProduct.category,
+      image: insertProduct.image ?? null,
+      features: insertProduct.features ?? null,
+      popular: insertProduct.popular ?? false,
+      duration: insertProduct.duration ?? null,
+    };
     this.products.set(id, product);
     return product;
   }
@@ -225,7 +253,18 @@ export class MemStorage implements IStorage {
     const existing = this.products.get(id);
     if (!existing) return undefined;
     
-    const updated: Product = { ...existing, ...updates };
+    const updated: Product = {
+      ...existing,
+      title: updates.title ?? existing.title,
+      slug: updates.slug ?? existing.slug,
+      description: updates.description ?? existing.description,
+      price: updates.price ?? existing.price,
+      category: updates.category ?? existing.category,
+      image: updates.image !== undefined ? (updates.image ?? null) : existing.image,
+      features: updates.features !== undefined ? (updates.features ?? null) : existing.features,
+      popular: updates.popular !== undefined ? (updates.popular ?? false) : existing.popular,
+      duration: updates.duration !== undefined ? (updates.duration ?? null) : existing.duration,
+    };
     this.products.set(id, updated);
     return updated;
   }
@@ -249,7 +288,16 @@ export class MemStorage implements IStorage {
 
   async createCountyPage(insertCounty: InsertCountyPage): Promise<CountyPage> {
     const id = randomUUID();
-    const county: CountyPage = { ...insertCounty, id };
+    const county: CountyPage = {
+      id,
+      countyName: insertCounty.countyName,
+      slug: insertCounty.slug,
+      region: insertCounty.region,
+      heroTitle: insertCounty.heroTitle,
+      heroSubtitle: insertCounty.heroSubtitle,
+      populationStats: insertCounty.populationStats ?? null,
+      servicesOffered: insertCounty.servicesOffered ?? null,
+    };
     this.countyPages.set(id, county);
     return county;
   }
@@ -258,7 +306,16 @@ export class MemStorage implements IStorage {
     const existing = this.countyPages.get(id);
     if (!existing) return undefined;
     
-    const updated: CountyPage = { ...existing, ...updates };
+    const updated: CountyPage = {
+      ...existing,
+      countyName: updates.countyName ?? existing.countyName,
+      slug: updates.slug ?? existing.slug,
+      region: updates.region ?? existing.region,
+      heroTitle: updates.heroTitle ?? existing.heroTitle,
+      heroSubtitle: updates.heroSubtitle ?? existing.heroSubtitle,
+      populationStats: updates.populationStats !== undefined ? (updates.populationStats ?? null) : existing.populationStats,
+      servicesOffered: updates.servicesOffered !== undefined ? (updates.servicesOffered ?? null) : existing.servicesOffered,
+    };
     this.countyPages.set(id, updated);
     return updated;
   }
@@ -271,8 +328,13 @@ export class MemStorage implements IStorage {
   async createContactSubmission(insertSubmission: InsertContactSubmission): Promise<ContactSubmission> {
     const id = randomUUID();
     const submission: ContactSubmission = {
-      ...insertSubmission,
       id,
+      name: insertSubmission.name,
+      email: insertSubmission.email,
+      phone: insertSubmission.phone ?? null,
+      practiceName: insertSubmission.practiceName ?? null,
+      message: insertSubmission.message,
+      inquiryType: insertSubmission.inquiryType,
       submittedAt: new Date(),
     };
     this.contactSubmissions.set(id, submission);

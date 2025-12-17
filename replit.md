@@ -56,11 +56,12 @@ Preferred communication style: Simple, everyday language.
 - Schema defined with **Drizzle ORM** for future PostgreSQL migration
 - Database models: BlogPosts, Products, CountyPages, ContactSubmissions
 
-**API Structure:**
-- `/api/blog-posts` - CRUD operations for blog content
-- `/api/products` - Product catalog management
-- `/api/county-pages` - Dynamic county service pages
-- `/api/contact` - Form submission handling
+**API Structure (Full CRUD):**
+- `/api/blog-posts` - GET (list/single), POST, PUT, DELETE
+- `/api/products` - GET (list/single/popular), POST, PUT, DELETE
+- `/api/county-pages` - GET (list/single), POST, PUT, DELETE
+- `/api/contact` - POST for submissions
+- `/api/contact-submissions` - GET (list/single), DELETE
 
 **Development Features:**
 - Hot module replacement via Vite middleware
@@ -131,6 +132,9 @@ Currently no authentication system implemented. The application is a public-faci
 - Static assets referenced via `/attached_assets` directory
 - Vite alias: `@assets` points to `attached_assets` folder
 - Project documentation and brand materials stored as text files
+- Jennifer Radu photos: blue_pretty, red_blazer, on_stage, speech, podcast_interview
+- Framework visuals: unified_px_system, impactLONG
+- Medical practice photos: admin_and_ma, med_staff_talking, three_staff_laughing
 
 ### Build & Development Tools
 
