@@ -119,7 +119,7 @@ export default function Home() {
         <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-white">
-              The <span className="text-[#B2EBF9]">Transformation</span> You Deserve
+              The <span className="text-[#47d8ff]">Transformation</span> You Deserve
             </h2>
             <p className="text-lg text-[#AEA1EA] max-w-3xl mx-auto">
               What changes when you implement the Unified PXC System:
