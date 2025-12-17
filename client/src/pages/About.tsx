@@ -162,7 +162,7 @@ export default function About() {
               <Card className="border-gray-200 mb-6">
                 <CardContent className="pt-6">
                   <div className="space-y-6">
-                    <p className="text-lg text-gray-700">
+                    <p className="text-lg text-[#d985ff]">
                       Jennifer Radu is a healthcare insider turned AI-integration strategist with over <strong className="text-black">two decades of hands-on medical practice management experience.</strong>
                     </p>
                     <div className="bg-[#B2EBF9]/10 border-l-4 border-[#B2EBF9] p-6 rounded-r-lg">
