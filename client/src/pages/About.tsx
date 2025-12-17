@@ -169,9 +169,7 @@ export default function About() {
                       <p className="text-lg italic text-black mb-4">
                         "I started PXC after watching brilliant doctors burn out, talented staff walk out, and clinics lose heart."
                       </p>
-                      <p className="text-gray-700">
-                        "With my 20+ years in medicine—the last decade spent rebuilding practices as a clinician and turnaround strategist—I've made it my mission to give practice owners the real roadmap they never got in medical school. You deserve more than tools. You deserve a partner, a proven system, and a transformation that lasts."
-                      </p>
+                      <p className="text-gray-700">"With my 20+ years in medicine—the last decade spent rebuilding practices as a C.P.P.M. and turnaround strategist—I've made it my mission to give practice owners the real roadmap they never got in medical school. You deserve more than tools. You deserve a partner, a proven system, and a transformation that lasts."</p>
                       <p className="text-sm text-gray-500 mt-4">
                         — Jennifer Radu, Founder & CEO
                       </p>
