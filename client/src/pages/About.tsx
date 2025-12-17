@@ -179,7 +179,7 @@ export default function About() {
               </Card>
 
               <div className="grid grid-cols-3 gap-4">
-                <div className="text-center p-4 rounded-lg border border-gray-200 bg-[#000000]">
+                <div className="text-center p-4 rounded-lg border border-gray-200 bg-[#09090a]">
                   <div className="text-3xl font-bold text-[#FB0000] mb-2">20+</div>
                   <div className="text-sm text-gray-600">Years Experience</div>
                 </div>
