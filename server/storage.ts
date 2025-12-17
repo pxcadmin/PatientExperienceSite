@@ -10,28 +10,38 @@ import {
 } from "@shared/schema";
 import { randomUUID } from "crypto";
 
-// Storage interface with all CRUD methods
 export interface IStorage {
   // Blog Posts
   getAllBlogPosts(): Promise<BlogPost[]>;
+  getBlogPostById(id: string): Promise<BlogPost | undefined>;
   getBlogPostBySlug(slug: string): Promise<BlogPost | undefined>;
   getFeaturedBlogPosts(): Promise<BlogPost[]>;
   createBlogPost(post: InsertBlogPost): Promise<BlogPost>;
+  updateBlogPost(id: string, post: Partial<InsertBlogPost>): Promise<BlogPost | undefined>;
+  deleteBlogPost(id: string): Promise<boolean>;
   
   // Products
   getAllProducts(): Promise<Product[]>;
+  getProductById(id: string): Promise<Product | undefined>;
   getProductBySlug(slug: string): Promise<Product | undefined>;
   getPopularProducts(): Promise<Product[]>;
   createProduct(product: InsertProduct): Promise<Product>;
+  updateProduct(id: string, product: Partial<InsertProduct>): Promise<Product | undefined>;
+  deleteProduct(id: string): Promise<boolean>;
   
   // County Pages
   getAllCountyPages(): Promise<CountyPage[]>;
+  getCountyPageById(id: string): Promise<CountyPage | undefined>;
   getCountyPageBySlug(slug: string): Promise<CountyPage | undefined>;
   createCountyPage(county: InsertCountyPage): Promise<CountyPage>;
+  updateCountyPage(id: string, county: Partial<InsertCountyPage>): Promise<CountyPage | undefined>;
+  deleteCountyPage(id: string): Promise<boolean>;
   
   // Contact Submissions
   createContactSubmission(submission: InsertContactSubmission): Promise<ContactSubmission>;
   getAllContactSubmissions(): Promise<ContactSubmission[]>;
+  getContactSubmissionById(id: string): Promise<ContactSubmission | undefined>;
+  deleteContactSubmission(id: string): Promise<boolean>;
 }
 
 export class MemStorage implements IStorage {
@@ -46,12 +56,10 @@ export class MemStorage implements IStorage {
     this.countyPages = new Map();
     this.contactSubmissions = new Map();
     
-    // Initialize with sample data
     this.initializeSampleData();
   }
 
   private initializeSampleData() {
-    // Sample Blog Posts
     const sampleBlogPosts: InsertBlogPost[] = [
       {
         title: "The Hidden Cost of Staff Turnover in Medical Practices",
@@ -87,7 +95,6 @@ export class MemStorage implements IStorage {
       this.blogPosts.set(id, blogPost);
     });
 
-    // Sample Products
     const sampleProducts: InsertProduct[] = [
       {
         title: "From Patients to Profits Master Course",
@@ -119,7 +126,6 @@ export class MemStorage implements IStorage {
       this.products.set(id, prod);
     });
 
-    // Sample County Pages
     const sampleCounties: InsertCountyPage[] = [
       {
         countyName: "Orange County",
@@ -155,6 +161,10 @@ export class MemStorage implements IStorage {
     );
   }
 
+  async getBlogPostById(id: string): Promise<BlogPost | undefined> {
+    return this.blogPosts.get(id);
+  }
+
   async getBlogPostBySlug(slug: string): Promise<BlogPost | undefined> {
     return Array.from(this.blogPosts.values()).find(post => post.slug === slug);
   }
@@ -174,9 +184,26 @@ export class MemStorage implements IStorage {
     return post;
   }
 
+  async updateBlogPost(id: string, updates: Partial<InsertBlogPost>): Promise<BlogPost | undefined> {
+    const existing = this.blogPosts.get(id);
+    if (!existing) return undefined;
+    
+    const updated: BlogPost = { ...existing, ...updates };
+    this.blogPosts.set(id, updated);
+    return updated;
+  }
+
+  async deleteBlogPost(id: string): Promise<boolean> {
+    return this.blogPosts.delete(id);
+  }
+
   // Products
   async getAllProducts(): Promise<Product[]> {
     return Array.from(this.products.values());
+  }
+
+  async getProductById(id: string): Promise<Product | undefined> {
+    return this.products.get(id);
   }
 
   async getProductBySlug(slug: string): Promise<Product | undefined> {
@@ -194,9 +221,26 @@ export class MemStorage implements IStorage {
     return product;
   }
 
+  async updateProduct(id: string, updates: Partial<InsertProduct>): Promise<Product | undefined> {
+    const existing = this.products.get(id);
+    if (!existing) return undefined;
+    
+    const updated: Product = { ...existing, ...updates };
+    this.products.set(id, updated);
+    return updated;
+  }
+
+  async deleteProduct(id: string): Promise<boolean> {
+    return this.products.delete(id);
+  }
+
   // County Pages
   async getAllCountyPages(): Promise<CountyPage[]> {
     return Array.from(this.countyPages.values());
+  }
+
+  async getCountyPageById(id: string): Promise<CountyPage | undefined> {
+    return this.countyPages.get(id);
   }
 
   async getCountyPageBySlug(slug: string): Promise<CountyPage | undefined> {
@@ -208,6 +252,19 @@ export class MemStorage implements IStorage {
     const county: CountyPage = { ...insertCounty, id };
     this.countyPages.set(id, county);
     return county;
+  }
+
+  async updateCountyPage(id: string, updates: Partial<InsertCountyPage>): Promise<CountyPage | undefined> {
+    const existing = this.countyPages.get(id);
+    if (!existing) return undefined;
+    
+    const updated: CountyPage = { ...existing, ...updates };
+    this.countyPages.set(id, updated);
+    return updated;
+  }
+
+  async deleteCountyPage(id: string): Promise<boolean> {
+    return this.countyPages.delete(id);
   }
 
   // Contact Submissions
@@ -226,6 +283,14 @@ export class MemStorage implements IStorage {
     return Array.from(this.contactSubmissions.values()).sort((a, b) =>
       b.submittedAt.getTime() - a.submittedAt.getTime()
     );
+  }
+
+  async getContactSubmissionById(id: string): Promise<ContactSubmission | undefined> {
+    return this.contactSubmissions.get(id);
+  }
+
+  async deleteContactSubmission(id: string): Promise<boolean> {
+    return this.contactSubmissions.delete(id);
   }
 }
 

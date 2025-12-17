@@ -45,6 +45,31 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
+  app.put("/api/blog-posts/:id", async (req, res) => {
+    try {
+      const existing = await storage.getBlogPostById(req.params.id);
+      if (!existing) {
+        return res.status(404).json({ error: "Blog post not found" });
+      }
+      const post = await storage.updateBlogPost(req.params.id, req.body);
+      res.json(post);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to update blog post" });
+    }
+  });
+
+  app.delete("/api/blog-posts/:id", async (req, res) => {
+    try {
+      const deleted = await storage.deleteBlogPost(req.params.id);
+      if (!deleted) {
+        return res.status(404).json({ error: "Blog post not found" });
+      }
+      res.status(204).send();
+    } catch (error) {
+      res.status(500).json({ error: "Failed to delete blog post" });
+    }
+  });
+
   // Products Routes
   app.get("/api/products", async (_req, res) => {
     try {
@@ -86,6 +111,31 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
+  app.put("/api/products/:id", async (req, res) => {
+    try {
+      const existing = await storage.getProductById(req.params.id);
+      if (!existing) {
+        return res.status(404).json({ error: "Product not found" });
+      }
+      const product = await storage.updateProduct(req.params.id, req.body);
+      res.json(product);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to update product" });
+    }
+  });
+
+  app.delete("/api/products/:id", async (req, res) => {
+    try {
+      const deleted = await storage.deleteProduct(req.params.id);
+      if (!deleted) {
+        return res.status(404).json({ error: "Product not found" });
+      }
+      res.status(204).send();
+    } catch (error) {
+      res.status(500).json({ error: "Failed to delete product" });
+    }
+  });
+
   // County Pages Routes
   app.get("/api/county-pages", async (_req, res) => {
     try {
@@ -118,6 +168,31 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
+  app.put("/api/county-pages/:id", async (req, res) => {
+    try {
+      const existing = await storage.getCountyPageById(req.params.id);
+      if (!existing) {
+        return res.status(404).json({ error: "County page not found" });
+      }
+      const county = await storage.updateCountyPage(req.params.id, req.body);
+      res.json(county);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to update county page" });
+    }
+  });
+
+  app.delete("/api/county-pages/:id", async (req, res) => {
+    try {
+      const deleted = await storage.deleteCountyPage(req.params.id);
+      if (!deleted) {
+        return res.status(404).json({ error: "County page not found" });
+      }
+      res.status(204).send();
+    } catch (error) {
+      res.status(500).json({ error: "Failed to delete county page" });
+    }
+  });
+
   // Contact Submissions Routes
   app.post("/api/contact", async (req, res) => {
     try {
@@ -138,6 +213,30 @@ export async function registerRoutes(app: Express): Promise<Server> {
       res.json(submissions);
     } catch (error) {
       res.status(500).json({ error: "Failed to fetch contact submissions" });
+    }
+  });
+
+  app.get("/api/contact-submissions/:id", async (req, res) => {
+    try {
+      const submission = await storage.getContactSubmissionById(req.params.id);
+      if (!submission) {
+        return res.status(404).json({ error: "Contact submission not found" });
+      }
+      res.json(submission);
+    } catch (error) {
+      res.status(500).json({ error: "Failed to fetch contact submission" });
+    }
+  });
+
+  app.delete("/api/contact-submissions/:id", async (req, res) => {
+    try {
+      const deleted = await storage.deleteContactSubmission(req.params.id);
+      if (!deleted) {
+        return res.status(404).json({ error: "Contact submission not found" });
+      }
+      res.status(204).send();
+    } catch (error) {
+      res.status(500).json({ error: "Failed to delete contact submission" });
     }
   });
 
