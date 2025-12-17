@@ -532,7 +532,7 @@ export default function Home() {
       <section className="py-20 bg-white border-t border-gray-200" id="book-session">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl sm:text-4xl font-bold mb-6 text-black">
-            Ready to Go From <span className="text-[#FB0000]">Burnout</span> to <span className="text-[#0075C4]">Breakthrough</span>?
+            Ready to Go From <span className="text-[#FB0000]">Burnout</span> to <span className="text-[#47d8ff]">Breakthrough</span>?
           </h2>
           <p className="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">
             Stop struggling alone. Stop implementing tactics without a system. It's time to build a practice that runs without you—so you can get back to why you started.
