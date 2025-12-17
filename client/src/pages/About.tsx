@@ -72,7 +72,7 @@ export default function About() {
                 />
               </div>
               <div className="absolute -bottom-6 -left-6 bg-black text-white p-4 rounded-lg shadow-xl">
-                <p className="font-bold text-[#B2EBF9]">20+ Years</p>
+                <p className="font-bold text-[#47d8ff]">20+ Years</p>
                 <p className="text-sm text-[#AEA1EA]">Healthcare Experience</p>
               </div>
             </div>
