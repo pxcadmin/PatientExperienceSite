@@ -160,7 +160,7 @@ export default function About() {
             {/* Right Column - Content */}
             <div>
               <Card className="border-gray-200 mb-6">
-                <CardContent className="p-6 pt-6 font-medium text-[#000000]">
+                <CardContent className="p-6 pt-6 font-medium text-[#ffffff]">
                   <div className="space-y-6">
                     <p className="text-lg text-[#d985ff] bg-[#ff0000bf]">
                       Jennifer Radu is a healthcare insider turned AI-integration strategist with over <strong className="text-black">two decades of hands-on medical practice management experience.</strong>
@@ -179,17 +179,17 @@ export default function About() {
               </Card>
 
               <div className="grid grid-cols-3 gap-4">
-                <div className="text-center p-4 rounded-lg border border-gray-200 bg-[#000000]">
+                <div className="text-center p-4 rounded-lg border border-gray-200 bg-black">
                   <div className="text-3xl font-bold text-[#FB0000] mb-2">20+</div>
-                  <div className="text-sm text-gray-600">Years Experience</div>
+                  <div className="text-sm text-[#AEA1EA]">Years Experience</div>
                 </div>
-                <div className="text-center p-4 rounded-lg border border-gray-200 bg-[#000000]">
+                <div className="text-center p-4 rounded-lg border border-gray-200 bg-black">
                   <div className="text-3xl font-bold text-[#FB0000] mb-2">200+</div>
-                  <div className="text-sm text-gray-600">Professionals Trained</div>
+                  <div className="text-sm text-[#AEA1EA]">Professionals Trained</div>
                 </div>
-                <div className="text-center p-4 rounded-lg border border-gray-200 bg-[#000000]">
+                <div className="text-center p-4 rounded-lg border border-gray-200 bg-black">
                   <div className="text-3xl font-bold text-[#FB0000] mb-2">30+</div>
-                  <div className="text-sm text-gray-600">Practices Transformed</div>
+                  <div className="text-sm text-[#AEA1EA]">Practices Transformed</div>
                 </div>
               </div>
 
