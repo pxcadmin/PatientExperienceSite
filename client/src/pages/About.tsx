@@ -111,7 +111,7 @@ export default function About() {
                 <p>
                   To empower healthcare practices to elevate their patient experience by delivering expert consulting services, focusing on analyzing and implementing best practices in patient care, ensuring a compassionate and seamless healthcare journey for every individual.
                 </p>
-                <p>
+                <p className="text-[#ff0000]">
                   We are dedicated to transforming overwhelmed and retention-challenged practices into <strong className="text-[#B2EBF9]">thriving, patient and staff-centric powerhouses.</strong>
                 </p>
               </CardContent>
