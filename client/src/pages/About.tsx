@@ -38,7 +38,6 @@ export default function About() {
           </p>
         </div>
       </section>
-
       {/* Origin Story - WHITE background with image */}
       <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -78,7 +77,6 @@ export default function About() {
           </div>
         </div>
       </section>
-
       {/* Core Purpose - BLACK background with background image */}
       <section className="py-20 bg-black relative overflow-hidden">
         <div className="absolute inset-0 opacity-10">
@@ -119,7 +117,6 @@ export default function About() {
           </div>
         </div>
       </section>
-
       {/* Jennifer Radu - WHITE background */}
       <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -147,7 +144,7 @@ export default function About() {
                   <img 
                     src={jenniferStage} 
                     alt="Jennifer Radu on stage" 
-                    className="w-full h-32 object-cover"
+                    className="w-full h-32 object-cover pl-[38px] pr-[38px]"
                   />
                 </div>
                 <div className="rounded-lg overflow-hidden shadow-lg">
@@ -210,7 +207,6 @@ export default function About() {
           </div>
         </div>
       </section>
-
       {/* Brand Values - BLACK background - 8 values for symmetry (2 rows of 4, or 3-3-2) */}
       <section className="py-20 bg-black">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -238,7 +234,6 @@ export default function About() {
           </div>
         </div>
       </section>
-
       {/* What Makes Us Different - WHITE background */}
       <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -285,7 +280,6 @@ export default function About() {
           </div>
         </div>
       </section>
-
       {/* CTA Section - BLACK background */}
       <section className="py-20 bg-black">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
