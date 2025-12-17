@@ -105,7 +105,7 @@ export default function About() {
             </div>
             <Card className="border-[#FB0000]/30 bg-[#fb000029]">
               <CardHeader>
-                <CardTitle className="text-2xl text-white">Our Mission</CardTitle>
+                <CardTitle className="text-2xl text-[#ff0000]">Our Mission</CardTitle>
               </CardHeader>
               <CardContent className="space-y-4 text-[#AEA1EA]">
                 <p>
