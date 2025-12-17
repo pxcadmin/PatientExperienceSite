@@ -10,6 +10,8 @@ import podcastInterview from "@assets/podcast_interview_-_Edited_1765984670935.p
 import awardImage from "@assets/Patient_experience_professional_square_winner_1765984964784.png";
 import medStaffTable from "@assets/MED_STAFF_TALKING_AT_TABLE_1765985324650.jpg";
 
+import px_pres_in_caf from "@assets/px pres in caf.png";
+
 export default function About() {
   const brandValues = [
     { icon: Heart, title: "Compassion", desc: "Prioritizing the human element in healthcare for patients and staff" },
@@ -142,7 +144,7 @@ export default function About() {
               <div className="grid grid-cols-2 gap-4">
                 <div className="rounded-lg overflow-hidden shadow-lg">
                   <img 
-                    src={jenniferStage} 
+                    src={px_pres_in_caf} 
                     alt="Jennifer Radu on stage" 
                     className="w-full h-32 object-contain rounded-lg"
                   />
