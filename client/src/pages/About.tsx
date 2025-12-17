@@ -103,7 +103,7 @@ export default function About() {
                 </p>
               </div>
             </div>
-            <Card className="bg-[#FB0000]/10 border-[#FB0000]/30">
+            <Card className="border-[#FB0000]/30 bg-[#fb000029]">
               <CardHeader>
                 <CardTitle className="text-2xl text-white">Our Mission</CardTitle>
               </CardHeader>
