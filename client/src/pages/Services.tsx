@@ -3,6 +3,11 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight, Brain, Users2, LineChart, Cog, HeartHandshake, TrendingUp } from "lucide-react";
 import { Link } from "wouter";
 
+import unifiedPxcSystem from "@assets/unified_px_system_1765984964786.png";
+import impactImage from "@assets/impactLONG_-_Copy_1765984964782.png";
+import threeStaffLaughing from "@assets/THREE_MED_STAFF_LAUGHNING_1765985348106.jpg";
+import adminAndMa from "@assets/ADMIN_AND_MA_1765985324649.jpg";
+
 export default function Services() {
   const impactFramework = [
     {
@@ -68,9 +73,40 @@ export default function Services() {
         </div>
       </section>
 
-      {/* The Puzzle Pyramid - WHITE background */}
+      {/* Unified PXC System Visual - WHITE background */}
       <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-black">
+              The <span className="text-[#FB0000]">Complete System</span>
+            </h2>
+            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+              Every touchpoint of the patient experience, optimized and integrated
+            </p>
+          </div>
+
+          {/* Unified PXC System Image */}
+          <div className="flex justify-center mb-12">
+            <div className="relative max-w-4xl w-full">
+              <img 
+                src={unifiedPxcSystem} 
+                alt="Unified PXC System - Patient Experience Touchpoints" 
+                className="w-full rounded-xl shadow-2xl"
+              />
+              <div className="absolute -bottom-6 left-1/2 transform -translate-x-1/2 bg-black text-white px-6 py-3 rounded-full shadow-lg">
+                <span className="text-[#B2EBF9] font-bold">People First. AI Empowered.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* The Puzzle Pyramid - WHITE background with bg image */}
+      <section className="py-20 bg-white relative overflow-hidden">
+        <div className="absolute inset-0 opacity-5">
+          <img src={threeStaffLaughing} alt="" className="w-full h-full object-cover" />
+        </div>
+        <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-black">
               The <span className="text-[#FB0000]">Puzzle Pyramid</span>
@@ -116,7 +152,7 @@ export default function Services() {
                 ],
               },
             ].map((phase, i) => (
-              <Card key={i} className="hover-elevate border-gray-200">
+              <Card key={i} className="hover-elevate border-gray-200 bg-white">
                 <CardHeader>
                   <div className="flex items-center space-x-3 mb-2">
                     <div className="flex-shrink-0 w-12 h-12 rounded-full bg-[#FB0000]/10 flex items-center justify-center">
@@ -145,9 +181,13 @@ export default function Services() {
         </div>
       </section>
 
-      {/* The IMPACT Framework - BLACK background */}
-      <section className="py-20 bg-black">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      {/* The IMPACT Framework - BLACK background with image */}
+      <section className="py-20 bg-black relative overflow-hidden">
+        <div className="absolute inset-0 opacity-10">
+          <img src={adminAndMa} alt="" className="w-full h-full object-cover" />
+        </div>
+        <div className="absolute inset-0 bg-black/85" />
+        <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-white">
               The <span className="text-[#B2EBF9]">IMPACT Framework</span>
@@ -155,6 +195,17 @@ export default function Services() {
             <p className="text-lg text-[#AEA1EA] max-w-3xl mx-auto">
               Six pillars of lasting transformation that address every aspect of your practice
             </p>
+          </div>
+
+          {/* IMPACT Framework Image */}
+          <div className="flex justify-center mb-12">
+            <div className="max-w-3xl w-full bg-black rounded-xl overflow-hidden shadow-2xl border border-white/10">
+              <img 
+                src={impactImage} 
+                alt="IMPACT Framework - AI Enhanced Healthcare Excellence" 
+                className="w-full"
+              />
+            </div>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">

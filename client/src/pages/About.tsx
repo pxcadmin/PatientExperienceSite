@@ -1,7 +1,14 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Heart, Lightbulb, Shield, Users, Rocket, Award, HandHeart } from "lucide-react";
+import { ArrowRight, Heart, Lightbulb, Shield, Users, Rocket, Award, HandHeart, Target } from "lucide-react";
 import { Link } from "wouter";
+
+import jenniferBlue from "@assets/lower_size_blue_pretty_1765984670933.png";
+import jenniferSpeaking from "@assets/speech_1765984670936.png";
+import jenniferStage from "@assets/on_stage_with_logo_lrgr_qlty_1765984670934.png";
+import podcastInterview from "@assets/podcast_interview_-_Edited_1765984670935.png";
+import awardImage from "@assets/Patient_experience_professional_square_winner_1765984964784.png";
+import medStaffTable from "@assets/MED_STAFF_TALKING_AT_TABLE_1765985324650.jpg";
 
 export default function About() {
   const brandValues = [
@@ -9,9 +16,10 @@ export default function About() {
     { icon: Lightbulb, title: "Innovation", desc: "Leveraging cutting-edge AI and modern strategies for transformative solutions" },
     { icon: Shield, title: "Integrity", desc: "Delivering measurable results with transparency and accountability" },
     { icon: Users, title: "Collaboration", desc: "Partnering with practices to build tailored, sustainable success" },
-    { icon: Award, title: "Excellence", desc: "Striving for the highest standards in patient care, staff well-being, and operational efficiency" },
+    { icon: Award, title: "Excellence", desc: "Striving for the highest standards in patient care and staff well-being" },
     { icon: Rocket, title: "Empowerment", desc: "Equipping leaders and teams with the tools and knowledge to thrive" },
     { icon: HandHeart, title: "Respect", desc: "Fostering environments where every individual feels valued and heard" },
+    { icon: Target, title: "Results", desc: "Focused on measurable outcomes that drive sustainable practice growth" },
   ];
 
   return (
@@ -31,32 +39,53 @@ export default function About() {
         </div>
       </section>
 
-      {/* Origin Story - WHITE background */}
+      {/* Origin Story - WHITE background with image */}
       <section className="py-20 bg-white">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-black">
-              Origin Story: From Front Lines to Future-Forward
-            </h2>
-          </div>
-          
-          <div className="prose prose-lg max-w-none text-gray-700 space-y-6">
-            <p className="text-lg leading-relaxed">
-              <strong className="text-black">Patient eXperience Consulting (PXC)</strong> was born from two decades of direct experience within the demanding world of healthcare. Our founder, <strong className="text-black">Jennifer Radu</strong>, didn't just study the challenges; she lived them.
-            </p>
-            <p className="text-lg leading-relaxed">
-              Having navigated the complexities of medical practices firsthand, she understood the deep-seated frustrations: the relentless staff turnover, the disheartening dip in patient satisfaction, the administrative overwhelm that steals precious time from patient care, and the pervasive threat of burnout.
-            </p>
-            <p className="text-lg leading-relaxed">
-              This intimate understanding fueled a singular vision: <strong className="text-black">to transform these pain points into pathways for unparalleled success.</strong> PXC emerged as a beacon for practices seeking not just solutions, but a revolution in patient and staff experience, grounded in real-world insight and forward-thinking innovation.
-            </p>
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <h2 className="text-3xl sm:text-4xl font-bold mb-6 text-black">
+                Origin Story: From Front Lines to <span className="text-[#FB0000]">Future-Forward</span>
+              </h2>
+              
+              <div className="prose prose-lg max-w-none text-gray-700 space-y-4">
+                <p className="text-lg leading-relaxed">
+                  <strong className="text-black">Patient eXperience Consulting (PXC)</strong> was born from two decades of direct experience within the demanding world of healthcare. Our founder, <strong className="text-black">Jennifer Radu</strong>, didn't just study the challenges; she lived them.
+                </p>
+                <p className="text-lg leading-relaxed">
+                  Having navigated the complexities of medical practices firsthand, she understood the deep-seated frustrations: the relentless staff turnover, the disheartening dip in patient satisfaction, the administrative overwhelm that steals precious time from patient care, and the pervasive threat of burnout.
+                </p>
+                <p className="text-lg leading-relaxed">
+                  This intimate understanding fueled a singular vision: <strong className="text-black">to transform these pain points into pathways for unparalleled success.</strong> PXC emerged as a beacon for practices seeking not just solutions, but a revolution in patient and staff experience, grounded in real-world insight and forward-thinking innovation.
+                </p>
+              </div>
+            </div>
+
+            {/* Jennifer Speaking Image */}
+            <div className="relative">
+              <div className="rounded-xl overflow-hidden shadow-2xl border-4 border-[#FB0000]/30">
+                <img 
+                  src={jenniferSpeaking} 
+                  alt="Jennifer Radu speaking at a healthcare conference" 
+                  className="w-full h-auto"
+                />
+              </div>
+              <div className="absolute -bottom-6 -left-6 bg-black text-white p-4 rounded-lg shadow-xl">
+                <p className="font-bold text-[#B2EBF9]">20+ Years</p>
+                <p className="text-sm text-[#AEA1EA]">Healthcare Experience</p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Core Purpose - BLACK background */}
-      <section className="py-20 bg-black">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      {/* Core Purpose - BLACK background with background image */}
+      <section className="py-20 bg-black relative overflow-hidden">
+        <div className="absolute inset-0 opacity-10">
+          <img src={medStaffTable} alt="" className="w-full h-full object-cover" />
+        </div>
+        <div className="absolute inset-0 bg-black/80" />
+        <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-3xl sm:text-4xl font-bold mb-6 text-white">
@@ -93,7 +122,7 @@ export default function About() {
 
       {/* Jennifer Radu - WHITE background */}
       <section className="py-20 bg-white">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-black">
               Meet <span className="text-[#FB0000]">Jennifer Radu</span>
@@ -103,44 +132,86 @@ export default function About() {
             </p>
           </div>
           
-          <Card className="border-gray-200">
-            <CardContent className="pt-6">
-              <div className="space-y-6">
-                <p className="text-lg text-gray-700">
-                  Jennifer Radu is a healthcare insider turned AI-integration strategist with over <strong className="text-black">two decades of hands-on medical practice management experience.</strong>
-                </p>
-                <div className="bg-[#B2EBF9]/10 border-l-4 border-[#B2EBF9] p-6 rounded-r-lg">
-                  <p className="text-lg italic text-black mb-4">
-                    "I started PXC after watching brilliant doctors burn out, talented staff walk out, and clinics lose heart."
-                  </p>
-                  <p className="text-gray-700">
-                    "With my 20+ years in medicine—the last decade spent rebuilding practices as a clinician and turnaround strategist—I've made it my mission to give practice owners the real roadmap they never got in medical school. You deserve more than tools. You deserve a partner, a proven system, and a transformation that lasts."
-                  </p>
-                  <p className="text-sm text-gray-500 mt-4">
-                    — Jennifer Radu, Founder & CEO
-                  </p>
+          <div className="grid lg:grid-cols-2 gap-12 items-start">
+            {/* Left Column - Images */}
+            <div className="space-y-6">
+              <div className="rounded-xl overflow-hidden shadow-2xl border-4 border-[#0075C4]/30">
+                <img 
+                  src={jenniferBlue} 
+                  alt="Jennifer Radu - CEO & Founder" 
+                  className="w-full h-auto"
+                />
+              </div>
+              <div className="grid grid-cols-2 gap-4">
+                <div className="rounded-lg overflow-hidden shadow-lg">
+                  <img 
+                    src={jenniferStage} 
+                    alt="Jennifer Radu on stage" 
+                    className="w-full h-32 object-cover"
+                  />
                 </div>
-                <div className="grid sm:grid-cols-3 gap-4 pt-4">
-                  <div className="text-center p-4 bg-gray-50 rounded-lg">
-                    <div className="text-3xl font-bold text-[#FB0000] mb-2">20+</div>
-                    <div className="text-sm text-gray-600">Years Experience</div>
-                  </div>
-                  <div className="text-center p-4 bg-gray-50 rounded-lg">
-                    <div className="text-3xl font-bold text-[#FB0000] mb-2">200+</div>
-                    <div className="text-sm text-gray-600">Professionals Trained</div>
-                  </div>
-                  <div className="text-center p-4 bg-gray-50 rounded-lg">
-                    <div className="text-3xl font-bold text-[#FB0000] mb-2">30+</div>
-                    <div className="text-sm text-gray-600">Practices Transformed</div>
-                  </div>
+                <div className="rounded-lg overflow-hidden shadow-lg">
+                  <img 
+                    src={podcastInterview} 
+                    alt="Jennifer Radu podcast interview" 
+                    className="w-full h-32 object-cover"
+                  />
                 </div>
               </div>
-            </CardContent>
-          </Card>
+            </div>
+
+            {/* Right Column - Content */}
+            <div>
+              <Card className="border-gray-200 mb-6">
+                <CardContent className="pt-6">
+                  <div className="space-y-6">
+                    <p className="text-lg text-gray-700">
+                      Jennifer Radu is a healthcare insider turned AI-integration strategist with over <strong className="text-black">two decades of hands-on medical practice management experience.</strong>
+                    </p>
+                    <div className="bg-[#B2EBF9]/10 border-l-4 border-[#B2EBF9] p-6 rounded-r-lg">
+                      <p className="text-lg italic text-black mb-4">
+                        "I started PXC after watching brilliant doctors burn out, talented staff walk out, and clinics lose heart."
+                      </p>
+                      <p className="text-gray-700">
+                        "With my 20+ years in medicine—the last decade spent rebuilding practices as a clinician and turnaround strategist—I've made it my mission to give practice owners the real roadmap they never got in medical school. You deserve more than tools. You deserve a partner, a proven system, and a transformation that lasts."
+                      </p>
+                      <p className="text-sm text-gray-500 mt-4">
+                        — Jennifer Radu, Founder & CEO
+                      </p>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+
+              <div className="grid grid-cols-3 gap-4">
+                <div className="text-center p-4 bg-gray-50 rounded-lg border border-gray-200">
+                  <div className="text-3xl font-bold text-[#FB0000] mb-2">20+</div>
+                  <div className="text-sm text-gray-600">Years Experience</div>
+                </div>
+                <div className="text-center p-4 bg-gray-50 rounded-lg border border-gray-200">
+                  <div className="text-3xl font-bold text-[#FB0000] mb-2">200+</div>
+                  <div className="text-sm text-gray-600">Professionals Trained</div>
+                </div>
+                <div className="text-center p-4 bg-gray-50 rounded-lg border border-gray-200">
+                  <div className="text-3xl font-bold text-[#FB0000] mb-2">30+</div>
+                  <div className="text-sm text-gray-600">Practices Transformed</div>
+                </div>
+              </div>
+
+              {/* Award */}
+              <div className="mt-6 flex justify-center">
+                <img 
+                  src={awardImage} 
+                  alt="Patient Experience Professional Workshop Winner 2020" 
+                  className="w-48 h-48 object-cover rounded-lg shadow-lg"
+                />
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
-      {/* Brand Values - BLACK background */}
+      {/* Brand Values - BLACK background - 8 values for symmetry (2 rows of 4, or 3-3-2) */}
       <section className="py-20 bg-black">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
@@ -152,7 +223,7 @@ export default function About() {
             </p>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {brandValues.map((value, i) => (
               <Card key={i} className="hover-elevate bg-white/5 border-white/10">
                 <CardHeader>

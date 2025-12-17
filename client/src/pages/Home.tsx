@@ -4,6 +4,13 @@ import { ArrowRight, CheckCircle2, Users, TrendingUp, Clock, Star, Zap, BookOpen
 import { Link } from "wouter";
 import { motion } from "framer-motion";
 
+import jenniferHeadshot from "@assets/red_blazer_1765984670936.png";
+import unifiedPxcSystem from "@assets/unified_px_system_1765984964786.png";
+import impactImage from "@assets/impactLONG_-_Copy_1765984964782.png";
+import medStaffTable from "@assets/MED_STAFF_TALKING_AT_TABLE_1765985324650.jpg";
+import threeStaffLaughing from "@assets/THREE_MED_STAFF_LAUGHNING_1765985348106.jpg";
+import adminAndMa from "@assets/ADMIN_AND_MA_1765985324649.jpg";
+
 export default function Home() {
   return (
     <div className="flex flex-col">
@@ -56,9 +63,12 @@ export default function Home() {
         </div>
       </section>
 
-      {/* The Problem Section - WHITE background */}
-      <section className="py-20 bg-white">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      {/* The Problem Section - with background image and overlay */}
+      <section className="py-20 bg-white relative">
+        <div className="absolute inset-0 opacity-5">
+          <img src={medStaffTable} alt="" className="w-full h-full object-cover" />
+        </div>
+        <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl sm:text-4xl font-bold text-center mb-6 text-black">
             Is Your Practice in <span className="text-[#FB0000]">Survival Mode</span>?
           </h2>
@@ -77,7 +87,7 @@ export default function Home() {
               "No time for strategic improvements, stuck in survival mode",
               "Neglected personal life—family time sacrificed, passion for medicine fading",
             ].map((item, i) => (
-              <div key={i} className="flex items-start space-x-3 p-4 rounded-md bg-gray-50 border border-gray-200">
+              <div key={i} className="flex items-start space-x-3 p-4 rounded-md bg-white/90 border border-gray-200">
                 <div className="flex-shrink-0 w-6 h-6 rounded-full bg-[#FB0000]/10 flex items-center justify-center">
                   <span className="text-[#FB0000] text-sm font-bold">!</span>
                 </div>
@@ -100,9 +110,13 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Core Transformation - BLACK background */}
-      <section className="py-20 bg-black">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      {/* Core Transformation - BLACK background with image */}
+      <section className="py-20 bg-black relative overflow-hidden">
+        <div className="absolute inset-0 opacity-10">
+          <img src={threeStaffLaughing} alt="" className="w-full h-full object-cover" />
+        </div>
+        <div className="absolute inset-0 bg-black/80" />
+        <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-white">
               The <span className="text-[#B2EBF9]">Transformation</span> You Deserve
@@ -113,7 +127,6 @@ export default function Home() {
           </div>
 
           <div className="grid md:grid-cols-3 gap-8 mb-16">
-            {/* Operational Efficiency */}
             <Card className="bg-white/5 border-white/10 hover-elevate">
               <CardHeader>
                 <Zap className="h-10 w-10 text-[#FB0000] mb-2" />
@@ -134,7 +147,6 @@ export default function Home() {
               </CardContent>
             </Card>
 
-            {/* Cultural Transformation */}
             <Card className="bg-white/5 border-white/10 hover-elevate">
               <CardHeader>
                 <Heart className="h-10 w-10 text-[#FB0000] mb-2" />
@@ -155,7 +167,6 @@ export default function Home() {
               </CardContent>
             </Card>
 
-            {/* Provider + Patient Experience */}
             <Card className="bg-white/5 border-white/10 hover-elevate">
               <CardHeader>
                 <Star className="h-10 w-10 text-[#FB0000] mb-2" />
@@ -177,7 +188,6 @@ export default function Home() {
             </Card>
           </div>
 
-          {/* Key Metrics */}
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               { icon: TrendingUp, value: "25-60%", label: "Increase in Patient Referrals" },
@@ -209,23 +219,35 @@ export default function Home() {
             </p>
           </div>
 
+          {/* Unified PXC System Image */}
+          <div className="mb-16 flex justify-center">
+            <img 
+              src={unifiedPxcSystem} 
+              alt="Unified PXC System Touchpoints" 
+              className="max-w-full md:max-w-2xl rounded-lg shadow-xl"
+            />
+          </div>
+
           <div className="grid lg:grid-cols-3 gap-8 mb-12">
-            {/* The IMPACT Framework */}
-            <Card className="border-2 border-[#FB0000]/30 hover-elevate bg-white">
-              <CardHeader className="text-center bg-[#FB0000]/5 rounded-t-lg">
-                <Target className="h-12 w-12 mx-auto mb-2 text-[#FB0000]" />
+            {/* The IMPACT Framework with image */}
+            <Card className="border-2 border-[#FB0000]/30 hover-elevate bg-white overflow-hidden">
+              <div className="h-48 overflow-hidden">
+                <img src={impactImage} alt="IMPACT Framework" className="w-full h-full object-contain bg-black" />
+              </div>
+              <CardHeader className="text-center">
+                <Target className="h-10 w-10 mx-auto mb-2 text-[#FB0000]" />
                 <CardTitle className="text-black">The IMPACT Framework</CardTitle>
                 <CardDescription className="text-gray-600">AI-Enhanced Healthcare Excellence</CardDescription>
               </CardHeader>
-              <CardContent className="pt-6">
+              <CardContent>
                 <ul className="space-y-2">
                   {[
-                    { letter: "I", text: "Intelligent Assessment & Integration" },
-                    { letter: "M", text: "Mindful Leadership Development" },
-                    { letter: "P", text: "Patient-Centric Experience Optimization" },
-                    { letter: "A", text: "Automated Workflow Excellence" },
-                    { letter: "C", text: "Cultural Transformation & Engagement" },
-                    { letter: "T", text: "Transformational Results & Sustainability" },
+                    { letter: "I", text: "Identify & Integrate" },
+                    { letter: "M", text: "Mobilize Leadership" },
+                    { letter: "P", text: "Personalize Experience" },
+                    { letter: "A", text: "Automate Workflows" },
+                    { letter: "C", text: "Cultivate Culture" },
+                    { letter: "T", text: "Transform Results" },
                   ].map((item, i) => (
                     <li key={i} className="flex items-center space-x-3">
                       <span className="w-7 h-7 rounded-full bg-[#FB0000] text-white text-sm font-bold flex items-center justify-center flex-shrink-0">
@@ -309,8 +331,12 @@ export default function Home() {
       </section>
 
       {/* Ideal Client Section - BLACK background */}
-      <section className="py-20 bg-black">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-20 bg-black relative overflow-hidden">
+        <div className="absolute inset-0 opacity-10">
+          <img src={adminAndMa} alt="" className="w-full h-full object-cover" />
+        </div>
+        <div className="absolute inset-0 bg-black/85" />
+        <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-white">
               Is This <span className="text-[#B2EBF9]">Right For You</span>?
@@ -448,16 +474,17 @@ export default function Home() {
       <section className="py-20 bg-black">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
-            {/* Headshot placeholder */}
+            {/* Jennifer's Headshot */}
             <div className="flex justify-center lg:justify-start">
               <div className="relative">
-                <div className="w-64 h-64 md:w-80 md:h-80 rounded-full bg-gradient-to-br from-[#B2EBF9]/20 to-[#AEA1EA]/20 border-4 border-[#FB0000]/50 flex items-center justify-center overflow-hidden">
-                  <div className="text-center p-8">
-                    <div className="text-6xl md:text-7xl font-bold text-[#B2EBF9] mb-2">JR</div>
-                    <div className="text-sm text-[#AEA1EA]">CEO & Founder</div>
-                  </div>
+                <div className="w-64 h-80 md:w-80 md:h-96 rounded-xl overflow-hidden border-4 border-[#FB0000]/50 shadow-2xl">
+                  <img 
+                    src={jenniferHeadshot} 
+                    alt="Jennifer Radu - CEO & Founder of Patient eXperience Consulting" 
+                    className="w-full h-full object-cover"
+                  />
                 </div>
-                <div className="absolute -bottom-4 -right-4 bg-[#FB0000] text-white px-4 py-2 rounded-full text-sm font-semibold">
+                <div className="absolute -bottom-4 -right-4 bg-[#FB0000] text-white px-4 py-2 rounded-full text-sm font-semibold shadow-lg">
                   AI Authority Leader
                 </div>
               </div>
