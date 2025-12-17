@@ -95,9 +95,21 @@
   --chart-5: 195 60% 60%;
 
   /* Fonts */
-  --font-sans: 'Open Sans', sans-serif;
-  --font-serif: 'Nunito', sans-serif;
-  --font-mono: 'Oxanium', monospace;
+  --font-heading: 'Nunito', sans-serif;
+  --font-heading-weight: 900;
+  --font-heading-size: 60px;
+
+  --font-title: 'Comfortaa', sans-serif;
+  --font-title-weight: 700;
+  --font-title-size: 45px;
+
+  --font-subheading: 'Nunito', sans-serif;
+  --font-subheading-weight: 700;
+  --font-subheading-size: 32px;
+
+  --font-body: 'Comfortaa', sans-serif;
+  --font-body-weight: 400;
+  --font-body-size: 24px;
   
   --radius: 0.5rem;
   
