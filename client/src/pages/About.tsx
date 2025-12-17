@@ -160,12 +160,12 @@ export default function About() {
             {/* Right Column - Content */}
             <div>
               <Card className="border-gray-200 mb-6">
-                <CardContent className="pt-6">
+                <CardContent className="p-6 pt-6 font-medium text-[#ffffff]">
                   <div className="space-y-6">
                     <p className="text-lg text-[#d985ff] bg-[#ff0000bf]">
                       Jennifer Radu is a healthcare insider turned AI-integration strategist with over <strong className="text-black">two decades of hands-on medical practice management experience.</strong>
                     </p>
-                    <div className="bg-[#B2EBF9]/10 border-l-4 border-[#B2EBF9] p-6 rounded-r-lg">
+                    <div className="bg-[#B2EBF9]/10 border-l-4 border-[#B2EBF9] p-6 rounded-r-lg text-[#ce70ff]">
                       <p className="text-lg italic text-black mb-4">
                         "I started PXC after watching brilliant doctors burn out, talented staff walk out, and clinics lose heart."
                       </p>
