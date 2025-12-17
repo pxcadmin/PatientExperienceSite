@@ -89,11 +89,11 @@ export default function About() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-3xl sm:text-4xl font-bold mb-6 text-white">
-                <span className="text-[#B2EBF9]">Reclaiming Passion,</span> Redefining Practice
+                <span className="text-[#47d8ff]">Reclaiming Passion,</span> Redefining Practice
               </h2>
               <div className="space-y-4 text-[#AEA1EA]">
                 <p className="text-lg">
-                  PXC exists to empower medical practice owners, managers, and decision-making physicians to <strong className="text-white">reclaim the passion</strong> that first drew them to healthcare.
+                  PXC exists to empower medical practice owners, managers, and decision-making physicians to <strong className="text-[#47d8ff]">reclaim the passion</strong> that first drew them to healthcare.
                 </p>
                 <p className="text-lg">
                   Our purpose is to eradicate the cycle of inefficiency and dissatisfaction, replacing it with a thriving ecosystem where patients feel valued, staff feel supported, and leaders feel in control.
@@ -103,7 +103,7 @@ export default function About() {
                 </p>
               </div>
             </div>
-            <Card className="border-[#FB0000]/30 bg-[#fb000029]">
+            <Card className="border-[#FB0000]/30 bg-[#fb000021]">
               <CardHeader>
                 <CardTitle className="text-2xl text-[#ff0000]">Our Mission</CardTitle>
               </CardHeader>
