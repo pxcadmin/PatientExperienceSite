@@ -64,10 +64,9 @@ export default function Home() {
           </motion.div>
         </div>
       </section>
-
       {/* The Problem Section - with background image and overlay */}
       <section className="py-20 bg-white relative">
-        <div className="absolute inset-0 opacity-5">
+        <div className="absolute inset-0 opacity-15">
           <img src={medStaffTable} alt="" className="w-full h-full object-cover" />
         </div>
         <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -111,7 +110,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Core Transformation - BLACK background with image */}
       <section className="py-20 bg-black relative overflow-hidden">
         <div className="absolute inset-0 opacity-10">
@@ -132,7 +130,7 @@ export default function Home() {
             <Card className="bg-white/5 border-white/10 hover-elevate">
               <CardHeader>
                 <Zap className="h-10 w-10 text-[#FB0000] mb-2" />
-                <CardTitle className="text-[#B2EBF9]">Operational Efficiency</CardTitle>
+                <CardTitle className="text-[#47d8ff]">Operational Efficiency</CardTitle>
               </CardHeader>
               <CardContent className="space-y-3">
                 {[
@@ -152,7 +150,7 @@ export default function Home() {
             <Card className="bg-white/5 border-white/10 hover-elevate">
               <CardHeader>
                 <Heart className="h-10 w-10 text-[#FB0000] mb-2" />
-                <CardTitle className="text-[#B2EBF9]">Cultural Transformation</CardTitle>
+                <CardTitle className="text-[#47d8ff]">Cultural Transformation</CardTitle>
               </CardHeader>
               <CardContent className="space-y-3">
                 {[
@@ -172,7 +170,7 @@ export default function Home() {
             <Card className="bg-white/5 border-white/10 hover-elevate">
               <CardHeader>
                 <Star className="h-10 w-10 text-[#FB0000] mb-2" />
-                <CardTitle className="text-[#B2EBF9]">Experience Excellence</CardTitle>
+                <CardTitle className="text-[#47d8ff]">Experience Excellence</CardTitle>
               </CardHeader>
               <CardContent className="space-y-3">
                 {[
@@ -200,7 +198,7 @@ export default function Home() {
               <Card key={i} className="text-center bg-white/5 border-white/10">
                 <CardContent className="pt-6">
                   <item.icon className="h-10 w-10 mx-auto mb-3 text-[#FB0000]" />
-                  <div className="text-3xl font-bold text-[#B2EBF9] mb-1">{item.value}</div>
+                  <div className="text-3xl font-bold mb-1 text-[#47d8ff]">{item.value}</div>
                   <div className="text-sm text-[#AEA1EA]">{item.label}</div>
                 </CardContent>
               </Card>
@@ -208,7 +206,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* The Unified PXC System - WHITE background */}
       <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -337,7 +334,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Ideal Client Section - BLACK background */}
       <section className="py-20 bg-black relative overflow-hidden">
         <div className="absolute inset-0 opacity-10">
@@ -413,7 +409,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Why PXC vs Competition - WHITE background */}
       <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -481,7 +476,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* About Jennifer Radu - BLACK background */}
       <section className="py-20 bg-black">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -534,7 +528,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* Final CTA Section - WHITE background */}
       <section className="py-20 bg-white border-t border-gray-200" id="book-session">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
