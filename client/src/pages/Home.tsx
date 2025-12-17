@@ -7,6 +7,8 @@ import { motion } from "framer-motion";
 import jenniferHeadshot from "@assets/red_blazer_1765984670936.png";
 import unifiedPxcSystem from "@assets/unified_px_system_1765984964786.png";
 import impactImage from "@assets/impactLONG_-_Copy_1765984964782.png";
+import puzzlePyramidImage from "@assets/7_1765986339940.png";
+import patientsTosProfitsImage from "@assets/2_1765986297990.png";
 import medStaffTable from "@assets/MED_STAFF_TALKING_AT_TABLE_1765985324650.jpg";
 import threeStaffLaughing from "@assets/THREE_MED_STAFF_LAUGHNING_1765985348106.jpg";
 import adminAndMa from "@assets/ADMIN_AND_MA_1765985324649.jpg";
@@ -261,13 +263,16 @@ export default function Home() {
             </Card>
 
             {/* The Puzzle Pyramid */}
-            <Card className="border-2 border-[#0075C4]/30 hover-elevate bg-white">
-              <CardHeader className="text-center bg-[#0075C4]/5 rounded-t-lg">
-                <Sparkles className="h-12 w-12 mx-auto mb-2 text-[#0075C4]" />
+            <Card className="border-2 border-[#0075C4]/30 hover-elevate bg-white overflow-hidden">
+              <div className="h-48 overflow-hidden bg-black">
+                <img src={puzzlePyramidImage} alt="Puzzle Pyramid" className="w-full h-full object-contain" />
+              </div>
+              <CardHeader className="text-center">
+                <Sparkles className="h-10 w-10 mx-auto mb-2 text-[#0075C4]" />
                 <CardTitle className="text-black">The Puzzle Pyramid</CardTitle>
                 <CardDescription className="text-gray-600">Engage. Educate. Excel.</CardDescription>
               </CardHeader>
-              <CardContent className="pt-6">
+              <CardContent>
                 <ul className="space-y-4">
                   {[
                     { phase: "ENGAGE", desc: "Build Trust & Activate", details: "Assessment, stakeholder alignment, vision casting, team mobilization" },
@@ -285,13 +290,16 @@ export default function Home() {
             </Card>
 
             {/* From Patients to Profits */}
-            <Card className="border-2 border-[#AEA1EA]/50 hover-elevate bg-white">
-              <CardHeader className="text-center bg-[#AEA1EA]/10 rounded-t-lg">
-                <BookOpen className="h-12 w-12 mx-auto mb-2 text-[#7B68EE]" />
+            <Card className="border-2 border-[#AEA1EA]/50 hover-elevate bg-white overflow-hidden">
+              <div className="h-48 overflow-hidden bg-[#B2EBF9]">
+                <img src={patientsTosProfitsImage} alt="From Patients to Profits" className="w-full h-full object-contain" />
+              </div>
+              <CardHeader className="text-center">
+                <BookOpen className="h-10 w-10 mx-auto mb-2 text-[#7B68EE]" />
                 <CardTitle className="text-black">From Patients to Profits</CardTitle>
                 <CardDescription className="text-gray-600">16-Week Transformation Roadmap</CardDescription>
               </CardHeader>
-              <CardContent className="pt-6">
+              <CardContent>
                 <ul className="space-y-3">
                   {[
                     { icon: Users, text: "Loyal staff who stay and grow with you" },
@@ -423,7 +431,7 @@ export default function Home() {
               <thead>
                 <tr>
                   <th className="text-left p-4 bg-gray-100 border border-gray-200 font-semibold text-gray-700">What You Get</th>
-                  <th className="text-center p-4 bg-[#FB0000]/10 border border-gray-200 font-bold text-[#FB0000]">PXC</th>
+                  <th className="text-center p-4 bg-[#AEA1EA]/20 border border-gray-200 font-bold text-[#AEA1EA]">PXC</th>
                   <th className="text-center p-4 bg-gray-100 border border-gray-200 font-semibold text-gray-500">Traditional Consultants</th>
                 </tr>
               </thead>
@@ -435,16 +443,20 @@ export default function Home() {
                   { feature: "People-First Cultural Transformation", pxc: true, other: false },
                   { feature: "Ongoing Support & Community Access", pxc: true, other: false },
                   { feature: "Custom GPT Tools for Your Practice", pxc: true, other: false },
-                  { feature: "ROI-Focused Results Measurement", pxc: true, other: false },
-                  { feature: "Staff & Leadership Development Programs", pxc: true, other: false },
+                  { feature: "ROI-Focused Results Measurement", pxc: true, other: true },
+                  { feature: "Staff & Leadership Development Programs", pxc: true, other: true },
                 ].map((row, i) => (
                   <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-gray-50"}>
                     <td className="p-4 border border-gray-200 text-gray-700">{row.feature}</td>
                     <td className="p-4 border border-gray-200 text-center">
-                      <Check className="h-6 w-6 text-[#FB0000] mx-auto" />
+                      <Check className="h-6 w-6 text-[#AEA1EA] mx-auto" />
                     </td>
                     <td className="p-4 border border-gray-200 text-center">
-                      <X className="h-6 w-6 text-gray-300 mx-auto" />
+                      {row.other ? (
+                        <Check className="h-6 w-6 text-[#AEA1EA] mx-auto" />
+                      ) : (
+                        <X className="h-6 w-6 text-[#FB0000] mx-auto" />
+                      )}
                     </td>
                   </tr>
                 ))}
