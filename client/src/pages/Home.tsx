@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { ArrowRight, CheckCircle2, Users, TrendingUp, Award, Clock, Star, Zap, BookOpen, Shield, Heart, Target, Sparkles } from "lucide-react";
+import { ArrowRight, CheckCircle2, Users, TrendingUp, Clock, Star, Zap, BookOpen, Shield, Heart, Target, Sparkles, X, Check } from "lucide-react";
 import { Link } from "wouter";
 import { motion } from "framer-motion";
 
@@ -211,13 +211,13 @@ export default function Home() {
 
           <div className="grid lg:grid-cols-3 gap-8 mb-12">
             {/* The IMPACT Framework */}
-            <Card className="border-gray-200 hover-elevate">
-              <CardHeader className="text-center">
+            <Card className="border-2 border-[#FB0000]/30 hover-elevate bg-white">
+              <CardHeader className="text-center bg-[#FB0000]/5 rounded-t-lg">
                 <Target className="h-12 w-12 mx-auto mb-2 text-[#FB0000]" />
                 <CardTitle className="text-black">The IMPACT Framework</CardTitle>
-                <CardDescription>AI-Enhanced Healthcare Excellence</CardDescription>
+                <CardDescription className="text-gray-600">AI-Enhanced Healthcare Excellence</CardDescription>
               </CardHeader>
-              <CardContent>
+              <CardContent className="pt-6">
                 <ul className="space-y-2">
                   {[
                     { letter: "I", text: "Intelligent Assessment & Integration" },
@@ -239,21 +239,21 @@ export default function Home() {
             </Card>
 
             {/* The Puzzle Pyramid */}
-            <Card className="border-gray-200 hover-elevate">
-              <CardHeader className="text-center">
-                <Sparkles className="h-12 w-12 mx-auto mb-2 text-[#FB0000]" />
+            <Card className="border-2 border-[#0075C4]/30 hover-elevate bg-white">
+              <CardHeader className="text-center bg-[#0075C4]/5 rounded-t-lg">
+                <Sparkles className="h-12 w-12 mx-auto mb-2 text-[#0075C4]" />
                 <CardTitle className="text-black">The Puzzle Pyramid</CardTitle>
-                <CardDescription>Engage. Educate. Excel.</CardDescription>
+                <CardDescription className="text-gray-600">Engage. Educate. Excel.</CardDescription>
               </CardHeader>
-              <CardContent>
+              <CardContent className="pt-6">
                 <ul className="space-y-4">
                   {[
                     { phase: "ENGAGE", desc: "Build Trust & Activate", details: "Assessment, stakeholder alignment, vision casting, team mobilization" },
                     { phase: "EDUCATE", desc: "Grow Knowledge & Skills", details: "Knowledge transfer, skill development, cultural indoctrination, system mastery" },
                     { phase: "EXCEL", desc: "Optimize & Elevate", details: "Performance optimization, results measurement, continuous improvement" },
                   ].map((item, i) => (
-                    <li key={i} className="p-3 bg-gray-50 rounded-lg">
-                      <div className="font-bold text-[#FB0000] text-sm">{item.phase}</div>
+                    <li key={i} className="p-3 bg-gray-50 rounded-lg border border-gray-200">
+                      <div className="font-bold text-[#0075C4] text-sm">{item.phase}</div>
                       <div className="font-semibold text-black text-sm">{item.desc}</div>
                       <div className="text-xs text-gray-600 mt-1">{item.details}</div>
                     </li>
@@ -263,13 +263,13 @@ export default function Home() {
             </Card>
 
             {/* From Patients to Profits */}
-            <Card className="border-gray-200 hover-elevate">
-              <CardHeader className="text-center">
-                <BookOpen className="h-12 w-12 mx-auto mb-2 text-[#FB0000]" />
+            <Card className="border-2 border-[#AEA1EA]/50 hover-elevate bg-white">
+              <CardHeader className="text-center bg-[#AEA1EA]/10 rounded-t-lg">
+                <BookOpen className="h-12 w-12 mx-auto mb-2 text-[#7B68EE]" />
                 <CardTitle className="text-black">From Patients to Profits</CardTitle>
-                <CardDescription>16-Week Transformation Roadmap</CardDescription>
+                <CardDescription className="text-gray-600">16-Week Transformation Roadmap</CardDescription>
               </CardHeader>
-              <CardContent>
+              <CardContent className="pt-6">
                 <ul className="space-y-3">
                   {[
                     { icon: Users, text: "Loyal staff who stay and grow with you" },
@@ -277,14 +277,14 @@ export default function Home() {
                     { icon: TrendingUp, text: "Increased profits without more hours" },
                     { icon: Clock, text: "Work-life balance that's actually real" },
                   ].map((item, i) => (
-                    <li key={i} className="flex items-center space-x-3 p-2 bg-gray-50 rounded-lg">
-                      <item.icon className="h-5 w-5 text-[#FB0000] flex-shrink-0" />
+                    <li key={i} className="flex items-center space-x-3 p-2 bg-gray-50 rounded-lg border border-gray-200">
+                      <item.icon className="h-5 w-5 text-[#7B68EE] flex-shrink-0" />
                       <span className="text-sm text-gray-700">{item.text}</span>
                     </li>
                   ))}
                 </ul>
-                <div className="mt-4 p-3 bg-[#FB0000]/5 rounded-lg border border-[#FB0000]/20">
-                  <p className="text-xs text-center text-gray-600">
+                <div className="mt-4 p-3 bg-[#AEA1EA]/10 rounded-lg border border-[#AEA1EA]/30">
+                  <p className="text-xs text-center text-gray-700">
                     The complete system that takes you from chaos to clarity in 16 weeks
                   </p>
                 </div>
@@ -308,161 +308,207 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Your Path Forward - 7 Category Offers - BLACK background */}
+      {/* Ideal Client Section - BLACK background */}
       <section className="py-20 bg-black">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-white">
-              Your <span className="text-[#B2EBF9]">Path Forward</span>
+              Is This <span className="text-[#B2EBF9]">Right For You</span>?
             </h2>
             <p className="text-lg text-[#AEA1EA] max-w-3xl mx-auto">
-              Whether you need a quick win or a complete transformation, we have a solution designed for where you are right now.
+              We work best with practice owners who are ready to commit to real transformation—not quick fixes.
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {[
-              {
-                title: "The IMPACT Audit Starter Kit",
-                price: "FREE",
-                type: "Lead Magnet",
-                desc: "Start with the 5 Non-Negotiable AI Rules for staff to prevent compliance issues. Your first step toward transformation.",
-                cta: "Get Your Free Audit",
-                featured: false,
-              },
-              {
-                title: "The Puzzle Piece Operational Fix",
-                price: "$47",
-                type: "Quick Win",
-                desc: "Under-48-hour digital toolkit delivering immediate relief from a key operational bottleneck like phone management.",
-                cta: "Fix Your First Puzzle Piece",
-                featured: false,
-              },
-              {
-                title: "The IMPACT Culture Accelerator",
-                price: "$4,997",
-                type: "Core Program",
-                desc: "8-week deep dive into rebuilding team culture, integrating AI workflows, and making your practice self-sustaining.",
-                cta: "Accelerate Your Culture",
-                featured: true,
-              },
-              {
-                title: "The IMPACT Leadership Pivot Intensive",
-                price: "$2,500",
-                type: "Hybrid Coaching",
-                desc: "Curriculum plus two private 1:1 coaching sessions to overcome staff resistance and equip leaders to drive change.",
-                cta: "Pivot Your Leadership",
-                featured: false,
-              },
-              {
-                title: "Full-Scope Puzzle Pyramid Implementation",
-                price: "$10K+/mo",
-                type: "Premium Done-For-You",
-                desc: "Complete execution of the full PXC System—from operational foundation to leadership culture apex.",
-                cta: "Get Full Implementation",
-                featured: false,
-              },
-              {
-                title: "Practice Professionals Playground",
-                price: "Monthly",
-                type: "Community & Support",
-                desc: "Join a network of like-minded healthcare professionals with ongoing training, resources, and peer support.",
-                cta: "Join the Playground",
-                featured: false,
-              },
-            ].map((offer, i) => (
-              <Card 
-                key={i} 
-                className={`hover-elevate ${offer.featured ? 'bg-[#FB0000]/10 border-[#FB0000]/50 ring-2 ring-[#FB0000]/30' : 'bg-white/5 border-white/10'}`}
-                data-testid={`card-offer-${i}`}
-              >
-                <CardHeader>
-                  <div className="flex justify-between items-start mb-2">
-                    <span className={`text-xs font-semibold px-2 py-1 rounded ${offer.featured ? 'bg-[#FB0000] text-white' : 'bg-white/10 text-[#AEA1EA]'}`}>
-                      {offer.type}
-                    </span>
-                    <span className="text-xl font-bold text-[#B2EBF9]">{offer.price}</span>
+          <div className="grid md:grid-cols-2 gap-8">
+            {/* Right Fit */}
+            <Card className="bg-white/5 border-[#B2EBF9]/30 border-2">
+              <CardHeader>
+                <div className="flex items-center space-x-3">
+                  <div className="w-12 h-12 rounded-full bg-[#B2EBF9]/20 flex items-center justify-center">
+                    <Check className="h-6 w-6 text-[#B2EBF9]" />
                   </div>
-                  <CardTitle className="text-white text-lg">{offer.title}</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-sm text-[#AEA1EA] mb-4">{offer.desc}</p>
-                  <Button 
-                    className={`w-full ${offer.featured ? 'bg-[#FB0000] hover:bg-[#FB0000] text-white' : 'bg-white/10 hover:bg-white/20 text-white'}`}
-                    asChild
-                  >
-                    <Link href="/contact">
-                      {offer.cta}
-                    </Link>
-                  </Button>
-                </CardContent>
-              </Card>
-            ))}
+                  <CardTitle className="text-[#B2EBF9]">You're a Perfect Fit If...</CardTitle>
+                </div>
+              </CardHeader>
+              <CardContent className="space-y-4">
+                {[
+                  "You're a committed decision-maker (owner or provider-owner) willing to do whatever it takes to restore your practice",
+                  "You're open to AI, automation, and cultural overhaul to build a people-first, efficient environment",
+                  "You're willing to trust the process and not micromanage every step",
+                  "You can receive feedback without defensiveness, seeing it as part of growth",
+                  "You understand that real change takes time and are patient with the process",
+                  "You see us as an expert and strategic partner, not just a vendor",
+                  "You want a self-sustaining practice so you can focus on care, not chaos",
+                ].map((item, i) => (
+                  <div key={i} className="flex items-start space-x-3">
+                    <CheckCircle2 className="h-5 w-5 text-[#B2EBF9] flex-shrink-0 mt-0.5" />
+                    <span className="text-sm text-white">{item}</span>
+                  </div>
+                ))}
+              </CardContent>
+            </Card>
+
+            {/* Not a Fit */}
+            <Card className="bg-white/5 border-[#FB0000]/30 border-2">
+              <CardHeader>
+                <div className="flex items-center space-x-3">
+                  <div className="w-12 h-12 rounded-full bg-[#FB0000]/20 flex items-center justify-center">
+                    <X className="h-6 w-6 text-[#FB0000]" />
+                  </div>
+                  <CardTitle className="text-[#FB0000]">We're Not the Right Fit If...</CardTitle>
+                </div>
+              </CardHeader>
+              <CardContent className="space-y-4">
+                {[
+                  "You resist change, cling to outdated systems, or see staff as disposable",
+                  "You're a micromanager who won't release control or second-guesses every move",
+                  "You're looking for a quick fix without investing time, trust, or resources",
+                  "You're only interested in 'patching holes' rather than rebuilding the foundation",
+                  "You expect overnight results without commitment to the process",
+                  "You're not ready to take an honest look at what's broken",
+                  "You want someone to blame rather than a partner to grow with",
+                ].map((item, i) => (
+                  <div key={i} className="flex items-start space-x-3">
+                    <X className="h-5 w-5 text-[#FB0000] flex-shrink-0 mt-0.5" />
+                    <span className="text-sm text-[#AEA1EA]">{item}</span>
+                  </div>
+                ))}
+              </CardContent>
+            </Card>
           </div>
         </div>
       </section>
 
-      {/* About Jennifer Radu - WHITE background */}
+      {/* Why PXC vs Competition - WHITE background */}
       <section className="py-20 bg-white">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-black">
+              Why <span className="text-[#FB0000]">PXC</span> Stands Apart
+            </h2>
+            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+              Most consultants hand you a binder and disappear. We roll up our sleeves and build alongside you.
+            </p>
+          </div>
+
+          <div className="overflow-x-auto">
+            <table className="w-full border-collapse">
+              <thead>
+                <tr>
+                  <th className="text-left p-4 bg-gray-100 border border-gray-200 font-semibold text-gray-700">What You Get</th>
+                  <th className="text-center p-4 bg-[#FB0000]/10 border border-gray-200 font-bold text-[#FB0000]">PXC</th>
+                  <th className="text-center p-4 bg-gray-100 border border-gray-200 font-semibold text-gray-500">Traditional Consultants</th>
+                </tr>
+              </thead>
+              <tbody>
+                {[
+                  { feature: "20+ Years of Hands-On Healthcare Experience", pxc: true, other: false },
+                  { feature: "Proprietary AI-Integrated Frameworks", pxc: true, other: false },
+                  { feature: "Hands-On Implementation (Not Just Advice)", pxc: true, other: false },
+                  { feature: "People-First Cultural Transformation", pxc: true, other: false },
+                  { feature: "Ongoing Support & Community Access", pxc: true, other: false },
+                  { feature: "Custom GPT Tools for Your Practice", pxc: true, other: false },
+                  { feature: "ROI-Focused Results Measurement", pxc: true, other: false },
+                  { feature: "Staff & Leadership Development Programs", pxc: true, other: false },
+                ].map((row, i) => (
+                  <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-gray-50"}>
+                    <td className="p-4 border border-gray-200 text-gray-700">{row.feature}</td>
+                    <td className="p-4 border border-gray-200 text-center">
+                      <Check className="h-6 w-6 text-[#FB0000] mx-auto" />
+                    </td>
+                    <td className="p-4 border border-gray-200 text-center">
+                      <X className="h-6 w-6 text-gray-300 mx-auto" />
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <div className="mt-12 bg-black rounded-lg p-8">
+            <div className="grid md:grid-cols-3 gap-8 text-center">
+              <div>
+                <div className="text-3xl font-bold text-[#B2EBF9] mb-2">Binders & Reports</div>
+                <div className="text-[#AEA1EA]">What others give you</div>
+              </div>
+              <div className="flex items-center justify-center">
+                <ArrowRight className="h-8 w-8 text-[#FB0000]" />
+              </div>
+              <div>
+                <div className="text-3xl font-bold text-[#B2EBF9] mb-2">Transformation Partner</div>
+                <div className="text-[#AEA1EA]">What PXC delivers</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* About Jennifer Radu - BLACK background */}
+      <section className="py-20 bg-black">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
+            {/* Headshot placeholder */}
+            <div className="flex justify-center lg:justify-start">
+              <div className="relative">
+                <div className="w-64 h-64 md:w-80 md:h-80 rounded-full bg-gradient-to-br from-[#B2EBF9]/20 to-[#AEA1EA]/20 border-4 border-[#FB0000]/50 flex items-center justify-center overflow-hidden">
+                  <div className="text-center p-8">
+                    <div className="text-6xl md:text-7xl font-bold text-[#B2EBF9] mb-2">JR</div>
+                    <div className="text-sm text-[#AEA1EA]">CEO & Founder</div>
+                  </div>
+                </div>
+                <div className="absolute -bottom-4 -right-4 bg-[#FB0000] text-white px-4 py-2 rounded-full text-sm font-semibold">
+                  AI Authority Leader
+                </div>
+              </div>
+            </div>
+
             <div>
-              <h2 className="text-3xl sm:text-4xl font-bold mb-6 text-black">
-                Meet <span className="text-[#FB0000]">Jennifer Radu</span>
+              <h2 className="text-3xl sm:text-4xl font-bold mb-6 text-white">
+                Meet <span className="text-[#B2EBF9]">Jennifer Radu</span>
               </h2>
-              <p className="text-lg text-gray-700 mb-4">
+              <p className="text-lg text-[#AEA1EA] mb-4">
                 With over 20 years of frontline healthcare experience—from elementary school teacher to managing 8 urgent care clinics simultaneously—I've seen the chaos firsthand.
               </p>
-              <p className="text-lg text-gray-700 mb-4">
+              <p className="text-lg text-[#AEA1EA] mb-4">
                 I watched brilliant providers stuck in "survival mode," dealing with constant firefighting, staff burnout, and disorganized workflows that distract from patient care.
               </p>
-              <p className="text-lg text-gray-700 mb-6">
-                I started Patient eXperience Consulting because I realized most practices were trying to solve deep, systemic issues with band-aid solutions. <span className="font-semibold text-black">I wanted to build the system I wished I had—one that addresses root causes so providers can finally reclaim control.</span>
+              <p className="text-lg text-white mb-6 font-medium">
+                I started Patient eXperience Consulting because I realized most practices were trying to solve deep, systemic issues with band-aid solutions. I wanted to build the system I wished I had—one that addresses root causes so providers can finally reclaim control.
               </p>
-              <div className="flex flex-wrap gap-4">
+              <div className="flex flex-wrap gap-3 mb-6">
                 {[
-                  "200+ Healthcare Professionals Trained",
+                  "200+ Professionals Trained",
                   "UCAOA Accreditation Expert",
                   "Amazon Author",
                   "AI Integration Pioneer",
                 ].map((item, i) => (
-                  <span key={i} className="px-3 py-1 bg-[#FB0000]/10 text-[#FB0000] text-sm font-medium rounded-full">
+                  <span key={i} className="px-3 py-1 bg-[#FB0000]/20 text-[#FB0000] text-sm font-medium rounded-full border border-[#FB0000]/30">
                     {item}
                   </span>
                 ))}
               </div>
-            </div>
-            <div className="bg-black rounded-lg p-8">
-              <blockquote className="text-lg italic text-[#AEA1EA] mb-4">
+              <blockquote className="border-l-4 border-[#B2EBF9] pl-4 italic text-[#AEA1EA]">
                 "I am on a mission to reignite the passion that drew providers to medicine in the first place. With the right systems and the right heart, we can build a healthcare future that is as compassionate as it is cutting-edge."
               </blockquote>
-              <div className="flex items-center space-x-3">
-                <div className="w-12 h-12 rounded-full bg-[#FB0000] flex items-center justify-center text-white font-bold text-lg">
-                  JR
-                </div>
-                <div>
-                  <div className="font-semibold text-white">Jennifer Radu</div>
-                  <div className="text-sm text-[#B2EBF9]">CEO & Founder, Patient eXperience Consulting</div>
-                </div>
-              </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Final CTA Section - BLACK background */}
-      <section className="py-20 bg-black border-t border-[#FB0000]/20" id="book-session">
+      {/* Final CTA Section - WHITE background */}
+      <section className="py-20 bg-white border-t border-gray-200" id="book-session">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl sm:text-4xl font-bold mb-6 text-white">
-            Ready to Go From <span className="text-[#FB0000]">Burnout</span> to <span className="text-[#B2EBF9]">Breakthrough</span>?
+          <h2 className="text-3xl sm:text-4xl font-bold mb-6 text-black">
+            Ready to Go From <span className="text-[#FB0000]">Burnout</span> to <span className="text-[#0075C4]">Breakthrough</span>?
           </h2>
-          <p className="text-lg text-[#AEA1EA] mb-8 max-w-2xl mx-auto">
+          <p className="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">
             Stop struggling alone. Stop implementing tactics without a system. It's time to build a practice that runs without you—so you can get back to why you started.
           </p>
           
-          <Card className="text-left mb-8 bg-white/5 border-white/10">
+          <Card className="text-left mb-8 bg-gray-50 border-gray-200">
             <CardContent className="pt-6">
-              <p className="font-semibold mb-4 text-white">In your free Puzzle Pyramid Strategy Session, we'll show you:</p>
+              <p className="font-semibold mb-4 text-black">In your free Puzzle Pyramid Strategy Session, we'll show you:</p>
               <ul className="space-y-3 mb-6">
                 {[
                   "Where your practice is leaking time, money, and energy",
@@ -472,14 +518,14 @@ export default function Home() {
                 ].map((item, i) => (
                   <li key={i} className="flex items-start space-x-3">
                     <CheckCircle2 className="h-5 w-5 text-[#FB0000] flex-shrink-0 mt-0.5" />
-                    <span className="text-white">{item}</span>
+                    <span className="text-gray-700">{item}</span>
                   </li>
                 ))}
               </ul>
               
-              <div className="grid sm:grid-cols-2 gap-4 pt-4 border-t border-white/10">
+              <div className="grid sm:grid-cols-2 gap-4 pt-4 border-t border-gray-200">
                 <div className="space-y-2">
-                  <p className="font-semibold text-white">This session is:</p>
+                  <p className="font-semibold text-black">This session is:</p>
                   <ul className="space-y-1 text-sm">
                     {[
                       "Completely free—no strings attached",
@@ -489,7 +535,7 @@ export default function Home() {
                     ].map((item, i) => (
                       <li key={i} className="flex items-center space-x-2">
                         <CheckCircle2 className="h-4 w-4 text-[#FB0000]" />
-                        <span className="text-[#AEA1EA]">{item}</span>
+                        <span className="text-gray-600">{item}</span>
                       </li>
                     ))}
                   </ul>
@@ -497,8 +543,8 @@ export default function Home() {
                 <div className="flex items-center justify-center">
                   <div className="bg-[#FB0000]/10 border border-[#FB0000]/30 rounded-lg p-4 text-center">
                     <Shield className="h-8 w-8 mx-auto mb-2 text-[#FB0000]" />
-                    <p className="text-sm font-semibold text-white">For Committed Practice Owners</p>
-                    <p className="text-xs text-[#AEA1EA]">Ready to invest in real transformation</p>
+                    <p className="text-sm font-semibold text-black">For Committed Practice Owners</p>
+                    <p className="text-xs text-gray-600">Ready to invest in real transformation</p>
                   </div>
                 </div>
               </div>
@@ -517,8 +563,8 @@ export default function Home() {
             </Link>
           </Button>
 
-          <p className="mt-6 text-sm text-[#AEA1EA]">
-            Or start with the <Link href="/contact" className="text-[#B2EBF9] underline hover:text-white">Free IMPACT Audit Starter Kit</Link> to see immediate opportunities.
+          <p className="mt-6 text-sm text-gray-500">
+            Questions? Call us at <a href="tel:+19412974070" className="text-[#0075C4] font-medium hover:underline">(941) 297-4070</a> or email <a href="mailto:impact@patientexperienceconsulting.com" className="text-[#0075C4] font-medium hover:underline">impact@patientexperienceconsulting.com</a>
           </p>
         </div>
       </section>

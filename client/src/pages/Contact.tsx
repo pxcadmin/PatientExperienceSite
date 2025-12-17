@@ -76,11 +76,14 @@ export default function Contact() {
       {/* Hero Section - BLACK background */}
       <section className="relative py-20 bg-black">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <p className="text-lg text-[#AEA1EA] font-medium uppercase tracking-wider mb-4">
+            People First. AI Empowered. Results That Sustain.
+          </p>
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 text-white">
-            Let's Build Your Dream <span className="text-[#B2EBF9]">Practice</span>
+            From <span className="text-[#FB0000]">Burnout</span> to <span className="text-[#B2EBF9]">Breakthrough</span> Starts Here
           </h1>
           <p className="text-xl text-[#AEA1EA] mb-8 max-w-3xl mx-auto">
-            Schedule your free 45-minute Puzzle Pyramid Strategy Session and discover exactly where your practice is leaking time, money, and energy.
+            Schedule your free 45-minute Strategy Session and discover exactly where your practice is leaking time, money, and energy—and how to stop the chaos for good.
           </p>
         </div>
       </section>
@@ -237,10 +240,10 @@ export default function Contact() {
                       <div>
                         <div className="font-semibold mb-1 text-black">Email</div>
                         <a
-                          href="mailto:info@patientexperienceconsulting.com"
+                          href="mailto:impact@patientexperienceconsulting.com"
                           className="text-gray-600 hover:text-[#FB0000] transition-colors"
                         >
-                          info@patientexperienceconsulting.com
+                          impact@patientexperienceconsulting.com
                         </a>
                       </div>
                     </CardContent>
@@ -254,10 +257,10 @@ export default function Contact() {
                       <div>
                         <div className="font-semibold mb-1 text-black">Phone</div>
                         <a
-                          href="tel:+1234567890"
+                          href="tel:+19412974070"
                           className="text-gray-600 hover:text-[#FB0000] transition-colors"
                         >
-                          (123) 456-7890
+                          (941) 297-4070
                         </a>
                       </div>
                     </CardContent>

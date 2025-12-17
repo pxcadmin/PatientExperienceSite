@@ -64,7 +64,7 @@ export function Footer() {
           <div>
             <h3 className="font-semibold mb-4 text-white">Our Services</h3>
             <ul className="space-y-2 text-sm text-[#AEA1EA]">
-              <li>The Unified PX System</li>
+              <li>The Unified PXC System</li>
               <li>IMPACT Framework</li>
               <li>Puzzle Pyramid Deployment</li>
               <li>AI-Fueled PX Cycle</li>
@@ -80,21 +80,21 @@ export function Footer() {
               <li className="flex items-start space-x-2">
                 <Mail className="h-4 w-4 mt-0.5 text-[#FB0000]" />
                 <a
-                  href="mailto:info@patientexperienceconsulting.com"
+                  href="mailto:impact@patientexperienceconsulting.com"
                   className="text-sm text-[#AEA1EA] hover:text-[#B2EBF9] transition-colors"
                   data-testid="footer-link-email"
                 >
-                  info@patientexperienceconsulting.com
+                  impact@patientexperienceconsulting.com
                 </a>
               </li>
               <li className="flex items-start space-x-2">
                 <Phone className="h-4 w-4 mt-0.5 text-[#FB0000]" />
                 <a
-                  href="tel:+1234567890"
+                  href="tel:+19412974070"
                   className="text-sm text-[#AEA1EA] hover:text-[#B2EBF9] transition-colors"
                   data-testid="footer-link-phone"
                 >
-                  (123) 456-7890
+                  (941) 297-4070
                 </a>
               </li>
             </ul>

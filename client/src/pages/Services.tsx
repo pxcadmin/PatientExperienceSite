@@ -49,10 +49,10 @@ export default function Services() {
       <section className="relative py-20 bg-black">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 text-white">
-            The <span className="text-[#B2EBF9]">Unified PX System</span>
+            The <span className="text-[#B2EBF9]">Unified PXC System</span>
           </h1>
           <p className="text-xl text-[#AEA1EA] mb-8 max-w-3xl mx-auto">
-            A proprietary three-framework methodology that transforms practices from the inside out through a synergistic combination of AI-driven efficiency and human-centric leadership.
+            We guide overwhelmed practice owners from burnout and breakdown to people-first, high-performing practices where staff stay, patients return, and the business runs without you—restoring revenue, retention, and your sense of purpose.
           </p>
           <Button 
             size="lg" 
@@ -306,10 +306,10 @@ export default function Services() {
       <section className="py-20 bg-black">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl sm:text-4xl font-bold mb-6 text-white">
-            Ready to Experience the <span className="text-[#B2EBF9]">PXC Difference</span>?
+            Ready to Go From <span className="text-[#FB0000]">Burnout</span> to <span className="text-[#B2EBF9]">Breakthrough</span>?
           </h2>
           <p className="text-lg text-[#AEA1EA] mb-8 max-w-2xl mx-auto">
-            Join the growing community of medical practices that have discovered sustainable growth, enhanced reputation, and profound fulfillment.
+            Stop fighting fires. Start leading again. Join the growing community of medical practices that have discovered the power of people-first, AI-empowered transformation.
           </p>
           <Button 
             size="lg" 
