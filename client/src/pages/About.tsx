@@ -246,7 +246,7 @@ export default function About() {
               <CardHeader>
                 <CardTitle className="text-[#ff0000]">People-First, AI-Powered</CardTitle>
               </CardHeader>
-              <CardContent className="text-gray-700">
+              <CardContent className="text-[#72c0d6]">
                 We use AI not to replace human connection, but to free it—eliminating bottlenecks and giving staff more time to care.
               </CardContent>
             </Card>
@@ -255,7 +255,7 @@ export default function About() {
               <CardHeader>
                 <CardTitle className="text-[#fc0808]">Hands-On Transformation</CardTitle>
               </CardHeader>
-              <CardContent className="text-gray-700">
+              <CardContent className="text-[#72c0d6]">
                 We don't hand you binders and disappear. We roll up our sleeves and implement alongside your team.
               </CardContent>
             </Card>
@@ -264,7 +264,7 @@ export default function About() {
               <CardHeader>
                 <CardTitle className="text-[#fc0808]">Rooted in Lived Experience</CardTitle>
               </CardHeader>
-              <CardContent className="text-gray-700">
+              <CardContent className="text-[#72c0d6]">
                 Founded by Jennifer Radu, with over 20 years of hands-on medical practice management experience. We've lived the chaos firsthand—and we've built systems to replace it with clarity and growth.
               </CardContent>
             </Card>
@@ -273,7 +273,7 @@ export default function About() {
               <CardHeader>
                 <CardTitle className="text-[#fc0808]">Sustainable Excellence</CardTitle>
               </CardHeader>
-              <CardContent className="text-gray-700">
+              <CardContent className="text-[#72c0d6]">
                 Our frameworks are designed to evolve with your practice, so improvements last. We build systems that run without you constantly managing them.
               </CardContent>
             </Card>
