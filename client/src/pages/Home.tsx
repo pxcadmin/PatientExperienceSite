@@ -17,45 +17,32 @@ import lilGirlDoc from "@assets/lil_girl_doc_1766045950002.jpg";
 export default function Home() {
   return (
     <div className="flex flex-col">
-      {/* Hero Section - Dramatic "Layered Vision" Design */}
+      {/* Hero Section - Clean Black with Animated Cyan Rings */}
       <section className="relative min-h-[90vh] flex items-center overflow-hidden bg-black">
-        {/* Background Geometric Layers */}
-        {/* Layer 1: Large Red Gradient Square - Back */}
-        <motion.div 
-          className="absolute top-[-10%] left-[-15%] w-[70vw] h-[70vw] max-w-[800px] max-h-[800px] bg-gradient-to-br from-[#FB0000]/50 via-[#FB0000]/20 to-transparent rotate-12"
-          initial={{ opacity: 0, scale: 0.8, rotate: 0 }}
-          animate={{ opacity: 1, scale: 1, rotate: 12 }}
-          transition={{ duration: 1.2, ease: "easeOut" }}
-        />
-        
-        {/* Layer 3: Animated Cyan Ring/Glow - Behind Image */}
+        {/* Animated Cyan Ring 1 - Outer Ring with subtle movement */}
         <motion.div 
           className="absolute right-[5%] top-[20%] w-[350px] h-[350px] md:w-[500px] md:h-[500px] rounded-full ring-[12px] ring-[#47d8ff]/40 blur-sm"
           initial={{ opacity: 0, scale: 0.7 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 1.2, ease: "easeOut", delay: 0.3 }}
+          animate={{ 
+            opacity: [0.6, 0.8, 0.6], 
+            scale: [0.98, 1.02, 0.98],
+            x: [0, 5, 0],
+            y: [0, -5, 0]
+          }}
+          transition={{ duration: 6, ease: "easeInOut", repeat: Infinity }}
         />
         
-        {/* Layer 4: Secondary Cyan Pulse Ring */}
+        {/* Animated Cyan Ring 2 - Inner Ring with pulse */}
         <motion.div 
           className="absolute right-[8%] top-[23%] w-[300px] h-[300px] md:w-[440px] md:h-[440px] rounded-full ring-[6px] ring-[#47d8ff]/60"
           initial={{ opacity: 0, scale: 0.5 }}
-          animate={{ opacity: [0.4, 0.8, 0.4], scale: [0.95, 1.05, 0.95] }}
+          animate={{ 
+            opacity: [0.4, 0.9, 0.4], 
+            scale: [0.95, 1.05, 0.95],
+            x: [0, -3, 0],
+            y: [0, 3, 0]
+          }}
           transition={{ duration: 4, ease: "easeInOut", repeat: Infinity }}
-        />
-
-        {/* Small Accent Squares */}
-        <motion.div 
-          className="absolute bottom-[20%] left-[20%] w-16 h-16 bg-[#FB0000]/30 rotate-45"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.8, delay: 0.8 }}
-        />
-        <motion.div 
-          className="absolute top-[30%] right-[35%] w-8 h-8 border-2 border-[#47d8ff]/50 rotate-12"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.8, delay: 1 }}
         />
 
         {/* Main Content */}
@@ -88,7 +75,8 @@ export default function Home() {
               <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center pt-4">
                 <Button
                   size="lg"
-                  className="text-lg px-8 py-6 h-auto bg-[#FB0000] hover:bg-[#FB0000] text-black border-none transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]"
+                  className="text-lg px-8 py-6 h-auto bg-[#FB0000] hover:bg-[#FB0000] text-black font-extrabold border-none transition-all duration-300 hover:-translate-y-2 hover:scale-110 hover:shadow-[0_12px_40px_rgba(251,0,0,0.7)]"
+                  style={{ fontFamily: "'Nunito', sans-serif" }}
                   asChild
                   data-testid="button-book-session-hero"
                 >
@@ -99,8 +87,8 @@ export default function Home() {
                 </Button>
                 <Button
                   size="lg"
-                  variant="outline"
-                  className="text-lg px-8 py-6 h-auto border-[#47d8ff] text-[#47d8ff] hover:bg-[#47d8ff]/10 hover:text-[#47d8ff]"
+                  className="text-lg px-8 py-6 h-auto bg-[#AEA1EA]/30 border-2 border-[#AEA1EA] text-white font-bold transition-all duration-300 hover:bg-[#AEA1EA] hover:text-black hover:border-[#AEA1EA]"
+                  style={{ fontFamily: "'Nunito', sans-serif" }}
                   asChild
                   data-testid="button-free-audit"
                 >
