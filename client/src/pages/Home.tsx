@@ -424,7 +424,7 @@ export default function Home() {
             <table className="w-full border-collapse">
               <thead>
                 <tr>
-                  <th className="text-left p-4 bg-gray-100 border border-gray-200 font-semibold text-gray-700">What You Get</th>
+                  <th className="text-left p-4 border border-gray-200 font-semibold text-[#000000] bg-[#5cd4ff66]">What You Get</th>
                   <th className="text-center p-4 bg-[#AEA1EA]/20 border border-gray-200 font-bold text-[#000000]">PXC</th>
                   <th className="text-center p-4 border border-gray-200 font-semibold bg-[#ff00007a] text-[#000000]">Traditional Consultants</th>
                 </tr>
