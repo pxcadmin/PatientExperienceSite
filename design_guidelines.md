@@ -33,13 +33,13 @@ Based on PXC brand materials - use ONLY these colors:
 ## Typography
 
 ### Font Families
-- **Headings**: Modern sans-serif, bold weight (Inter, Manrope, or similar professional font)
+- **Headings**: Nunito, bold weight
   - Hero: 3.5rem - 4.5rem (56px-72px)
   - H1: 2.5rem - 3rem (40px-48px)
   - H2: 2rem - 2.25rem (32px-36px)
   - H3: 1.5rem - 1.75rem (24px-28px)
 
-- **Body**: Clean, readable sans-serif (same family, regular weight)
+- **Body**: Clean, readable Comfortaa regular
   - Large: 1.125rem (18px)
   - Base: 1rem (16px)
   - Small: 0.875rem (14px)

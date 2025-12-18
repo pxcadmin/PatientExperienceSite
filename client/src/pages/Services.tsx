@@ -266,7 +266,7 @@ export default function Services() {
                     <div className="text-xl font-bold text-[#FB0000] mb-2">
                       The Patient-Staff Powerhouse
                     </div>
-                    <p className="text-sm text-gray-600">
+                    <p className="text-sm text-[#69dfff]">
                       At the center of it all: thriving culture, loyal patients, and scalable operations. The cycle ensures improvements don't fade—they compound.
                     </p>
                   </div>
