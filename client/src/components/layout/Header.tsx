@@ -119,7 +119,7 @@ export function Header() {
                 <Button
                   key={link.href}
                   variant="ghost"
-                  className={`text-[#AEA1EA] hover:text-[#B2EBF9] hover:bg-white/5 text-xl font-bold ${location === link.href ? "bg-white/10 text-[#B2EBF9]" : ""}`}
+                  className={`text-[#AEA1EA] hover:text-[#B2EBF9] hover:bg-white/5 text-xl font-bold ${location === link.href ? "bg-white/10 text-[#47d8ff]" : ""}`}
                   style={{ fontFamily: 'Nunito, sans-serif' }}
                   asChild
                   data-testid={`link-${link.label.toLowerCase().replace(/\s+/g, '-')}`}
@@ -138,7 +138,7 @@ export function Header() {
           {/* CTA Button - Right */}
           <div className="hidden md:flex items-center ml-8">
             <Button
-              className="bg-[#FB0000] hover:bg-[#FB0000] text-white text-xl font-bold transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]"
+              className="bg-[#FB0000] hover:bg-[#FB0000] text-[#000000] text-xl font-bold transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]"
               style={{ fontFamily: 'Nunito, sans-serif' }}
               asChild
               data-testid="button-book-session"

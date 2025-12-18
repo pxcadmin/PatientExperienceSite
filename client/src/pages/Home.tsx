@@ -104,7 +104,7 @@ export default function Home() {
             <p className="text-xl font-bold text-white mb-4">
               You've lost the cultural and operational foundation that fuels excellence—leaving your team drained, your reputation fragile, and your mission slipping away.
             </p>
-            <p className="text-[#B2EBF9] font-semibold">
+            <p className="font-semibold text-[#47d8ff]">
               But it doesn't have to stay this way.
             </p>
           </div>
