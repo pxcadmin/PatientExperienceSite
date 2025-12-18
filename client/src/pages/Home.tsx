@@ -12,56 +12,78 @@ import patientsTosProfitsImage from "@assets/2_1765986297990.png";
 import medStaffTable from "@assets/MED_STAFF_TALKING_AT_TABLE_1765985324650.jpg";
 import threeStaffLaughing from "@assets/THREE_MED_STAFF_LAUGHNING_1765985348106.jpg";
 import adminAndMa from "@assets/ADMIN_AND_MA_1765985324649.jpg";
+import lilGirlDoc from "@assets/lil_girl_doc_1766045950002.jpg";
 
 export default function Home() {
   return (
     <div className="flex flex-col">
-      {/* Hero Section - BLACK background with cyan/violet text accents */}
-      <section className="relative min-h-[85vh] flex items-center justify-center overflow-hidden bg-black">
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center">
-          <motion.div 
-            className="space-y-8"
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, ease: "easeOut" }}
-          >
-            <p className="text-lg text-[#AEA1EA] font-medium uppercase tracking-wider">
-              People First. AI Empowered. Results That Sustain.
-            </p>
-            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-white">
-              From <span className="text-[#FB0000]">Burnout</span> to <span className="text-[#B2EBF9]">Breakthrough</span>
-            </h1>
-            <p className="text-xl sm:text-2xl text-[#AEA1EA] max-w-4xl mx-auto leading-relaxed">
-              We guide overwhelmed medical practice owners from chaos and exhaustion to people-first, high-performing practices where <span className="text-white font-semibold">staff stay, patients return, and the business runs without you</span>—restoring revenue, retention, and your sense of purpose.
-            </p>
-            <p className="text-lg text-white font-medium">
-              Stop fighting fires. Start leading again.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-4">
-              <Button
-                size="lg"
-                className="text-lg px-8 py-6 h-auto bg-[#FB0000] hover:bg-[#FB0000] text-white border-none transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]"
-                asChild
-                data-testid="button-book-session-hero"
-              >
-                <a href="#book-session">
-                  Book Your Free Strategy Session
-                  <ArrowRight className="ml-2 h-5 w-5" />
-                </a>
-              </Button>
-              <Button
-                size="lg"
-                variant="outline"
-                className="text-lg px-8 py-6 h-auto border-[#B2EBF9] text-[#B2EBF9] hover:bg-[#B2EBF9]/10 hover:text-[#B2EBF9]"
-                asChild
-                data-testid="button-free-audit"
-              >
-                <Link href="/contact">
-                  Get Your Free IMPACT Audit
-                </Link>
-              </Button>
-            </div>
-          </motion.div>
+      {/* Hero Section - BLACK background with image on right */}
+      <section className="relative min-h-[85vh] flex items-center overflow-hidden bg-black">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            {/* Text Content - Left Side */}
+            <motion.div 
+              className="space-y-8 text-center lg:text-left"
+              initial={{ opacity: 0, x: -30 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.7, ease: "easeOut" }}
+            >
+              <p className="text-lg text-[#AEA1EA] font-medium uppercase tracking-wider">
+                People First. AI Empowered. Results That Sustain.
+              </p>
+              <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-5xl xl:text-6xl font-bold tracking-tight text-white">
+                From <span className="text-[#FB0000]">Burnout</span> to <span className="text-[#47d8ff]">Breakthrough</span>
+              </h1>
+              <p className="text-xl sm:text-2xl text-[#AEA1EA] leading-relaxed">
+                We guide overwhelmed medical practice owners from chaos and exhaustion to people-first, high-performing practices where <span className="text-white font-semibold">staff stay, patients return, and the business runs without you</span>—restoring revenue, retention, and your sense of purpose.
+              </p>
+              <p className="text-lg text-white font-medium">
+                Stop fighting fires. Start leading again.
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center pt-4">
+                <Button
+                  size="lg"
+                  className="text-lg px-8 py-6 h-auto bg-[#FB0000] hover:bg-[#FB0000] text-black border-none transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]"
+                  asChild
+                  data-testid="button-book-session-hero"
+                >
+                  <a href="#book-session">
+                    Book Your Free Strategy Session
+                    <ArrowRight className="ml-2 h-5 w-5" />
+                  </a>
+                </Button>
+                <Button
+                  size="lg"
+                  variant="outline"
+                  className="text-lg px-8 py-6 h-auto border-[#47d8ff] text-[#47d8ff] hover:bg-[#47d8ff]/10 hover:text-[#47d8ff]"
+                  asChild
+                  data-testid="button-free-audit"
+                >
+                  <Link href="/contact">
+                    Get Your Free IMPACT Audit
+                  </Link>
+                </Button>
+              </div>
+            </motion.div>
+
+            {/* Image - Right Side */}
+            <motion.div 
+              className="hidden lg:flex justify-center lg:justify-end"
+              initial={{ opacity: 0, x: 30 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.7, ease: "easeOut", delay: 0.2 }}
+            >
+              <div className="relative">
+                {/* Red glow effect behind image */}
+                <div className="absolute inset-0 bg-[#FB0000]/20 blur-3xl rounded-full scale-75" />
+                <img 
+                  src={lilGirlDoc} 
+                  alt="Future of Healthcare - Young girl dressed as a doctor examining with magnifying glass" 
+                  className="relative z-10 max-h-[600px] w-auto object-contain rounded-lg shadow-2xl shadow-[#FB0000]/20"
+                />
+              </div>
+            </motion.div>
+          </div>
         </div>
       </section>
       {/* The Problem Section - with background image and overlay */}
