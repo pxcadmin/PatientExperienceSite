@@ -573,7 +573,7 @@ export default function Home() {
                   </ul>
                 </div>
                 <div className="flex items-center justify-center">
-                  <div className="bg-[#FB0000]/10 border border-[#FB0000]/30 rounded-lg p-4 text-center">
+                  <div className="border border-[#FB0000]/30 rounded-lg p-4 text-center bg-[#fb000030]">
                     <Shield className="h-8 w-8 mx-auto mb-2 text-[#FB0000]" />
                     <p className="text-sm font-semibold text-black">For Committed Practice Owners</p>
                     <p className="text-xs text-gray-600">Ready to invest in real transformation</p>
