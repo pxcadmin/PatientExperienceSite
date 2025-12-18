@@ -17,21 +17,66 @@ import lilGirlDoc from "@assets/lil_girl_doc_1766045950002.jpg";
 export default function Home() {
   return (
     <div className="flex flex-col">
-      {/* Hero Section - BLACK background with image on right */}
-      <section className="relative min-h-[85vh] flex items-center overflow-hidden bg-black">
+      {/* Hero Section - Dramatic "Layered Vision" Design */}
+      <section className="relative min-h-[90vh] flex items-center overflow-hidden bg-black">
+        {/* Background Geometric Layers */}
+        {/* Layer 1: Large Red Gradient Square - Back */}
+        <motion.div 
+          className="absolute top-[-10%] left-[-15%] w-[70vw] h-[70vw] max-w-[800px] max-h-[800px] bg-gradient-to-br from-[#FB0000]/50 via-[#FB0000]/20 to-transparent rotate-12"
+          initial={{ opacity: 0, scale: 0.8, rotate: 0 }}
+          animate={{ opacity: 1, scale: 1, rotate: 12 }}
+          transition={{ duration: 1.2, ease: "easeOut" }}
+        />
+        
+        {/* Layer 3: Animated Cyan Ring/Glow - Behind Image */}
+        <motion.div 
+          className="absolute right-[5%] top-[20%] w-[350px] h-[350px] md:w-[500px] md:h-[500px] rounded-full ring-[12px] ring-[#47d8ff]/40 blur-sm"
+          initial={{ opacity: 0, scale: 0.7 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 1.2, ease: "easeOut", delay: 0.3 }}
+        />
+        
+        {/* Layer 4: Secondary Cyan Pulse Ring */}
+        <motion.div 
+          className="absolute right-[8%] top-[23%] w-[300px] h-[300px] md:w-[440px] md:h-[440px] rounded-full ring-[6px] ring-[#47d8ff]/60"
+          initial={{ opacity: 0, scale: 0.5 }}
+          animate={{ opacity: [0.4, 0.8, 0.4], scale: [0.95, 1.05, 0.95] }}
+          transition={{ duration: 4, ease: "easeInOut", repeat: Infinity }}
+        />
+
+        {/* Small Accent Squares */}
+        <motion.div 
+          className="absolute bottom-[20%] left-[20%] w-16 h-16 bg-[#FB0000]/30 rotate-45"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.8, delay: 0.8 }}
+        />
+        <motion.div 
+          className="absolute top-[30%] right-[35%] w-8 h-8 border-2 border-[#47d8ff]/50 rotate-12"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.8, delay: 1 }}
+        />
+
+        {/* Main Content */}
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             {/* Text Content - Left Side */}
             <motion.div 
               className="space-y-8 text-center lg:text-left"
-              initial={{ opacity: 0, x: -30 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.7, ease: "easeOut" }}
+              initial={{ opacity: 0, y: 40 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, ease: "easeOut", delay: 0.4 }}
             >
-              <p className="text-lg text-[#AEA1EA] font-medium uppercase tracking-wider">
+              <motion.p 
+                className="text-lg text-[#AEA1EA] font-medium uppercase tracking-wider"
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ duration: 0.6, delay: 0.6 }}
+              >
                 People First. AI Empowered. Results That Sustain.
-              </p>
-              <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-5xl xl:text-6xl font-bold tracking-tight text-white">
+              </motion.p>
+              <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-5xl xl:text-6xl font-bold tracking-tight text-white leading-tight">
                 From <span className="text-[#FB0000]">Burnout</span> to <span className="text-[#47d8ff]">Breakthrough</span>
               </h1>
               <p className="text-xl sm:text-2xl text-[#AEA1EA] leading-relaxed">
@@ -66,25 +111,37 @@ export default function Home() {
               </div>
             </motion.div>
 
-            {/* Image - Right Side */}
+            {/* Image with Dramatic Framing - Right Side */}
             <motion.div 
               className="hidden lg:flex justify-center lg:justify-end"
-              initial={{ opacity: 0, x: 30 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.7, ease: "easeOut", delay: 0.2 }}
+              initial={{ opacity: 0, scale: 0.8 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 1, ease: "easeOut", delay: 0.5 }}
             >
               <div className="relative">
-                {/* Red glow effect behind image */}
-                <div className="absolute inset-0 bg-[#FB0000]/20 blur-3xl rounded-full scale-75" />
-                <img 
-                  src={lilGirlDoc} 
-                  alt="Future of Healthcare - Young girl dressed as a doctor examining with magnifying glass" 
-                  className="relative z-10 max-h-[600px] w-auto object-contain rounded-lg shadow-2xl shadow-[#FB0000]/20"
-                />
-              </div>
+                {/* Layered Frame Effect */}
+                {/* Back Frame - Red offset */}
+                <div className="absolute -top-6 -left-6 w-full h-full bg-gradient-to-br from-[#FB0000]/60 to-[#FB0000]/20 rounded-2xl rotate-3" />
+                
+                {/* Middle Frame - Cyan border glow */}
+                <div className="absolute -top-3 -right-3 w-full h-full border-4 border-[#47d8ff]/60 rounded-2xl -rotate-2 shadow-[0_0_40px_rgba(71,216,255,0.3)]" />
+                
+                {/* Image Container */}
+                <div className="relative bg-black/40 rounded-2xl p-2 border border-white/20 shadow-[0_25px_60px_rgba(0,0,0,0.7)]">
+                  <img 
+                    src={lilGirlDoc} 
+                    alt="Future of Healthcare - Young girl dressed as a doctor examining with magnifying glass" 
+                    className="max-h-[550px] w-auto object-contain rounded-xl"
+                  />
+                </div>
+                
+                </div>
             </motion.div>
           </div>
         </div>
+        
+        {/* Bottom Gradient Fade */}
+        <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-black to-transparent" />
       </section>
       {/* The Problem Section - with background image and overlay */}
       <section className="py-20 bg-white relative">
