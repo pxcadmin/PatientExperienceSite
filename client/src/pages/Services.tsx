@@ -262,7 +262,7 @@ export default function Services() {
                       )}
                     </div>
                   ))}
-                  <div className="bg-[#FB0000]/5 border border-[#FB0000]/20 rounded-lg p-6 text-center mt-8">
+                  <div className="border border-[#FB0000]/20 rounded-lg p-6 text-center mt-8 bg-[#fb000030]">
                     <div className="text-xl font-bold text-[#FB0000] mb-2">
                       The Patient-Staff Powerhouse
                     </div>
