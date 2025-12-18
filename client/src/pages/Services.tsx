@@ -72,7 +72,6 @@ export default function Services() {
           </Button>
         </div>
       </section>
-
       {/* Unified PXC System Visual - WHITE background */}
       <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -100,7 +99,6 @@ export default function Services() {
           </div>
         </div>
       </section>
-
       {/* The Puzzle Pyramid - WHITE background with bg image */}
       <section className="py-20 bg-white relative overflow-hidden">
         <div className="absolute inset-0 opacity-5">
@@ -180,7 +178,6 @@ export default function Services() {
           </div>
         </div>
       </section>
-
       {/* The IMPACT Framework - BLACK background with image */}
       <section className="py-20 bg-black relative overflow-hidden">
         <div className="absolute inset-0 opacity-10">
@@ -230,7 +227,6 @@ export default function Services() {
           </div>
         </div>
       </section>
-
       {/* The AI-Fueled PX Cycle - WHITE background */}
       <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -258,7 +254,7 @@ export default function Services() {
                         <span className="text-[#0075C4] font-bold">{i + 1}</span>
                       </div>
                       <div className="flex-1">
-                        <div className="font-bold text-black mb-1">{step.label}</div>
+                        <div className="mb-1 text-[#c78cff] font-semibold">{step.label}</div>
                         <p className="text-sm text-gray-600">{step.desc}</p>
                       </div>
                       {i < 3 && (
@@ -280,7 +276,6 @@ export default function Services() {
           </div>
         </div>
       </section>
-
       {/* Implementation Journey - BLACK background */}
       <section className="py-20 bg-black">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -316,7 +311,6 @@ export default function Services() {
           </div>
         </div>
       </section>
-
       {/* Service Areas CTA - WHITE background */}
       <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -352,7 +346,6 @@ export default function Services() {
           </div>
         </div>
       </section>
-
       {/* Final CTA - BLACK background */}
       <section className="py-20 bg-black">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
