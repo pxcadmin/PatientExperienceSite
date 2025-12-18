@@ -18,7 +18,7 @@ export default function Home() {
   return (
     <div className="flex flex-col">
       {/* Hero Section - Clean Black with Animated Cyan Rings */}
-      <section className="relative min-h-[90vh] flex items-center overflow-hidden bg-black">
+      <section className="relative min-h-[90vh] flex items-center overflow-hidden bg-black pt-[0px] pb-[0px] mt-[-29px] mb-[-29px]">
         {/* Animated Cyan Ring 1 - Outer Ring with subtle movement */}
         <motion.div 
           className="absolute right-[5%] top-[20%] w-[350px] h-[350px] md:w-[500px] md:h-[500px] rounded-full ring-[12px] ring-[#47d8ff]/40 blur-sm"
