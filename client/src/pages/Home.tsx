@@ -425,7 +425,7 @@ export default function Home() {
               <thead>
                 <tr>
                   <th className="text-left p-4 bg-gray-100 border border-gray-200 font-semibold text-gray-700">What You Get</th>
-                  <th className="text-center p-4 bg-[#AEA1EA]/20 border border-gray-200 font-bold text-[#AEA1EA]">PXC</th>
+                  <th className="text-center p-4 bg-[#AEA1EA]/20 border border-gray-200 font-bold text-[#000000]">PXC</th>
                   <th className="text-center p-4 bg-gray-100 border border-gray-200 font-semibold text-gray-500">Traditional Consultants</th>
                 </tr>
               </thead>
