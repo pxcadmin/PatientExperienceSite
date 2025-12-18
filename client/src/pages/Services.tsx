@@ -298,7 +298,7 @@ export default function Services() {
             ].map((item, i) => (
               <Card key={i} className="hover-elevate text-center bg-white/5 border-white/10">
                 <CardHeader>
-                  <div className="w-16 h-16 rounded-full bg-[#FB0000]/20 flex items-center justify-center mx-auto mb-4">
+                  <div className="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 bg-[#33f2ff57]">
                     <span className="text-3xl font-bold text-[#FB0000]">{item.step}</span>
                   </div>
                   <CardTitle className="text-lg text-white">{item.title}</CardTitle>
