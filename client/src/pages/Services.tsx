@@ -255,7 +255,7 @@ export default function Services() {
                       </div>
                       <div className="flex-1">
                         <div className="mb-1 text-[#c78cff] font-semibold">{step.label}</div>
-                        <p className="text-sm text-gray-600">{step.desc}</p>
+                        <p className="text-sm text-[#80e8ff]">{step.desc}</p>
                       </div>
                       {i < 3 && (
                         <div className="flex-shrink-0 text-2xl text-gray-400">→</div>
