@@ -10,6 +10,8 @@ import {
 } from "@/components/ui/dropdown-menu";
 import logoImage from "@assets/3D_LOGO_1765187876831.png";
 
+import Patient_eXperience_Consulting__Hoodies_ from "@assets/Patient eXperience Consulting (Hoodies).png";
+
 const FLORIDA_COUNTIES = [
   // Central Florida
   { name: "Orange County", slug: "orange", region: "Central Florida" },
@@ -53,9 +55,9 @@ export function Header() {
           <Link href="/" data-testid="link-home" className="mr-8">
             <div className="flex items-center hover-elevate rounded-md cursor-pointer">
               <img 
-                src={logoImage} 
+                src={Patient_eXperience_Consulting__Hoodies_} 
                 alt="Patient Experience Consulting - From Patients to Profits" 
-                className="h-48 w-auto ml-[-55px] mr-[-55px]"
+                className="h-48 w-auto ml-[0px] mr-[0px]"
               />
             </div>
           </Link>
