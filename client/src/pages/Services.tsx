@@ -1,12 +1,37 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Brain, Users2, LineChart, Cog, HeartHandshake, TrendingUp } from "lucide-react";
+import { ArrowRight, Brain, Users2, LineChart, Cog, HeartHandshake, TrendingUp, ChevronDown, MapPin } from "lucide-react";
 import { Link } from "wouter";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 
 import unifiedPxcSystem from "@assets/unified_px_system_1765984964786.png";
 import impactImage from "@assets/impactLONG_-_Copy_1765984964782.png";
 import threeStaffLaughing from "@assets/THREE_MED_STAFF_LAUGHNING_1765985348106.jpg";
 import adminAndMa from "@assets/ADMIN_AND_MA_1765985324649.jpg";
+
+const FLORIDA_COUNTIES = [
+  { name: "Orange County", slug: "orange", region: "Central Florida" },
+  { name: "Seminole County", slug: "seminole", region: "Central Florida" },
+  { name: "Lake County", slug: "lake", region: "Central Florida" },
+  { name: "Polk County", slug: "polk", region: "Central Florida" },
+  { name: "Volusia County", slug: "volusia", region: "Central Florida" },
+  { name: "Osceola County", slug: "osceola", region: "Central Florida" },
+  { name: "Miami-Dade County", slug: "miami-dade", region: "Southern Florida" },
+  { name: "Broward County", slug: "broward", region: "Southern Florida" },
+  { name: "Palm Beach County", slug: "palm-beach", region: "Southern Florida" },
+  { name: "Lee County", slug: "lee", region: "Southern Florida" },
+  { name: "Collier County", slug: "collier", region: "Southern Florida" },
+  { name: "Hillsborough County", slug: "hillsborough", region: "Southern Florida" },
+  { name: "Pinellas County", slug: "pinellas", region: "Southern Florida" },
+  { name: "Sarasota County", slug: "sarasota", region: "Southern Florida" },
+  { name: "Manatee County", slug: "manatee", region: "Southern Florida" },
+  { name: "Charlotte County", slug: "charlotte", region: "Southern Florida" },
+];
 
 export default function Services() {
   const impactFramework = [
@@ -281,30 +306,52 @@ export default function Services() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-white">
-              Your <span className="text-[#B2EBF9]">Restoration Journey</span>
+              Your <span className="text-[#47d8ff]">Restoration Journey</span>
             </h2>
             <p className="text-lg text-[#AEA1EA] max-w-3xl mx-auto">
               A proven, step-by-step process from chaos to clarity
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-6">
+          <div className="space-y-6">
             {[
-              { step: "1", title: "Strategy Session", desc: "45-minute free consultation to identify bottlenecks and quick wins" },
-              { step: "2", title: "Practice Diagnosis", desc: "Comprehensive assessment of patient journey, staff engagement, and workflows" },
-              { step: "3", title: "Treatment Plan", desc: "Custom roadmap with prioritized actions and ROI projections" },
-              { step: "4", title: "System Implementation", desc: "Deploy Unified PX System with ongoing assessment and adjustment" },
-              { step: "5", title: "Practice Playground", desc: "Ongoing support, training, and community for sustainable excellence" },
+              { 
+                step: "1", 
+                title: "Puzzle Pyramid Strategy Session", 
+                desc: "60-minute complimentary consultation to identify the top bottlenecks and pain points, suggested next steps, and custom roadmap with quick wins" 
+              },
+              { 
+                step: "2", 
+                title: "Practice Diagnosis", 
+                desc: "Comprehensive multi-day assessment of patient touchpoints, workflows, and operations through interviews, observations, team meetings, and surveys of both staff and patients" 
+              },
+              { 
+                step: "3", 
+                title: "Prescribed Treatment Plan", 
+                desc: "Custom plan of care composed of strategic operations, leadership development and training, and AI integration including milestones, prioritized actions, and ROI projections" 
+              },
+              { 
+                step: "4", 
+                title: "Unified PXC System Implementation", 
+                desc: "Deploy proprietary frameworks Puzzle Pyramid: Engage, Educate, Excel; IMPACT, and AI-Fueled, People Powered PX Cycle as well as integrating custom AI tools and systems using a hybrid model for ongoing assessment and adjustment virtually and on-site" 
+              },
+              { 
+                step: "5", 
+                title: "Practice Professionals Playground", 
+                desc: "Ongoing support, training, deliverables, coaching calls along with online office hours and community for sustainable excellence during the treatment plan as well as available for continued access rather than retainers" 
+              },
             ].map((item, i) => (
-              <Card key={i} className="hover-elevate text-center bg-white/5 border-white/10">
-                <CardHeader>
-                  <div className="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 bg-[#33f2ff57]">
-                    <span className="text-3xl font-bold text-[#FB0000]">{item.step}</span>
+              <Card key={i} className="hover-elevate bg-white/5 border-white/10">
+                <CardContent className="pt-6">
+                  <div className="flex items-start gap-6">
+                    <div className="flex-shrink-0 w-16 h-16 rounded-full flex items-center justify-center bg-[#47d8ff]/20">
+                      <span className="text-3xl font-bold text-[#FB0000]">{item.step}</span>
+                    </div>
+                    <div className="flex-1">
+                      <h3 className="text-xl font-bold text-[#47d8ff] mb-2">{item.title}</h3>
+                      <p className="text-[#AEA1EA]">{item.desc}</p>
+                    </div>
                   </div>
-                  <CardTitle className="text-lg text-white">{item.title}</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-sm text-[#AEA1EA]">{item.desc}</p>
                 </CardContent>
               </Card>
             ))}
@@ -315,23 +362,54 @@ export default function Services() {
       <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl sm:text-4xl font-bold mb-6 text-black">
-            Serving <span className="text-[#FB0000]">Central & Southern Florida</span>
+            Serving <span className="text-[#FB0000]">Practices Nationally</span>
           </h2>
-          <p className="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">
-            We proudly serve medical practices across all counties in Central and Southern Florida with location-specific expertise and support.
+          <p className="text-lg text-gray-600 mb-4 max-w-2xl mx-auto">
+            We treat practices in all states with localized expertise for the state of Florida.
           </p>
+          <div className="flex items-center justify-center gap-2 mb-8 text-gray-700">
+            <MapPin className="h-5 w-5 text-[#FB0000]" />
+            <span className="font-medium">Headquartered in Manatee County, Florida</span>
+          </div>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button 
-              size="lg" 
-              className="bg-[#FB0000] hover:bg-[#FB0000] text-white transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]"
-              asChild 
-              data-testid="button-view-locations"
-            >
-              <a href="#locations">
-                View Service Areas
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </a>
-            </Button>
+            <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <Button 
+                  size="lg" 
+                  className="bg-[#FB0000] hover:bg-[#FB0000] text-black font-bold transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]"
+                  data-testid="button-view-locations"
+                >
+                  View Service Areas
+                  <ChevronDown className="ml-2 h-5 w-5" />
+                </Button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="center" className="w-56 max-h-96 overflow-y-auto bg-white border-gray-200">
+                <div className="px-2 py-1.5">
+                  <div className="text-xs font-semibold text-[#AEA1EA] mb-1">
+                    Central Florida
+                  </div>
+                </div>
+                {FLORIDA_COUNTIES.filter(c => c.region === "Central Florida").map((county) => (
+                  <DropdownMenuItem key={county.slug} asChild className="text-gray-700 hover:text-[#FB0000] hover:bg-gray-50 focus:bg-gray-50 focus:text-[#FB0000] cursor-pointer">
+                    <Link href={`/services/${county.slug}`} data-testid={`link-service-county-${county.slug}`}>
+                      {county.name}
+                    </Link>
+                  </DropdownMenuItem>
+                ))}
+                <div className="px-2 py-1.5 mt-2">
+                  <div className="text-xs font-semibold text-[#AEA1EA] mb-1">
+                    Southern Florida
+                  </div>
+                </div>
+                {FLORIDA_COUNTIES.filter(c => c.region === "Southern Florida").map((county) => (
+                  <DropdownMenuItem key={county.slug} asChild className="text-gray-700 hover:text-[#FB0000] hover:bg-gray-50 focus:bg-gray-50 focus:text-[#FB0000] cursor-pointer">
+                    <Link href={`/services/${county.slug}`} data-testid={`link-service-county-${county.slug}`}>
+                      {county.name}
+                    </Link>
+                  </DropdownMenuItem>
+                ))}
+              </DropdownMenuContent>
+            </DropdownMenu>
             <Button 
               size="lg" 
               variant="outline" 
