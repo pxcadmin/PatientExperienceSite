@@ -461,7 +461,8 @@ export default function Home() {
           <div className="mt-12 bg-black rounded-lg p-8">
             <div className="grid md:grid-cols-3 gap-8 text-center">
               <div>
-                <div className="text-3xl font-bold text-[#47d8ff] mb-2">Binders & Reports</div>
+                <div className="text-3xl font-bold text-[#47d8ff] mb-2">Binders &
+                Reports</div>
                 <div className="text-[#AEA1EA]">What others give you</div>
               </div>
               <div className="flex items-center justify-center">
