@@ -469,7 +469,7 @@ export default function Home() {
                 <ArrowRight className="h-8 w-8 text-[#FB0000]" />
               </div>
               <div>
-                <div className="text-3xl font-bold text-[#47d8ff] mb-2">Transformation Partner</div>
+                <div className="text-3xl font-bold text-[#47d8ff] mt-[5px] mb-[5px] ml-[-29px] mr-[-29px]">Transformation Partner</div>
                 <div className="text-[#AEA1EA]">What PXC delivers</div>
               </div>
             </div>
