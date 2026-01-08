@@ -95,7 +95,7 @@ const FormLabel = React.forwardRef<
   return (
     <Label
       ref={ref}
-      className="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-[#b861ff]"
+      className="text-sm leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-[#c98aff] font-semibold"
       htmlFor={formItemId}
       {...props}
     />

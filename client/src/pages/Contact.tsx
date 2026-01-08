@@ -238,7 +238,7 @@ export default function Contact() {
                         <Mail className="h-6 w-6 text-[#FB0000]" />
                       </div>
                       <div>
-                        <div className="font-semibold mb-1 text-black">Email</div>
+                        <div className="font-semibold mb-1 text-[#AEA1EA]">Email</div>
                         <a
                           href="mailto:impact@patientexperienceconsulting.com"
                           className="text-gray-600 hover:text-[#FB0000] transition-colors"
@@ -255,7 +255,7 @@ export default function Contact() {
                         <Phone className="h-6 w-6 text-[#FB0000]" />
                       </div>
                       <div>
-                        <div className="font-semibold mb-1 text-black">Phone</div>
+                        <div className="font-semibold mb-1 text-[#AEA1EA]">Phone</div>
                         <a
                           href="tel:+19412974070"
                           className="text-gray-600 hover:text-[#FB0000] transition-colors"
@@ -272,7 +272,7 @@ export default function Contact() {
                         <MapPin className="h-6 w-6 text-[#FB0000]" />
                       </div>
                       <div>
-                        <div className="font-semibold mb-1 text-black">Service Area</div>
+                        <div className="font-semibold mb-1 text-[#AEA1EA]">Service Area</div>
                         <p className="text-gray-600">
                           Serving all of Central & Southern Florida
                         </p>
@@ -282,32 +282,32 @@ export default function Contact() {
                 </div>
               </div>
 
-              <Card className="bg-[#B2EBF9]/10 border-[#B2EBF9]/30">
+              <Card className="bg-[#AEA1EA]/10 border-[#AEA1EA]/30">
                 <CardHeader>
                   <CardTitle className="text-black">What Happens Next?</CardTitle>
                 </CardHeader>
                 <CardContent className="space-y-3">
                   <div className="flex items-start space-x-3">
-                    <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[#B2EBF9]/30 flex items-center justify-center text-[#0075C4] font-bold text-sm">
+                    <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[#AEA1EA] flex items-center justify-center text-[#47d8ff] font-bold text-sm">
                       1
                     </div>
-                    <p className="text-sm text-gray-600 pt-1">
+                    <p className="text-sm text-[#AEA1EA] pt-1">
                       We'll review your submission and reach out within 24 hours
                     </p>
                   </div>
                   <div className="flex items-start space-x-3">
-                    <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[#B2EBF9]/30 flex items-center justify-center text-[#0075C4] font-bold text-sm">
+                    <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[#AEA1EA] flex items-center justify-center text-[#47d8ff] font-bold text-sm">
                       2
                     </div>
-                    <p className="text-sm text-gray-600 pt-1">
+                    <p className="text-sm text-[#AEA1EA] pt-1">
                       We'll schedule your complimentary 45-minute Puzzle Pyramid Strategy Session
                     </p>
                   </div>
                   <div className="flex items-start space-x-3">
-                    <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[#B2EBF9]/30 flex items-center justify-center text-[#0075C4] font-bold text-sm">
+                    <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[#AEA1EA] flex items-center justify-center text-[#47d8ff] font-bold text-sm">
                       3
                     </div>
-                    <p className="text-sm text-gray-600 pt-1">
+                    <p className="text-sm text-[#AEA1EA] pt-1">
                       You'll walk away with a clear roadmap and actionable quick wins
                     </p>
                   </div>
