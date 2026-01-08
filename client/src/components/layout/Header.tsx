@@ -69,12 +69,13 @@ export function Header() {
           <nav className="hidden md:flex items-center space-x-4">
             {navLinks.map((link) => {
               if (link.hasDropdown) {
+                const isServicesActive = location === link.href || location.startsWith("/services/");
                 return (
                   <DropdownMenu key={link.href}>
                     <DropdownMenuTrigger asChild>
                       <Button
                         variant="ghost"
-                        className="text-[#AEA1EA] hover:text-[#B2EBF9] hover:bg-white/5 text-xl font-bold"
+                        className={`text-xl font-bold ${isServicesActive ? "bg-[#AEA1EA]/50 text-[#47d8ff]" : "text-[#AEA1EA] hover:text-[#47d8ff] hover:bg-[#AEA1EA]/30"}`}
                         style={{ fontFamily: 'Nunito, sans-serif' }}
                         data-testid="button-services-menu"
                       >
@@ -117,11 +118,12 @@ export function Header() {
                 );
               }
 
+              const isActive = location === link.href;
               return (
                 <Button
                   key={link.href}
                   variant="ghost"
-                  className={`text-[#AEA1EA] hover:text-[#47d8ff] hover:bg-white/5 text-xl font-bold ${location === link.href ? "bg-white/10 text-[#47d8ff]" : ""}`}
+                  className={`text-xl font-bold ${isActive ? "bg-[#AEA1EA]/50 text-[#47d8ff]" : "text-[#AEA1EA] hover:text-[#47d8ff] hover:bg-[#AEA1EA]/30"}`}
                   style={{ fontFamily: 'Nunito, sans-serif' }}
                   asChild
                   data-testid={`link-${link.label.toLowerCase().replace(/\s+/g, '-')}`}

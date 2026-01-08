@@ -322,7 +322,7 @@ export default function Contact() {
       <section className="py-20 bg-black">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl sm:text-4xl font-bold text-center mb-12 text-white">
-            Common <span className="text-[#B2EBF9]">Questions</span>
+            Common <span className="text-[#47d8ff]">Questions</span>
           </h2>
           
           <Accordion type="single" collapsible className="space-y-4">
