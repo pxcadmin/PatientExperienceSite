@@ -91,9 +91,9 @@ export default function Contact() {
       {/* Contact Form & Info - WHITE background */}
       <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid lg:grid-cols-5 gap-8">
-            {/* Contact Form - Takes 3 columns */}
-            <div className="lg:col-span-3">
+          <div className="grid lg:grid-cols-2 gap-12">
+            {/* Contact Form */}
+            <div>
               <h2 className="text-3xl font-bold mb-6 text-black">Send Us a Detailed Inquiry</h2>
               <Card className="border-gray-200">
                 <CardHeader>
@@ -112,7 +112,7 @@ export default function Contact() {
                           <FormItem>
                             <FormLabel className="text-black">Full Name</FormLabel>
                             <FormControl>
-                              <Input placeholder="Dr. Jane Smith" {...field} data-testid="input-name" className="w-full border-gray-300" />
+                              <Input placeholder="Dr. Jane Smith" {...field} data-testid="input-name" className="border-gray-300" />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -126,7 +126,7 @@ export default function Contact() {
                           <FormItem>
                             <FormLabel className="text-black">Email Address</FormLabel>
                             <FormControl>
-                              <Input type="email" placeholder="jane@example.com" {...field} data-testid="input-email" className="w-full border-gray-300" />
+                              <Input type="email" placeholder="jane@example.com" {...field} data-testid="input-email" className="border-gray-300" />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -140,7 +140,7 @@ export default function Contact() {
                           <FormItem>
                             <FormLabel className="text-black">Phone Number (Optional)</FormLabel>
                             <FormControl>
-                              <Input type="tel" placeholder="(555) 123-4567" {...field} data-testid="input-phone" className="w-full border-gray-300" />
+                              <Input type="tel" placeholder="(555) 123-4567" {...field} data-testid="input-phone" className="border-gray-300" />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -154,7 +154,7 @@ export default function Contact() {
                           <FormItem>
                             <FormLabel className="text-black">Practice Name (Optional)</FormLabel>
                             <FormControl>
-                              <Input placeholder="Smith Family Medicine" {...field} data-testid="input-practice" className="w-full border-gray-300" />
+                              <Input placeholder="Smith Family Medicine" {...field} data-testid="input-practice" className="border-gray-300" />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -169,7 +169,7 @@ export default function Contact() {
                             <FormLabel className="text-black">Inquiry Type</FormLabel>
                             <Select onValueChange={field.onChange} defaultValue={field.value}>
                               <FormControl>
-                                <SelectTrigger data-testid="select-inquiry-type" className="w-full border-gray-300">
+                                <SelectTrigger data-testid="select-inquiry-type" className="border-gray-300">
                                   <SelectValue placeholder="Select inquiry type" />
                                 </SelectTrigger>
                               </FormControl>
@@ -193,7 +193,7 @@ export default function Contact() {
                             <FormControl>
                               <Textarea
                                 placeholder="Tell us about your practice and what challenges you're facing..."
-                                className="w-full min-h-32 border-gray-300"
+                                className="min-h-32 border-gray-300"
                                 {...field}
                                 data-testid="input-message"
                               />
@@ -227,8 +227,8 @@ export default function Contact() {
               </Card>
             </div>
 
-            {/* Contact Info & Additional Details - Takes 2 columns */}
-            <div className="lg:col-span-2 flex flex-col justify-center space-y-8">
+            {/* Contact Info & Additional Details */}
+            <div className="space-y-8">
               <div>
                 <h3 className="text-2xl font-bold mb-6 text-black">Contact Information</h3>
                 <div className="space-y-4">
@@ -238,7 +238,7 @@ export default function Contact() {
                         <Mail className="h-6 w-6 text-[#FB0000]" />
                       </div>
                       <div>
-                        <div className="font-semibold mb-1 text-[#AEA1EA]">Email</div>
+                        <div className="font-semibold mb-1 text-black">Email</div>
                         <a
                           href="mailto:impact@patientexperienceconsulting.com"
                           className="text-gray-600 hover:text-[#FB0000] transition-colors"
@@ -255,7 +255,7 @@ export default function Contact() {
                         <Phone className="h-6 w-6 text-[#FB0000]" />
                       </div>
                       <div>
-                        <div className="font-semibold mb-1 text-[#AEA1EA]">Phone</div>
+                        <div className="font-semibold mb-1 text-black">Phone</div>
                         <a
                           href="tel:+19412974070"
                           className="text-gray-600 hover:text-[#FB0000] transition-colors"
@@ -272,7 +272,7 @@ export default function Contact() {
                         <MapPin className="h-6 w-6 text-[#FB0000]" />
                       </div>
                       <div>
-                        <div className="font-semibold mb-1 text-[#AEA1EA]">Service Area</div>
+                        <div className="font-semibold mb-1 text-black">Service Area</div>
                         <p className="text-gray-600">
                           Serving all of Central & Southern Florida
                         </p>
@@ -282,32 +282,32 @@ export default function Contact() {
                 </div>
               </div>
 
-              <Card className="bg-[#AEA1EA]/10 border-[#AEA1EA]/30">
+              <Card className="bg-[#B2EBF9]/10 border-[#B2EBF9]/30">
                 <CardHeader>
                   <CardTitle className="text-black">What Happens Next?</CardTitle>
                 </CardHeader>
                 <CardContent className="space-y-3">
                   <div className="flex items-start space-x-3">
-                    <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[#AEA1EA] flex items-center justify-center text-[#47d8ff] font-bold text-sm">
+                    <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[#B2EBF9]/30 flex items-center justify-center text-[#0075C4] font-bold text-sm">
                       1
                     </div>
-                    <p className="text-sm text-[#AEA1EA] pt-1">
+                    <p className="text-sm text-gray-600 pt-1">
                       We'll review your submission and reach out within 24 hours
                     </p>
                   </div>
                   <div className="flex items-start space-x-3">
-                    <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[#AEA1EA] flex items-center justify-center text-[#47d8ff] font-bold text-sm">
+                    <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[#B2EBF9]/30 flex items-center justify-center text-[#0075C4] font-bold text-sm">
                       2
                     </div>
-                    <p className="text-sm text-[#AEA1EA] pt-1">
+                    <p className="text-sm text-gray-600 pt-1">
                       We'll schedule your complimentary 45-minute Puzzle Pyramid Strategy Session
                     </p>
                   </div>
                   <div className="flex items-start space-x-3">
-                    <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[#AEA1EA] flex items-center justify-center text-[#47d8ff] font-bold text-sm">
+                    <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[#B2EBF9]/30 flex items-center justify-center text-[#0075C4] font-bold text-sm">
                       3
                     </div>
-                    <p className="text-sm text-[#AEA1EA] pt-1">
+                    <p className="text-sm text-gray-600 pt-1">
                       You'll walk away with a clear roadmap and actionable quick wins
                     </p>
                   </div>
