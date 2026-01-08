@@ -228,7 +228,7 @@ export default function Contact() {
             </div>
 
             {/* Contact Info & Additional Details */}
-            <div className="space-y-8">
+            <div className="flex flex-col justify-center space-y-8">
               <div>
                 <h3 className="text-2xl font-bold mb-6 text-black">Contact Information</h3>
                 <div className="space-y-4">

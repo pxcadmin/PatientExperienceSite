@@ -57,7 +57,7 @@ const CardContent = React.forwardRef<
   HTMLDivElement,
   React.HTMLAttributes<HTMLDivElement>
 >(({ className, ...props }, ref) => (
-  <div ref={ref} className="p-6 flex items-start space-x-4 pt-6 text-[#a366ff] bg-[#00000087]" {...props} />
+  <div ref={ref} className="p-6 flex items-start space-x-4 pt-6 text-[#a366ff] bg-[#000000]" {...props} />
 ))
 CardContent.displayName = "CardContent"
 
