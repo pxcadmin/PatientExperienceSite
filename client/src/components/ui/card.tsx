@@ -35,7 +35,7 @@ const CardTitle = React.forwardRef<
 >(({ className, ...props }, ref) => (
   <div
     ref={ref}
-    className="text-2xl leading-none tracking-tight text-[#ff0011] font-bold"
+    className="text-2xl leading-none tracking-tight font-bold text-[#ff0517]"
     {...props}
   />
 ))
