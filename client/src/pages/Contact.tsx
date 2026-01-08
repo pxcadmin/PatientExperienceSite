@@ -91,9 +91,9 @@ export default function Contact() {
       {/* Contact Form & Info - WHITE background */}
       <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid lg:grid-cols-2 gap-12">
-            {/* Contact Form */}
-            <div>
+          <div className="grid lg:grid-cols-5 gap-8">
+            {/* Contact Form - Takes 3 columns */}
+            <div className="lg:col-span-3">
               <h2 className="text-3xl font-bold mb-6 text-black">Send Us a Detailed Inquiry</h2>
               <Card className="border-gray-200">
                 <CardHeader>
@@ -227,8 +227,8 @@ export default function Contact() {
               </Card>
             </div>
 
-            {/* Contact Info & Additional Details */}
-            <div className="flex flex-col justify-center space-y-8">
+            {/* Contact Info & Additional Details - Takes 2 columns */}
+            <div className="lg:col-span-2 flex flex-col justify-center space-y-8">
               <div>
                 <h3 className="text-2xl font-bold mb-6 text-black">Contact Information</h3>
                 <div className="space-y-4">
