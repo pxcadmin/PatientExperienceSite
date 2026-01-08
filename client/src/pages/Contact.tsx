@@ -112,7 +112,7 @@ export default function Contact() {
                           <FormItem>
                             <FormLabel className="text-black">Full Name</FormLabel>
                             <FormControl>
-                              <Input placeholder="Dr. Jane Smith" {...field} data-testid="input-name" className="border-gray-300" />
+                              <Input placeholder="Dr. Jane Smith" {...field} data-testid="input-name" className="w-full border-gray-300" />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -126,7 +126,7 @@ export default function Contact() {
                           <FormItem>
                             <FormLabel className="text-black">Email Address</FormLabel>
                             <FormControl>
-                              <Input type="email" placeholder="jane@example.com" {...field} data-testid="input-email" className="border-gray-300" />
+                              <Input type="email" placeholder="jane@example.com" {...field} data-testid="input-email" className="w-full border-gray-300" />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -140,7 +140,7 @@ export default function Contact() {
                           <FormItem>
                             <FormLabel className="text-black">Phone Number (Optional)</FormLabel>
                             <FormControl>
-                              <Input type="tel" placeholder="(555) 123-4567" {...field} data-testid="input-phone" className="border-gray-300" />
+                              <Input type="tel" placeholder="(555) 123-4567" {...field} data-testid="input-phone" className="w-full border-gray-300" />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -154,7 +154,7 @@ export default function Contact() {
                           <FormItem>
                             <FormLabel className="text-black">Practice Name (Optional)</FormLabel>
                             <FormControl>
-                              <Input placeholder="Smith Family Medicine" {...field} data-testid="input-practice" className="border-gray-300" />
+                              <Input placeholder="Smith Family Medicine" {...field} data-testid="input-practice" className="w-full border-gray-300" />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -169,7 +169,7 @@ export default function Contact() {
                             <FormLabel className="text-black">Inquiry Type</FormLabel>
                             <Select onValueChange={field.onChange} defaultValue={field.value}>
                               <FormControl>
-                                <SelectTrigger data-testid="select-inquiry-type" className="border-gray-300">
+                                <SelectTrigger data-testid="select-inquiry-type" className="w-full border-gray-300">
                                   <SelectValue placeholder="Select inquiry type" />
                                 </SelectTrigger>
                               </FormControl>
@@ -193,7 +193,7 @@ export default function Contact() {
                             <FormControl>
                               <Textarea
                                 placeholder="Tell us about your practice and what challenges you're facing..."
-                                className="min-h-32 border-gray-300"
+                                className="w-full min-h-32 border-gray-300"
                                 {...field}
                                 data-testid="input-message"
                               />
