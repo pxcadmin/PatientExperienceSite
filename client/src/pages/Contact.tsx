@@ -154,7 +154,7 @@ export default function Contact() {
                           <FormItem>
                             <FormLabel className="text-black">Practice Name (Optional)</FormLabel>
                             <FormControl>
-                              <Input placeholder="Smith Family Medicine" {...field} data-testid="input-practice" className="border-gray-300" />
+                              <Input placeholder="Smith Family Medicine" {...field} value={field.value ?? ""} data-testid="input-practice" className="border-gray-300" />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -228,8 +228,8 @@ export default function Contact() {
             </div>
 
             {/* Contact Info & Additional Details */}
-            <div className="space-y-8">
-              <div>
+            <div className="flex flex-col justify-center">
+              <div className="mb-8">
                 <h3 className="text-2xl font-bold mb-6 text-black">Contact Information</h3>
                 <div className="space-y-4">
                   <Card className="hover-elevate border-gray-200">
@@ -238,7 +238,7 @@ export default function Contact() {
                         <Mail className="h-6 w-6 text-[#FB0000]" />
                       </div>
                       <div>
-                        <div className="font-semibold mb-1 text-black">Email</div>
+                        <div className="font-semibold mb-1 text-[#47d8ff]">Email</div>
                         <a
                           href="mailto:impact@patientexperienceconsulting.com"
                           className="text-gray-600 hover:text-[#FB0000] transition-colors"
@@ -255,7 +255,7 @@ export default function Contact() {
                         <Phone className="h-6 w-6 text-[#FB0000]" />
                       </div>
                       <div>
-                        <div className="font-semibold mb-1 text-black">Phone</div>
+                        <div className="font-semibold mb-1 text-[#47d8ff]">Phone</div>
                         <a
                           href="tel:+19412974070"
                           className="text-gray-600 hover:text-[#FB0000] transition-colors"
@@ -272,7 +272,7 @@ export default function Contact() {
                         <MapPin className="h-6 w-6 text-[#FB0000]" />
                       </div>
                       <div>
-                        <div className="font-semibold mb-1 text-black">Service Area</div>
+                        <div className="font-semibold mb-1 text-[#47d8ff]">Service Area</div>
                         <p className="text-gray-600">
                           Serving all of Central & Southern Florida
                         </p>
