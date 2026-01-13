@@ -599,7 +599,7 @@ export default function Home() {
           </p>
           
           <Card className="text-left mb-8 bg-gray-50 border-gray-200">
-            <CardContent className="pt-6">
+            <CardContent className="pt-6 bg-[#c9a3ff5e]">
               <p className="font-semibold mb-4 text-black">In your free Puzzle Pyramid Strategy Session, we'll show you:</p>
               <ul className="space-y-3 mb-6">
                 {[
