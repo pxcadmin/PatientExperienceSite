@@ -19,7 +19,7 @@ export function Footer() {
             </p>
             <div className="flex items-center space-x-2 text-sm text-[#AEA1EA]">
               <MapPin className="h-4 w-4 text-[#FB0000]" />
-              <span>Serving Central & Southern Florida</span>
+              <span className="text-[#ff0017]">Serving Central & Southern Florida</span>
             </div>
           </div>
 
