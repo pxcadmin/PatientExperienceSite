@@ -18,10 +18,10 @@ export default function Home() {
   return (
     <div className="flex flex-col">
       {/* Hero Section - Clean Black with Animated Cyan Rings */}
-      <section className="relative min-h-[90vh] flex items-center overflow-hidden bg-black pt-[0px] pb-[0px] mt-[-29px] mb-[-29px]">
+      <section className="relative min-h-[80vh] flex items-center overflow-hidden bg-black pt-0 pb-0 mt-[-29px] mb-[-29px]">
         {/* Animated Cyan Ring 1 - Outer Ring with subtle movement */}
         <motion.div 
-          className="absolute right-[5%] top-[20%] w-[350px] h-[350px] md:w-[500px] md:h-[500px] rounded-full ring-[12px] ring-[#47d8ff]/40 blur-sm"
+          className="absolute right-[5%] top-[15%] w-[350px] h-[350px] md:w-[500px] md:h-[500px] rounded-full ring-[12px] ring-[#47d8ff]/40 blur-sm"
           initial={{ opacity: 0, scale: 0.7 }}
           animate={{ 
             opacity: [0.6, 0.8, 0.6], 
@@ -34,7 +34,7 @@ export default function Home() {
         
         {/* Animated Cyan Ring 2 - Inner Ring with pulse */}
         <motion.div 
-          className="absolute right-[8%] top-[23%] w-[300px] h-[300px] md:w-[440px] md:h-[440px] rounded-full ring-[6px] ring-[#47d8ff]/60"
+          className="absolute right-[8%] top-[18%] w-[300px] h-[300px] md:w-[440px] md:h-[440px] rounded-full ring-[6px] ring-[#47d8ff]/60"
           initial={{ opacity: 0, scale: 0.5 }}
           animate={{ 
             opacity: [0.4, 0.9, 0.4], 
@@ -46,23 +46,15 @@ export default function Home() {
         />
 
         {/* Main Content */}
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 w-full">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             {/* Text Content - Left Side */}
             <motion.div 
-              className="space-y-8 text-center lg:text-left"
+              className="space-y-6 text-center lg:text-left"
               initial={{ opacity: 0, y: 40 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, ease: "easeOut", delay: 0.4 }}
             >
-              <motion.p 
-                className="text-lg text-[#AEA1EA] font-medium uppercase tracking-wider"
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ duration: 0.6, delay: 0.6 }}
-              >
-                People First. AI Empowered. Results That Sustain.
-              </motion.p>
               <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-5xl xl:text-6xl font-bold tracking-tight text-white leading-tight">
                 Medical Practice Consulting That Fixes Operations, Culture, and Burnout
               </h1>
@@ -72,10 +64,7 @@ export default function Home() {
               <p className="text-xl sm:text-2xl text-[#AEA1EA] leading-relaxed">
                 PXC helps outpatient medical practices eliminate staff burnout, improve retention, and streamline operations using practical AI and proven leadership systems.
               </p>
-              <p className="text-lg text-white font-medium">
-                Stop fighting fires. Start leading again.
-              </p>
-              <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center pt-4">
+              <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center pt-2">
                 <Button
                   size="lg"
                   className="text-lg px-8 py-6 h-auto bg-[#FB0000] hover:bg-[#FB0000] text-black font-extrabold border-none transition-all duration-300 hover:-translate-y-2 hover:scale-110 hover:shadow-[0_12px_40px_rgba(251,0,0,0.7)]"
