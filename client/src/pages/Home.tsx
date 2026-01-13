@@ -55,19 +55,19 @@ export default function Home() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, ease: "easeOut", delay: 0.4 }}
             >
-              <h1 className="sm:text-5xl md:text-6xl lg:text-5xl xl:text-6xl tracking-tight text-[#ff0000] font-extrabold text-[66px]">
-                Medical Practice Consulting That Fixes Operations, Culture, and Burnout
+              <h1 className="sm:text-5xl md:text-6xl lg:text-5xl xl:text-6xl tracking-tight font-extrabold text-[66px] leading-tight">
+                <span className="text-white">Medical Practice Consulting That Fixes</span> <span className="text-[#FB0000]">Operations, Culture,</span> <span className="text-white">and</span> <span className="text-[#FB0000]">Burnout</span>
               </h1>
               <h2 className="text-2xl sm:text-3xl text-[#47d8ff] leading-tight font-extrabold">
-                Patient experience consulting, leadership development, and AI integration for independent medical practices.
+                <span className="text-[#47d8ff]">Patient experience consulting, leadership development, and AI integration for</span> <span className="text-white">independent medical practices.</span>
               </h2>
               <p className="text-xl sm:text-2xl text-[#AEA1EA] leading-relaxed">
-                PXC helps outpatient medical practices eliminate staff burnout, improve retention, and streamline operations using practical AI and proven leadership systems.
+                PXC helps outpatient medical practices <span className="bg-white text-black font-bold px-1">eliminate staff burnout, improve retention, and streamline operations</span> using practical AI and proven leadership systems.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center pt-2">
                 <Button
                   size="lg"
-                  className="text-lg px-8 py-6 h-auto bg-[#FB0000] hover:bg-[#FB0000] text-black font-extrabold border-none transition-all duration-300 hover:-translate-y-2 hover:scale-110 hover:shadow-[0_12px_40px_rgba(251,0,0,0.7)]"
+                  className="text-lg px-8 py-6 h-auto bg-[#FB0000] hover:bg-[#FB0000] hover:text-white text-black font-extrabold border-none transition-all duration-300 hover:-translate-y-2 hover:scale-110 hover:shadow-[0_12px_40px_rgba(251,0,0,0.7)]"
                   style={{ fontFamily: "'Nunito', sans-serif" }}
                   asChild
                   data-testid="button-book-session-hero"
@@ -79,7 +79,7 @@ export default function Home() {
                 </Button>
                 <Button
                   size="lg"
-                  className="text-lg px-8 py-6 h-auto bg-[#AEA1EA]/30 border-2 border-[#AEA1EA] text-white font-bold transition-all duration-300 hover:bg-[#AEA1EA] hover:text-black hover:border-[#AEA1EA]"
+                  className="text-lg px-8 py-6 h-auto bg-[#AEA1EA]/30 border-2 border-[#AEA1EA] text-white font-bold transition-all duration-300 hover:bg-[#AEA1EA] hover:text-black hover:border-[#AEA1EA] hover:-translate-y-2 hover:scale-110 hover:shadow-[0_12px_40px_rgba(174,161,234,0.5)]"
                   style={{ fontFamily: "'Nunito', sans-serif" }}
                   asChild
                   data-testid="button-free-audit"
