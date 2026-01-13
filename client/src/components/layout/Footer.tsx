@@ -2,6 +2,8 @@ import { Link } from "wouter";
 import { Mail, Phone, MapPin } from "lucide-react";
 import logoImage from "@assets/3D_LOGO_1765187876831.png";
 
+import _75_75_lOGO from "@assets/75 75 lOGO.png";
+
 export function Footer() {
   return (
     <footer className="bg-black border-t border-white/10 mt-auto">
@@ -10,7 +12,7 @@ export function Footer() {
           {/* Company Info */}
           <div className="space-y-4">
             <img 
-              src={logoImage} 
+              src={_75_75_lOGO} 
               alt="Patient Experience Consulting" 
               className="h-16 w-auto"
             />
