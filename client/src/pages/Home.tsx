@@ -64,10 +64,13 @@ export default function Home() {
                 People First. AI Empowered. Results That Sustain.
               </motion.p>
               <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-5xl xl:text-6xl font-bold tracking-tight text-white leading-tight">
-                From <span className="text-[#FB0000]">Burnout</span> to <span className="text-[#47d8ff]">Breakthrough</span>
+                Medical Practice Consulting That Fixes Operations, Culture, and Burnout
               </h1>
+              <h2 className="text-2xl sm:text-3xl text-[#47d8ff] font-bold leading-tight">
+                Patient experience consulting, leadership development, and AI integration for independent medical practices.
+              </h2>
               <p className="text-xl sm:text-2xl text-[#AEA1EA] leading-relaxed">
-                We guide overwhelmed medical practice owners from chaos and exhaustion to people-first, high-performing practices where <span className="text-white font-semibold">staff stay, patients return, and the business runs without you</span>—restoring revenue, retention, and your sense of purpose.
+                PXC helps outpatient medical practices eliminate staff burnout, improve retention, and streamline operations using practical AI and proven leadership systems.
               </p>
               <p className="text-lg text-white font-medium">
                 Stop fighting fires. Start leading again.
