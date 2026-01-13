@@ -147,7 +147,7 @@ export default function Home() {
               "No time for strategic improvements, stuck in survival mode",
               "Neglected personal life—family time sacrificed, passion for medicine fading",
             ].map((item, i) => (
-              <div key={i} className="flex items-start space-x-3 p-4 rounded-md bg-white/90 border border-gray-200">
+              <div key={i} className="flex items-start space-x-3 p-4 rounded-md border border-gray-200 bg-[#87e5ff5e]">
                 <div className="flex-shrink-0 w-6 h-6 rounded-full bg-[#FB0000]/10 flex items-center justify-center">
                   <span className="text-[#FB0000] text-sm font-bold">!</span>
                 </div>
