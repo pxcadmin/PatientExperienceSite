@@ -55,8 +55,8 @@ export default function Home() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, ease: "easeOut", delay: 0.4 }}
             >
-              <h1 className="sm:text-5xl md:text-6xl lg:text-5xl xl:text-6xl tracking-tight font-extrabold text-[66px]">
-                <span className="text-white text-[66px]">Medical Practice Consulting That Fixes</span> <span className="text-[#FB0000] text-[66px]">Operations, Culture,</span> <span className="text-white text-[66px]">and</span> <span className="text-[#FB0000] text-[66px]">Burnout</span>
+              <h1 className="sm:text-5xl md:text-6xl lg:text-5xl xl:text-6xl tracking-tight font-extrabold text-[69px]">
+                <span className="text-white text-[69px]">Medical Practice Consulting That Fixes</span> <span className="text-[#FB0000] text-[69px]">Operations, Culture,</span> <span className="text-white text-[69px]">and</span> <span className="text-[#FB0000] text-[69px]">Burnout</span>
               </h1>
               <h2 className="text-2xl sm:text-3xl text-[#47d8ff] leading-tight font-extrabold">
                 <span className="text-[#47d8ff]">Patient experience consulting, leadership development, and AI integration for</span> <span className="text-[#47d8ff]">independent medical practices.</span>
@@ -572,8 +572,9 @@ export default function Home() {
                 {[
                   "200+ Professionals Trained",
                   "UCAOA Accreditation Expert",
-                  "Amazon Author",
+                  "Published Author",
                   "AI Integration Pioneer",
+                  "P.X. Expert",
                 ].map((item, i) => (
                   <span key={i} className="px-3 py-1 bg-[#FB0000]/20 text-[#FB0000] text-sm font-medium rounded-full border border-[#FB0000]/30">
                     {item}
