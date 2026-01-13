@@ -55,7 +55,7 @@ export default function Home() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, ease: "easeOut", delay: 0.4 }}
             >
-              <h1 className="sm:text-5xl md:text-6xl lg:text-5xl xl:text-6xl tracking-tight font-extrabold text-[66px] leading-tight">
+              <h1 className="sm:text-5xl md:text-6xl lg:text-5xl xl:text-6xl tracking-tight font-extrabold text-[76px] leading-tight">
                 <span className="text-white">Medical Practice Consulting That Fixes</span> <span className="text-[#FB0000]">Operations, Culture,</span> <span className="text-white">and</span> <span className="text-[#FB0000]">Burnout</span>
               </h1>
               <h2 className="text-2xl sm:text-3xl text-[#47d8ff] leading-tight font-extrabold">
