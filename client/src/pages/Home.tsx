@@ -58,7 +58,7 @@ export default function Home() {
               <h1 className="sm:text-5xl md:text-6xl lg:text-5xl xl:text-6xl tracking-tight font-extrabold text-[69px]">
                 <span className="text-white text-[69px]">Medical Practice Consulting That Fixes</span> <span className="text-[#FB0000] text-[66px]">Operations, Culture,</span> <span className="text-white text-[69px]">and</span> <span className="text-[#FB0000] text-[66px]">Burnout</span>
               </h1>
-              <h2 className="sm:text-3xl text-[#47d8ff] font-extrabold text-[40px]">
+              <h2 className="sm:text-3xl text-[#47d8ff] font-extrabold text-[30px]">
                 <span className="text-[#47d8ff] font-bold text-[40px]">Patient experience consulting, leadership development, and AI integration for</span> <span className="text-[#47d8ff] font-bold text-[42px]">independent medical practices.</span>
               </h2>
               <p className="text-xl sm:text-2xl text-[#AEA1EA] leading-relaxed">
