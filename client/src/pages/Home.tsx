@@ -61,7 +61,7 @@ export default function Home() {
               <h1 className="text-[42px] sm:text-[52px] lg:text-[56px] xl:text-[62px] tracking-tight font-extrabold leading-[1.1]">
                 <span className="text-white">From Experience Instability to</span> <span className="text-[#FB0000]">Operational Excellence</span>
               </h1>
-              <h2 className="text-[24px] sm:text-[28px] lg:text-[32px] text-[#47d8ff] font-bold leading-tight">Restore Your Medical Practice Without Sacrificing 
+              <h2 className="text-[24px] sm:text-[28px] lg:text-[32px] font-bold leading-tight text-[#ffffff]">Restore Your Medical Practice Without Sacrificing 
               Patient Care</h2>
               <p className="text-base text-[#AEA1EA] leading-snug">
                 For Florida medical practice owners facing burnout, staff turnover, and inconsistent patient experiences — there's a proven path to stability. PXC helps practices eliminate experience instability using the <span className="text-[#47d8ff] font-semibold">Unified PX System™</span> — an AI-fueled, people-powered framework built by healthcare insiders.
