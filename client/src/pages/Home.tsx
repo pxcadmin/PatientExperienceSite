@@ -49,63 +49,62 @@ export default function Home() {
         />
 
         {/* Main Content - Full width with edge-to-edge layout */}
-        <div className="relative z-10 w-full px-4 sm:px-8 lg:px-12 xl:px-16 py-4 text-[#3dd9fc]">
-          <div className="grid lg:grid-cols-[1fr_auto] gap-8 items-center">
+        <div className="relative z-10 w-full px-4 sm:px-8 lg:px-12 xl:px-16 py-2 text-[#3dd9fc]">
+          <div className="grid lg:grid-cols-[1fr_auto] gap-6 items-center">
             {/* Text Content - Left Side - Pushed to far left */}
             <motion.div 
-              className="space-y-3 text-left max-w-[55%]"
+              className="space-y-1.5 text-left max-w-[55%]"
               initial={{ opacity: 0, y: 40 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, ease: "easeOut", delay: 0.4 }}
             >
-              <h1 className="text-[42px] sm:text-[52px] lg:text-[56px] xl:text-[62px] tracking-tight font-extrabold leading-[1.1]">
+              <h1 className="text-[32px] sm:text-[40px] lg:text-[44px] xl:text-[48px] tracking-tight font-extrabold leading-[1.1]">
                 <span className="text-white">From Experience Instability to</span> <span className="text-[#FB0000]">Operational Excellence</span>
               </h1>
-              <h2 className="text-[24px] sm:text-[28px] lg:text-[32px] font-bold leading-tight text-[#ffffff]">Restore Your Medical Practice Without Sacrificing 
-              Patient Care</h2>
-              <p className="text-base text-[#AEA1EA] leading-snug">
+              <h2 className="text-[18px] sm:text-[20px] lg:text-[24px] font-bold leading-tight text-[#ffffff]">Restore Your Medical Practice Without Sacrificing Patient Care</h2>
+              <p className="text-sm text-[#AEA1EA] leading-snug">
                 For Florida medical practice owners facing burnout, staff turnover, and inconsistent patient experiences — there's a proven path to stability. PXC helps practices eliminate experience instability using the <span className="text-[#47d8ff] font-semibold">Unified PX System™</span> — an AI-fueled, people-powered framework built by healthcare insiders.
               </p>
               
               {/* Trust Badges - All in one row */}
-              <div className="flex flex-wrap gap-2 items-center">
+              <div className="flex flex-wrap gap-1.5 items-center">
                 {[
                   "HIPAA-Compliant",
                   "20+ Years Experience",
                   "AI-Powered, Human-Led",
                   "Nationwide",
                 ].map((badge, i) => (
-                  <span key={i} className="px-2 py-0.5 bg-[#47d8ff]/20 text-[#47d8ff] text-xs font-medium rounded-full border border-[#47d8ff]/30 flex items-center gap-1 whitespace-nowrap">
-                    <CheckCircle2 className="h-3 w-3" />
+                  <span key={i} className="px-1.5 py-0.5 bg-[#47d8ff]/20 text-[#47d8ff] text-[9px] font-medium rounded-full border border-[#47d8ff]/30 flex items-center gap-0.5 whitespace-nowrap">
+                    <CheckCircle2 className="h-2.5 w-2.5" />
                     {badge}
                   </span>
                 ))}
               </div>
-              <div className="flex items-center gap-2">
+              <div className="flex items-center gap-1.5">
                 <div className="flex">
                   {[1,2,3,4,5].map((_, i) => (
-                    <Star key={i} className="h-4 w-4 text-yellow-400 fill-yellow-400" />
+                    <Star key={i} className="h-3 w-3 text-yellow-400 fill-yellow-400" />
                   ))}
                 </div>
-                <span className="text-white/80 text-xs">4.9/5 Trusted by Leading Medical Practices</span>
+                <span className="text-white/80 text-[10px]">4.9/5 Trusted by Leading Medical Practices</span>
               </div>
 
-              <div className="flex flex-row gap-3 items-center pt-1">
+              <div className="flex flex-row gap-2 items-center pt-0.5">
                 <Button
-                  size="lg"
-                  className="text-sm px-5 py-4 h-auto bg-[#FB0000] hover:bg-[#FB0000] hover:text-white text-black font-extrabold border-none transition-all duration-300 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_30px_rgba(251,0,0,0.6)]"
+                  size="sm"
+                  className="text-xs px-3 py-1.5 h-auto bg-[#FB0000] hover:bg-[#FB0000] hover:text-white text-black font-extrabold border-none transition-all duration-300 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_30px_rgba(251,0,0,0.6)]"
                   style={{ fontFamily: "'Nunito', sans-serif" }}
                   asChild
                   data-testid="button-book-session-hero"
                 >
                   <a href="#strategy-session">
                     Book Your Free Strategy Session
-                    <ArrowRight className="ml-1 h-4 w-4" />
+                    <ArrowRight className="ml-1 h-3 w-3" />
                   </a>
                 </Button>
                 <Button
-                  size="lg"
-                  className="text-sm px-5 py-4 h-auto bg-[#AEA1EA]/30 border-2 border-[#AEA1EA] text-white font-bold transition-all duration-300 hover:bg-[#AEA1EA] hover:text-black hover:border-[#AEA1EA] hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_30px_rgba(174,161,234,0.4)]"
+                  size="sm"
+                  className="text-xs px-3 py-1.5 h-auto bg-[#AEA1EA]/30 border border-[#AEA1EA] text-white font-bold transition-all duration-300 hover:bg-[#AEA1EA] hover:text-black hover:border-[#AEA1EA] hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_30px_rgba(174,161,234,0.4)]"
                   style={{ fontFamily: "'Nunito', sans-serif" }}
                   asChild
                   data-testid="button-free-assessment"
@@ -116,10 +115,9 @@ export default function Home() {
                 </Button>
               </div>
               
-              {/* Guarantee - Compact */}
-              <div className="pt-2 border-t border-white/10">
-                <p className="text-white font-bold text-xs">No contracts. No hidden fees. Zero failed implementations.</p>
-                <p className="text-white/70 text-[11px] mt-0.5">90-day results guarantee: If you don't see measurable improvement, we work with you until you do — at no additional cost.</p>
+              {/* Guarantee - Single compact line */}
+              <div className="pt-1 border-t border-white/10">
+                <p className="text-white/80 text-[10px]"><span className="font-bold text-white">No contracts. No hidden fees.</span> 90-day results guarantee or we work until you see improvement — free.</p>
               </div>
             </motion.div>
 
@@ -133,17 +131,17 @@ export default function Home() {
               <div className="relative mr-[-40px]">
                 {/* Layered Frame Effect */}
                 {/* Back Frame - Red offset */}
-                <div className="absolute -top-5 -left-5 w-full h-full bg-gradient-to-br from-[#FB0000]/60 to-[#FB0000]/20 rounded-2xl rotate-3" />
+                <div className="absolute -top-4 -left-4 w-full h-full bg-gradient-to-br from-[#FB0000]/60 to-[#FB0000]/20 rounded-2xl rotate-3" />
                 
                 {/* Middle Frame - Cyan border glow */}
-                <div className="absolute -top-2 -right-2 w-full h-full border-4 border-[#47d8ff]/60 rounded-2xl -rotate-2 shadow-[0_0_40px_rgba(71,216,255,0.3)]" />
+                <div className="absolute -top-2 -right-2 w-full h-full border-3 border-[#47d8ff]/60 rounded-2xl -rotate-2 shadow-[0_0_30px_rgba(71,216,255,0.3)]" />
                 
                 {/* Image Container */}
-                <div className="relative bg-black/40 rounded-2xl p-2 border border-white/20 shadow-[0_25px_60px_rgba(0,0,0,0.7)]">
+                <div className="relative bg-black/40 rounded-2xl p-1.5 border border-white/20 shadow-[0_20px_50px_rgba(0,0,0,0.7)]">
                   <img 
                     src={lilGirlDoc} 
                     alt="Future of Healthcare - Young girl dressed as a doctor examining with magnifying glass" 
-                    className="max-h-[420px] w-auto object-contain rounded-xl"
+                    className="max-h-[320px] w-auto object-contain rounded-xl"
                   />
                 </div>
               </div>
@@ -152,7 +150,7 @@ export default function Home() {
         </div>
         
         {/* Bottom Gradient Fade - Reduced */}
-        <div className="absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-black to-transparent" />
+        <div className="absolute bottom-0 left-0 right-0 h-12 bg-gradient-to-t from-black to-transparent" />
       </section>
       {/* Problem Section - Experience Instability */}
       <section className="py-20 bg-white relative">
