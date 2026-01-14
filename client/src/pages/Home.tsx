@@ -155,7 +155,7 @@ export default function Home() {
       </section>
       {/* Problem Section - Experience Instability */}
       <section className="py-20 bg-white relative">
-        <div className="absolute inset-0 opacity-15">
+        <div className="absolute inset-0 opacity-40">
           <img src={medStaffTable} alt="" className="w-full h-full object-cover" />
         </div>
         <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
