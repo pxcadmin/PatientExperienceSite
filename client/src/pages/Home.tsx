@@ -59,7 +59,7 @@ export default function Home() {
                 <span className="text-white text-[69px]">Medical Practice Consulting That Fixes</span> <span className="text-[#FB0000] text-[66px]">Operations, Culture,</span> <span className="text-white text-[69px]">and</span> <span className="text-[#FB0000] text-[66px]">Burnout</span>
               </h1>
               <h2 className="sm:text-3xl text-[#47d8ff] font-extrabold text-[37px]">
-                <span className="text-[#47d8ff] text-[37px] font-bold">Patient experience consulting, leadership development, and AI integration for</span> <span className="text-[#47d8ff] text-[37px] font-bold">independent medical practices.</span>
+                <span className="text-[#47d8ff] text-[37px] font-bold">Patient experience consulting, leadership development, and AI integration for</span> <span className="text-[#47d8ff] font-bold text-[42px]">independent medical practices.</span>
               </h2>
               <p className="text-xl sm:text-2xl text-[#AEA1EA] leading-relaxed">
                 PXC helps outpatient medical practices <span className="bg-white text-black font-bold px-1">eliminate staff burnout, improve retention, and streamline operations</span> using practical AI and proven leadership systems.
