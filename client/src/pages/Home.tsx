@@ -61,7 +61,7 @@ export default function Home() {
               <h2 className="sm:text-3xl text-[#47d8ff] font-extrabold text-[38px] max-w-5xl mx-auto lg:mx-0">
                 <span className="text-[#47d8ff] font-bold text-[38px]">Patient experience consulting, leadership development, and AI integration for</span> <span className="text-[#47d8ff] font-bold text-[38px]">independent medical practices.</span>
               </h2>
-              <p className="text-xl sm:text-2xl text-[#AEA1EA] leading-relaxed max-w-3xl mx-auto lg:mx-0">
+              <p className="text-xl sm:text-2xl text-[#AEA1EA] leading-relaxed max-w-4xl mx-auto lg:mx-0">
                 PXC helps outpatient medical practices <span className="bg-white text-black font-bold px-1">eliminate staff burnout, improve retention, and streamline operations</span> using practical AI and proven leadership systems.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center pt-2">
