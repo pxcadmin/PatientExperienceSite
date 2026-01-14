@@ -20,11 +20,11 @@ export default function Home() {
 
   return (
     <div className="flex flex-col">
-      {/* Hero Section - Clean Black with Animated Cyan Rings - Compact Layout */}
-      <section className="relative h-[calc(100vh-80px)] flex items-center overflow-hidden bg-black pt-0 pb-0 mt-[-29px]">
-        {/* Animated Cyan Ring 1 - Outer Ring - Positioned far right */}
+      {/* Hero Section - Clean Black with Animated Cyan Rings - Identical to Mockup */}
+      <section className="relative min-h-[90vh] flex items-start overflow-hidden bg-black pt-16 pb-0">
+        {/* Animated Cyan Ring 1 - Outer Ring - Positioned towards middle-right */}
         <motion.div 
-          className="absolute right-[-5%] top-[10%] w-[400px] h-[400px] md:w-[550px] md:h-[550px] rounded-full ring-[12px] ring-[#47d8ff]/40 blur-sm"
+          className="absolute right-[12%] top-[15%] w-[450px] h-[450px] md:w-[550px] md:h-[550px] rounded-full ring-[14px] ring-[#47d8ff]/40 blur-sm"
           initial={{ opacity: 0, scale: 0.7 }}
           animate={{ 
             opacity: [0.6, 0.8, 0.6], 
@@ -35,9 +35,9 @@ export default function Home() {
           transition={{ duration: 6, ease: "easeInOut", repeat: Infinity }}
         />
         
-        {/* Animated Cyan Ring 2 - Inner Ring - Positioned far right */}
+        {/* Animated Cyan Ring 2 - Inner Ring - Positioned towards middle-right */}
         <motion.div 
-          className="absolute right-[-2%] top-[13%] w-[340px] h-[340px] md:w-[480px] md:h-[480px] rounded-full ring-[6px] ring-[#47d8ff]/60"
+          className="absolute right-[15%] top-[18%] w-[380px] h-[380px] md:w-[480px] md:h-[480px] rounded-full ring-[8px] ring-[#47d8ff]/60"
           initial={{ opacity: 0, scale: 0.5 }}
           animate={{ 
             opacity: [0.4, 0.9, 0.4], 
@@ -48,63 +48,63 @@ export default function Home() {
           transition={{ duration: 4, ease: "easeInOut", repeat: Infinity }}
         />
 
-        {/* Main Content - Full width with edge-to-edge layout */}
-        <div className="relative z-10 w-full px-4 sm:px-8 lg:px-12 xl:px-16 py-2 text-[#3dd9fc]">
-          <div className="grid lg:grid-cols-[1fr_auto] gap-6 items-center">
-            {/* Text Content - Left Side - Pushed to far left */}
+        {/* Main Content - Full width layout based on reference images */}
+        <div className="relative z-10 w-full px-6 lg:px-16 xl:px-24 py-0 text-[#3dd9fc]">
+          <div className="grid lg:grid-cols-[1.1fr_0.9fr] gap-0 items-start">
+            {/* Text Content - Left Side - Pushed high and extending towards center */}
             <motion.div 
-              className="space-y-1.5 text-left max-w-[55%]"
+              className="space-y-6 text-left pt-6"
               initial={{ opacity: 0, y: 40 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, ease: "easeOut", delay: 0.4 }}
             >
-              <h1 className="text-[32px] sm:text-[40px] lg:text-[44px] xl:text-[48px] tracking-tight font-extrabold leading-[1.1]">
+              <h1 className="text-[52px] sm:text-[64px] lg:text-[72px] xl:text-[80px] tracking-tight font-extrabold leading-[1.05]">
                 <span className="text-white">From Experience Instability to</span> <span className="text-[#FB0000]">Operational Excellence</span>
               </h1>
-              <h2 className="text-[18px] sm:text-[20px] lg:text-[24px] font-bold leading-tight text-[#ffffff]">Restore Your Medical Practice Without Sacrificing Patient Care</h2>
-              <p className="text-sm text-[#AEA1EA] leading-snug">
+              <h2 className="text-[28px] sm:text-[32px] lg:text-[36px] font-bold leading-tight text-[#ffffff]">Restore Your Medical Practice Without Sacrificing Patient Care</h2>
+              <p className="text-lg text-[#AEA1EA] leading-snug max-w-3xl">
                 For Florida medical practice owners facing burnout, staff turnover, and inconsistent patient experiences — there's a proven path to stability. PXC helps practices eliminate experience instability using the <span className="text-[#47d8ff] font-semibold">Unified PX System™</span> — an AI-fueled, people-powered framework built by healthcare insiders.
               </p>
               
               {/* Trust Badges - All in one row */}
-              <div className="flex flex-wrap gap-1.5 items-center">
+              <div className="flex flex-wrap gap-3 items-center">
                 {[
                   "HIPAA-Compliant",
                   "20+ Years Experience",
                   "AI-Powered, Human-Led",
                   "Nationwide",
                 ].map((badge, i) => (
-                  <span key={i} className="px-1.5 py-0.5 bg-[#47d8ff]/20 text-[#47d8ff] text-[9px] font-medium rounded-full border border-[#47d8ff]/30 flex items-center gap-0.5 whitespace-nowrap">
-                    <CheckCircle2 className="h-2.5 w-2.5" />
+                  <span key={i} className="px-3 py-1 bg-[#47d8ff]/20 text-[#47d8ff] text-xs font-medium rounded-full border border-[#47d8ff]/30 flex items-center gap-1.5 whitespace-nowrap">
+                    <CheckCircle2 className="h-4 w-4" />
                     {badge}
                   </span>
                 ))}
               </div>
-              <div className="flex items-center gap-1.5">
+              <div className="flex items-center gap-2">
                 <div className="flex">
                   {[1,2,3,4,5].map((_, i) => (
-                    <Star key={i} className="h-3 w-3 text-yellow-400 fill-yellow-400" />
+                    <Star key={i} className="h-5 w-5 text-yellow-400 fill-yellow-400" />
                   ))}
                 </div>
-                <span className="text-white/80 text-[10px]">4.9/5 Trusted by Leading Medical Practices</span>
+                <span className="text-white/80 text-sm">4.9/5 Trusted by Leading Medical Practices</span>
               </div>
 
-              <div className="flex flex-row gap-2 items-center pt-0.5">
+              <div className="flex flex-row gap-4 items-center pt-4">
                 <Button
-                  size="sm"
-                  className="text-xs px-3 py-1.5 h-auto bg-[#FB0000] hover:bg-[#FB0000] hover:text-white text-black font-extrabold border-none transition-all duration-300 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_30px_rgba(251,0,0,0.6)]"
+                  size="lg"
+                  className="text-base px-8 py-6 h-auto bg-[#FB0000] hover:bg-[#FB0000] hover:text-white text-black font-extrabold border-none transition-all duration-300 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_10px_40px_rgba(251,0,0,0.6)]"
                   style={{ fontFamily: "'Nunito', sans-serif" }}
                   asChild
                   data-testid="button-book-session-hero"
                 >
                   <a href="#strategy-session">
                     Book Your Free Strategy Session
-                    <ArrowRight className="ml-1 h-3 w-3" />
+                    <ArrowRight className="ml-1 h-5 w-5" />
                   </a>
                 </Button>
                 <Button
-                  size="sm"
-                  className="text-xs px-3 py-1.5 h-auto bg-[#AEA1EA]/30 border border-[#AEA1EA] text-white font-bold transition-all duration-300 hover:bg-[#AEA1EA] hover:text-black hover:border-[#AEA1EA] hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_30px_rgba(174,161,234,0.4)]"
+                  size="lg"
+                  className="text-base px-8 py-6 h-auto bg-[#AEA1EA]/30 border-2 border-[#AEA1EA] text-white font-bold transition-all duration-300 hover:bg-[#AEA1EA] hover:text-black hover:border-[#AEA1EA] hover:-translate-y-1 hover:scale-105 hover:shadow-[0_10px_40px_rgba(174,161,234,0.4)]"
                   style={{ fontFamily: "'Nunito', sans-serif" }}
                   asChild
                   data-testid="button-free-assessment"
@@ -115,33 +115,34 @@ export default function Home() {
                 </Button>
               </div>
               
-              {/* Guarantee - Single compact line */}
-              <div className="pt-1 border-t border-white/10">
-                <p className="text-white/80 text-[10px]"><span className="font-bold text-white">No contracts. No hidden fees.</span> 90-day results guarantee or we work until you see improvement — free.</p>
+              {/* Guarantee - Compact */}
+              <div className="pt-6 border-t border-white/10">
+                <p className="text-white font-bold text-sm">No contracts. No hidden fees. Zero failed implementations.</p>
+                <p className="text-white/70 text-xs mt-1">90-day results guarantee: If you don't see measurable improvement, we work with you until you do — at no additional cost.</p>
               </div>
             </motion.div>
 
-            {/* Image with Dramatic Framing - Right Side - Pushed far right */}
+            {/* Image Section - Right Side - Overlapping rings as per instructions */}
             <motion.div 
-              className="hidden lg:flex justify-end items-center"
+              className="hidden lg:flex justify-start items-center relative pl-8 pt-12"
               initial={{ opacity: 0, scale: 0.8 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 1, ease: "easeOut", delay: 0.5 }}
             >
-              <div className="relative mr-[-40px]">
+              <div className="relative">
                 {/* Layered Frame Effect */}
                 {/* Back Frame - Red offset */}
-                <div className="absolute -top-4 -left-4 w-full h-full bg-gradient-to-br from-[#FB0000]/60 to-[#FB0000]/20 rounded-2xl rotate-3" />
+                <div className="absolute -top-8 -left-8 w-full h-full bg-gradient-to-br from-[#FB0000]/60 to-[#FB0000]/20 rounded-2xl rotate-3" />
                 
                 {/* Middle Frame - Cyan border glow */}
-                <div className="absolute -top-2 -right-2 w-full h-full border-3 border-[#47d8ff]/60 rounded-2xl -rotate-2 shadow-[0_0_30px_rgba(71,216,255,0.3)]" />
+                <div className="absolute -top-3 -right-3 w-full h-full border-4 border-[#47d8ff]/60 rounded-2xl -rotate-2 shadow-[0_0_50px_rgba(71,216,255,0.3)]" />
                 
                 {/* Image Container */}
-                <div className="relative bg-black/40 rounded-2xl p-1.5 border border-white/20 shadow-[0_20px_50px_rgba(0,0,0,0.7)]">
+                <div className="relative bg-black/40 rounded-2xl p-2.5 border border-white/20 shadow-[0_30px_70px_rgba(0,0,0,0.8)]">
                   <img 
                     src={lilGirlDoc} 
                     alt="Future of Healthcare - Young girl dressed as a doctor examining with magnifying glass" 
-                    className="max-h-[320px] w-auto object-contain rounded-xl"
+                    className="max-h-[550px] w-auto object-contain rounded-xl"
                   />
                 </div>
               </div>
@@ -150,7 +151,7 @@ export default function Home() {
         </div>
         
         {/* Bottom Gradient Fade - Reduced */}
-        <div className="absolute bottom-0 left-0 right-0 h-12 bg-gradient-to-t from-black to-transparent" />
+        <div className="absolute bottom-0 left-0 right-0 h-20 bg-gradient-to-t from-black to-transparent" />
       </section>
       {/* Problem Section - Experience Instability */}
       <section className="py-20 bg-white relative">
