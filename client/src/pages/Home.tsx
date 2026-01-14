@@ -49,7 +49,7 @@ export default function Home() {
         />
 
         {/* Main Content - Full width with edge-to-edge layout */}
-        <div className="relative z-10 w-full px-4 sm:px-8 lg:px-12 xl:px-16 py-4">
+        <div className="relative z-10 w-full px-4 sm:px-8 lg:px-12 xl:px-16 py-4 text-[#3dd9fc]">
           <div className="grid lg:grid-cols-[1fr_auto] gap-8 items-center">
             {/* Text Content - Left Side - Pushed to far left */}
             <motion.div 
