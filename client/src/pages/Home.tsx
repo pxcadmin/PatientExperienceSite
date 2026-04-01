@@ -284,8 +284,8 @@ export default function Home() {
       <section className="relative py-20 overflow-hidden bg-white" aria-label="Social Proof">
         {/* Medical image overlay — subtle, white-washed, brand-appropriate */}
         <div className="absolute inset-0">
-          <img src={adminAndMa} alt="" className="w-full h-full object-cover opacity-15" aria-hidden />
-          <div className="absolute inset-0 bg-gradient-to-b from-white/90 via-white/85 to-white/90" />
+          <img src={adminAndMa} alt="" className="w-full h-full object-cover opacity-45" aria-hidden />
+          <div className="absolute inset-0 bg-gradient-to-b from-white/70 via-white/60 to-white/70" />
         </div>
         <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-[#FB0000] text-sm font-bold uppercase tracking-widest mb-8">
@@ -417,8 +417,8 @@ export default function Home() {
               >
                 <Card className="card-glow-lilac bg-black border border-[#AEA1EA]/20 h-full hover-elevate transition-all duration-300">
                   <CardHeader className="pb-3">
-                    <div className="w-12 h-12 rounded-xl bg-[#AEA1EA]/10 flex items-center justify-center mb-3 border border-[#AEA1EA]/25">
-                      <Icon className="h-6 w-6 text-[#AEA1EA]" />
+                    <div className="w-12 h-12 rounded-xl bg-[#FB0000]/10 flex items-center justify-center mb-3 border border-[#FB0000]/25">
+                      <Icon className="h-6 w-6 text-[#FB0000]" />
                     </div>
                     <CardTitle className="text-white text-base font-bold leading-tight" style={{ fontFamily: 'Nunito, sans-serif' }}>
                       {title}

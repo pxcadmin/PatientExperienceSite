@@ -29,11 +29,11 @@
 
   /* PXC Brand Colors in HSL format */
   --pxc-red: 0 100% 49%;
-  --pxc-cyan: 195 85% 84%;
+  --pxc-cyan: 193 100% 64%;
   --pxc-violet: 260 58% 78%;
   --pxc-black: 0 0% 0%;
   --pxc-white: 0 0% 100%;
-  --pxc-blue-bg: 195 85% 84%;
+  --pxc-blue-bg: 193 100% 64%;
 
   /* Pure Black Background */
   --background: 0 0% 0%;
@@ -55,7 +55,7 @@
   --sidebar-primary: 0 100% 49%;
   --sidebar-primary-foreground: 0 0% 100%;
   --sidebar-accent: 0 0% 10%;
-  --sidebar-accent-foreground: 195 85% 84%;
+  --sidebar-accent-foreground: 193 100% 64%;
   --sidebar-ring: 0 100% 49%;
   
   /* Popover */
@@ -76,7 +76,7 @@
   --muted-foreground: 0 0% 65%;
   
   /* Accent - Cyan accent color */
-  --accent: 195 85% 84%;
+  --accent: 193 100% 64%;
   --accent-foreground: 0 0% 0%;
   
   /* Destructive - Red for errors (same as primary since red is brand) */
@@ -89,7 +89,7 @@
   
   /* Charts - using brand colors */
   --chart-1: 0 100% 49%;
-  --chart-2: 195 85% 84%;
+  --chart-2: 193 100% 64%;
   --chart-3: 260 58% 78%;
   --chart-4: 0 0% 50%;
   --chart-5: 195 60% 60%;
@@ -159,7 +159,7 @@
   --sidebar-primary: 0 100% 49%;
   --sidebar-primary-foreground: 0 0% 100%;
   --sidebar-accent: 0 0% 10%;
-  --sidebar-accent-foreground: 195 85% 84%;
+  --sidebar-accent-foreground: 193 100% 64%;
   --sidebar-ring: 0 100% 49%;
   --popover: 0 0% 5%;
   --popover-foreground: 0 0% 100%;
@@ -170,14 +170,14 @@
   --secondary-foreground: 0 0% 100%;
   --muted: 0 0% 12%;
   --muted-foreground: 0 0% 65%;
-  --accent: 195 85% 84%;
+  --accent: 193 100% 64%;
   --accent-foreground: 0 0% 0%;
   --destructive: 0 100% 49%;
   --destructive-foreground: 0 0% 100%;
   --input: 0 0% 15%;
   --ring: 0 100% 49%;
   --chart-1: 0 100% 49%;
-  --chart-2: 195 85% 84%;
+  --chart-2: 193 100% 64%;
   --chart-3: 260 58% 78%;
   --chart-4: 0 0% 50%;
   --chart-5: 195 60% 60%;
