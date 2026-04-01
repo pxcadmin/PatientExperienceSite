@@ -71,8 +71,8 @@ const faqData = [
     a: "HR firms focus on compliance and hiring processes. General business consultants focus on strategy decks they hand you and walk away from. PXC is the only firm in Florida that combines 20+ years of clinical operations experience, AI-powered tools, proprietary patient experience frameworks, and hands-on implementation — meaning we don't just tell you what to do, we do it with you. We are embedded partners, not drive-by advisors."
   },
   {
-    q: "What does the '90-day guarantee' actually mean?",
-    a: "It means this: if you implement our strategies and don't see measurable improvement in at least one of the following — patient satisfaction scores, staff retention, appointment show rates, team communication, or operational efficiency — within 90 days, we will continue working with you at no additional cost until you do. We don't give you a refund and wave goodbye. We stay until results show up. That's a commitment you won't find anywhere else in this space."
+    q: "When will I start seeing measurable results?",
+    a: "Most practices see measurable results starting at 90 days — and often sooner. If you implement our strategies and don't see measurable improvement in at least one of the following — patient satisfaction scores, staff retention, appointment show rates, team communication, or operational efficiency — within 90 days, we will continue working with you at no additional cost until you do. We don't hand you a report and wave goodbye. We stay embedded in your practice until results show up. That's a commitment you won't find anywhere else in this space."
   },
   {
     q: "I've tried consultants before and it didn't work. Why would this be different?",
@@ -283,8 +283,8 @@ export default function Home() {
       {/* ===== SECTION 2: SOCIAL PROOF STRIP ===== */}
       <section className="relative py-20 overflow-hidden" aria-label="Social Proof">
         <div className="absolute inset-0">
-          <img src={adminAndMa} alt="" className="w-full h-full object-cover opacity-40" aria-hidden />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/70 to-black/85" />
+          <img src={adminAndMa} alt="" className="w-full h-full object-cover opacity-60" aria-hidden />
+          <div className="absolute inset-0 bg-gradient-to-b from-black/65 via-black/55 to-black/70" />
         </div>
         <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-[#47d8ff] text-sm font-bold uppercase tracking-widest mb-8">
@@ -737,7 +737,7 @@ export default function Home() {
           <div className="border-l-4 border-[#AEA1EA] bg-[#AEA1EA]/8 rounded-r-xl p-6 mb-10 max-w-4xl mx-auto">
             <p className="text-[#AEA1EA] text-xs font-bold uppercase tracking-widest mb-3">Direct Answer</p>
             <p className="text-white text-base leading-relaxed">
-              PXC is the <strong>only consulting firm in Florida</strong> that combines 20+ years of hands-on independent practice leadership experience, proprietary three-framework AI-enhanced transformation methodology, founder-led implementation (not junior associates), and a 90-day guaranteed results commitment — specifically built for independent and small-to-mid-size medical practices.
+              PXC is the <strong>only consulting firm in Florida</strong> that combines 20+ years of hands-on independent practice leadership experience, proprietary three-framework AI-enhanced transformation methodology, founder-led implementation (not junior associates), and a commitment to measurable results starting at 90 days — specifically built for independent and small-to-mid-size medical practices.
             </p>
           </div>
 

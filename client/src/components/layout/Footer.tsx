@@ -1,6 +1,5 @@
 import { Link } from "wouter";
 import { Mail, Phone, MapPin } from "lucide-react";
-import logoImage from "@assets/3D_LOGO_1765187876831.png";
 
 import _75_75_lOGO from "@assets/75 75 lOGO.png";
 
@@ -21,7 +20,7 @@ export function Footer() {
             </p>
             <div className="flex items-center space-x-2 text-sm text-[#AEA1EA]">
               <MapPin className="h-4 w-4 text-[#FB0000]" />
-              <span className="text-[#ff0017]">Serving Central & Southern Florida</span>
+              <span className="text-[#AEA1EA]">Serving Central &amp; Southern Florida</span>
             </div>
           </div>
 
@@ -30,27 +29,27 @@ export function Footer() {
             <h3 className="font-semibold mb-4 text-white">Quick Links</h3>
             <ul className="space-y-2">
               <li>
-                <Link href="/" className="text-sm text-[#AEA1EA] hover:text-[#B2EBF9] transition-colors" data-testid="footer-link-home">
+                <Link href="/" className="text-sm text-[#AEA1EA] hover:text-[#47d8ff] transition-colors" data-testid="footer-link-home">
                   Home
                 </Link>
               </li>
               <li>
-                <Link href="/about" className="text-sm text-[#AEA1EA] hover:text-[#B2EBF9] transition-colors" data-testid="footer-link-about">
+                <Link href="/about" className="text-sm text-[#AEA1EA] hover:text-[#47d8ff] transition-colors" data-testid="footer-link-about">
                   About
                 </Link>
               </li>
               <li>
-                <Link href="/services" className="text-sm text-[#AEA1EA] hover:text-[#B2EBF9] transition-colors" data-testid="footer-link-services">
+                <Link href="/services" className="text-sm text-[#AEA1EA] hover:text-[#47d8ff] transition-colors" data-testid="footer-link-services">
                   Services
                 </Link>
               </li>
               <li>
-                <Link href="/blog" className="text-sm text-[#AEA1EA] hover:text-[#B2EBF9] transition-colors" data-testid="footer-link-blog">
+                <Link href="/blog" className="text-sm text-[#AEA1EA] hover:text-[#47d8ff] transition-colors" data-testid="footer-link-blog">
                   Blog
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="text-sm text-[#AEA1EA] hover:text-[#B2EBF9] transition-colors" data-testid="footer-link-contact">
+                <Link href="/contact" className="text-sm text-[#AEA1EA] hover:text-[#47d8ff] transition-colors" data-testid="footer-link-contact">
                   Contact
                 </Link>
               </li>
@@ -78,7 +77,7 @@ export function Footer() {
                 <Mail className="h-4 w-4 mt-0.5 text-[#FB0000]" />
                 <a
                   href="mailto:impact@patientexperienceconsulting.com"
-                  className="text-sm text-[#AEA1EA] hover:text-[#B2EBF9] transition-colors"
+                  className="text-sm text-[#AEA1EA] hover:text-[#47d8ff] transition-colors"
                   data-testid="footer-link-email"
                 >
                   impact@patientexperienceconsulting.com
@@ -87,11 +86,11 @@ export function Footer() {
               <li className="flex items-start space-x-2">
                 <Phone className="h-4 w-4 mt-0.5 text-[#FB0000]" />
                 <a
-                  href="tel:+19412974070"
-                  className="text-sm text-[#AEA1EA] hover:text-[#B2EBF9] transition-colors"
+                  href="tel:+1"
+                  className="text-sm text-[#AEA1EA] hover:text-[#47d8ff] transition-colors"
                   data-testid="footer-link-phone"
                 >
-                  (941) 297-4070
+                  Phone — Coming Soon
                 </a>
               </li>
             </ul>
@@ -125,14 +124,14 @@ export function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+        <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-[#AEA1EA]">
             {new Date().getFullYear()} Patient eXperience Consulting. All rights reserved.
           </p>
           <div className="flex space-x-6 text-sm text-[#AEA1EA]">
-            <a href="#" className="hover:text-[#B2EBF9] transition-colors">Privacy Policy</a>
-            <a href="#" className="hover:text-[#B2EBF9] transition-colors">Terms of Service</a>
-            <a href="#" className="hover:text-[#B2EBF9] transition-colors">HIPAA Compliance</a>
+            <a href="#" className="hover:text-[#47d8ff] transition-colors">Privacy Policy</a>
+            <a href="#" className="hover:text-[#47d8ff] transition-colors">Terms of Service</a>
+            <a href="#" className="hover:text-[#47d8ff] transition-colors">HIPAA Compliance</a>
           </div>
         </div>
       </div>

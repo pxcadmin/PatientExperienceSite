@@ -83,7 +83,7 @@ export function Header() {
                       </Button>
                     </DropdownMenuTrigger>
                     <DropdownMenuContent align="start" className="w-56 max-h-96 overflow-y-auto bg-black border-white/10">
-                      <DropdownMenuItem asChild className="text-white hover:text-[#B2EBF9] hover:bg-white/5 focus:bg-white/5 focus:text-[#B2EBF9]">
+                      <DropdownMenuItem asChild className="text-white hover:text-[#47d8ff] hover:bg-white/5 focus:bg-white/5 focus:text-[#47d8ff]">
                         <Link href="/services" data-testid="link-services-overview">
                           Services Overview
                         </Link>
@@ -94,7 +94,7 @@ export function Header() {
                         </div>
                       </div>
                       {FLORIDA_COUNTIES.filter(c => c.region === "Central Florida").map((county) => (
-                        <DropdownMenuItem key={county.slug} asChild className="text-white hover:text-[#B2EBF9] hover:bg-white/5 focus:bg-white/5 focus:text-[#B2EBF9]">
+                        <DropdownMenuItem key={county.slug} asChild className="text-white hover:text-[#47d8ff] hover:bg-white/5 focus:bg-white/5 focus:text-[#47d8ff]">
                           <Link href={`/services/${county.slug}`} data-testid={`link-county-${county.slug}`}>
                             {county.name}
                           </Link>
@@ -106,7 +106,7 @@ export function Header() {
                         </div>
                       </div>
                       {FLORIDA_COUNTIES.filter(c => c.region === "Southern Florida").map((county) => (
-                        <DropdownMenuItem key={county.slug} asChild className="text-white hover:text-[#B2EBF9] hover:bg-white/5 focus:bg-white/5 focus:text-[#B2EBF9]">
+                        <DropdownMenuItem key={county.slug} asChild className="text-white hover:text-[#47d8ff] hover:bg-white/5 focus:bg-white/5 focus:text-[#47d8ff]">
                           <Link href={`/services/${county.slug}`} data-testid={`link-county-${county.slug}`}>
                             {county.name}
                           </Link>
@@ -169,7 +169,7 @@ export function Header() {
               <Button
                 key={link.href}
                 variant="ghost"
-                className="w-full justify-start text-[#AEA1EA] hover:text-[#B2EBF9] hover:bg-white/5 text-lg font-bold"
+                className="w-full justify-start text-[#AEA1EA] hover:text-[#47d8ff] hover:bg-white/5 text-lg font-bold"
                 style={{ fontFamily: 'Nunito, sans-serif' }}
                 onClick={() => setMobileMenuOpen(false)}
                 asChild

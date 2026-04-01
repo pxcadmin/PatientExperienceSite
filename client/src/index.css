@@ -8,13 +8,13 @@
   PXC BRAND COLORS - EXACT PALETTE
   ================================
   #FB0000 - Pure Red (ALL buttons, CTAs, glowing shapes)
-  #B2EBF9 - Light Cyan (text accent on black backgrounds)
+  #47d8ff - Cyan (text accent on black backgrounds)
   #AEA1EA - Light Violet (text accent on black backgrounds)
   #000000 - Pure Black (primary background)
   #FFFFFF - White (secondary background, text on dark)
   
   BACKGROUND RULES:
-  - Black background: use cyan (#B2EBF9) and violet (#AEA1EA) text
+  - Black background: use cyan (#47d8ff) and violet (#AEA1EA) text
   - Blue background: use black and red text
   - White background: use dark/black text
   - RED = Always buttons/CTAs only
@@ -240,7 +240,7 @@
 
   /* PXC Brand Text Colors */
   .text-pxc-cyan {
-    color: #B2EBF9;
+    color: #47d8ff;
   }
   
   .text-pxc-violet {
@@ -261,7 +261,7 @@
   }
   
   .bg-pxc-blue {
-    background-color: #B2EBF9;
+    background-color: #47d8ff;
   }
   
   .bg-pxc-red {
@@ -310,7 +310,7 @@
     animation-play-state: paused;
     transform: translateY(-9px) scale(1.07) !important;
     box-shadow: 0 22px 55px rgba(251,0,0,0.85) !important;
-    background-color: #FF2020 !important;
+    background-color: #FB0000 !important;
     color: #ffffff !important;
   }
 
