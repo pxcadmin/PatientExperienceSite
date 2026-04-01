@@ -50,11 +50,6 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/shop" className="text-sm text-[#AEA1EA] hover:text-[#B2EBF9] transition-colors" data-testid="footer-link-shop">
-                  The Puzzle Shop
-                </Link>
-              </li>
-              <li>
                 <Link href="/contact" className="text-sm text-[#AEA1EA] hover:text-[#B2EBF9] transition-colors" data-testid="footer-link-contact">
                   Contact
                 </Link>

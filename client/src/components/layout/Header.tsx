@@ -43,7 +43,6 @@ export function Header() {
     { href: "/about", label: "About" },
     { href: "/services", label: "Services", hasDropdown: true },
     { href: "/blog", label: "Blog" },
-    { href: "/shop", label: "The Puzzle Shop" },
     { href: "/contact", label: "Contact" },
   ];
 

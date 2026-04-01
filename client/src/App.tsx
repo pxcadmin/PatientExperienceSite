@@ -11,7 +11,6 @@ import About from "@/pages/About";
 import Services from "@/pages/Services";
 import Contact from "@/pages/Contact";
 import Blog from "@/pages/Blog";
-import Shop from "@/pages/Shop";
 import CountyPage from "@/pages/CountyPage";
 import NotFound from "@/pages/not-found";
 
@@ -39,7 +38,6 @@ function Router() {
           <Route path="/contact" component={Contact} />
           <Route path="/blog" component={Blog} />
           <Route path="/blog/:slug" component={Blog} />
-          <Route path="/shop" component={Shop} />
           <Route component={NotFound} />
         </Switch>
       </main>
