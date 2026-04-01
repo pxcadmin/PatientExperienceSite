@@ -281,27 +281,28 @@ export default function Home() {
       </section>
 
       {/* ===== SECTION 2: SOCIAL PROOF STRIP ===== */}
-      <section className="relative py-20 overflow-hidden" aria-label="Social Proof">
+      <section className="relative py-20 overflow-hidden bg-white" aria-label="Social Proof">
+        {/* Medical image overlay — subtle, white-washed, brand-appropriate */}
         <div className="absolute inset-0">
-          <img src={adminAndMa} alt="" className="w-full h-full object-cover opacity-60" aria-hidden />
-          <div className="absolute inset-0 bg-gradient-to-b from-black/65 via-black/55 to-black/70" />
+          <img src={adminAndMa} alt="" className="w-full h-full object-cover opacity-15" aria-hidden />
+          <div className="absolute inset-0 bg-gradient-to-b from-white/90 via-white/85 to-white/90" />
         </div>
         <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-[#47d8ff] text-sm font-bold uppercase tracking-widest mb-8">
+          <p className="text-[#FB0000] text-sm font-bold uppercase tracking-widest mb-8">
             Trusted by Independent Practices Across Florida
           </p>
           <div className="flex flex-wrap justify-center gap-3 mb-12">
             {["Orlando", "Miami", "Tampa", "Sarasota", "Naples", "Fort Lauderdale", "Jacksonville", "Palm Beach"].map(city => (
-              <Badge key={city} className="bg-white/10 text-white border border-white/20 text-sm px-4 py-1.5 backdrop-blur-sm">
+              <Badge key={city} className="bg-black text-white border border-black/20 text-sm px-4 py-1.5">
                 {city}
               </Badge>
             ))}
           </div>
           <div className="max-w-3xl mx-auto">
             <Quote className="h-10 w-10 text-[#AEA1EA] mx-auto mb-6 opacity-60" />
-            <blockquote className="text-xl sm:text-2xl lg:text-3xl text-white font-bold leading-relaxed italic" style={{ fontFamily: 'Nunito, sans-serif' }}>
+            <blockquote className="text-xl sm:text-2xl lg:text-3xl text-black font-bold leading-relaxed italic" style={{ fontFamily: 'Nunito, sans-serif' }}>
               "Jennifer didn't just transform our patient experience —{" "}
-              <span className="text-[#47d8ff]">she transformed our entire practice culture.</span> We went from a 38% patient return rate to over 74% in less than six months."
+              <span className="text-[#FB0000]">she transformed our entire practice culture.</span> We went from a 38% patient return rate to over 74% in less than six months."
             </blockquote>
             <p className="text-[#AEA1EA] mt-6 font-semibold">— Dr. M. Alvarez, Family Practice, Orange County FL</p>
           </div>
@@ -314,7 +315,7 @@ export default function Home() {
             ].map(({ num, label }) => (
               <div key={label} className="text-center">
                 <div className="text-3xl sm:text-4xl font-black text-[#FB0000]" style={{ fontFamily: 'Nunito, sans-serif' }}>{num}</div>
-                <div className="text-[#AEA1EA] text-sm mt-1">{label}</div>
+                <div className="text-black/70 text-sm mt-1">{label}</div>
               </div>
             ))}
           </div>
@@ -414,7 +415,7 @@ export default function Home() {
                 initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-40px" }} transition={{ duration: 0.5, delay: i * 0.08 }}
               >
-                <Card className="card-glow-lilac bg-[#0a0a0a] border border-[#AEA1EA]/20 h-full hover-elevate transition-all duration-300">
+                <Card className="card-glow-lilac bg-black border border-[#AEA1EA]/20 h-full hover-elevate transition-all duration-300">
                   <CardHeader className="pb-3">
                     <div className="w-12 h-12 rounded-xl bg-[#AEA1EA]/10 flex items-center justify-center mb-3 border border-[#AEA1EA]/25">
                       <Icon className="h-6 w-6 text-[#AEA1EA]" />
@@ -478,7 +479,7 @@ export default function Home() {
                 viewport={{ once: true, margin: "-40px" }} transition={{ duration: 0.5, delay: i * 0.1 }}
                 className="group"
               >
-                <Card className="card-glow-lilac bg-[#0a0a0a] border border-white/10 h-full transition-all duration-300 hover:border-[#AEA1EA]/40">
+                <Card className="card-glow-lilac bg-black border border-white/10 h-full transition-all duration-300 hover:border-[#AEA1EA]/40">
                   <CardHeader className="pb-3">
                     <div className="flex items-center gap-3 mb-3">
                       <div className="w-11 h-11 rounded-xl flex items-center justify-center border"
@@ -551,7 +552,7 @@ export default function Home() {
                 key={i}
                 initial={{ opacity: 0, scale: 0.9 }} whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true, margin: "-40px" }} transition={{ duration: 0.5, delay: i * 0.08 }}
-                className="card-glow-lilac bg-[#0a0a0a] border border-white/10 rounded-2xl p-6 text-center hover-elevate"
+                className="card-glow-lilac bg-black border border-white/10 rounded-2xl p-6 text-center hover-elevate"
                 data-testid={`stat-card-${i}`}
               >
                 <div className="text-5xl sm:text-6xl font-black stat-glow mb-3" style={{ color, fontFamily: 'Nunito, sans-serif' }}>
@@ -586,7 +587,7 @@ export default function Home() {
           <div className="overflow-x-auto rounded-2xl border border-white/15 shadow-[0_0_50px_rgba(71,216,255,0.08)]">
             <table className="w-full min-w-[700px] text-sm" data-testid="before-after-table">
               <thead>
-                <tr className="bg-[#0a0a0a] border-b border-white/10">
+                <tr className="bg-black border-b border-white/10">
                   <th className="text-left p-4 text-[#AEA1EA] font-bold text-base w-1/3">Area</th>
                   <th className="text-center p-4 text-[#FB0000] font-bold text-base w-1/3">Before PXC</th>
                   <th className="text-center p-4 text-[#47d8ff] font-bold text-base w-1/3">After PXC</th>
@@ -603,7 +604,7 @@ export default function Home() {
                   { area: "Leadership Clarity", before: "Reactive management, team misalignment, unclear vision", after: "IMPACT-aligned leadership with accountability systems" },
                   { area: "Your Time Freedom", before: "60-hour weeks, evenings in admin work, zero boundaries", after: "Systems running without you — reclaim your life" },
                 ].map(({ area, before, after }, i) => (
-                  <tr key={i} className={`border-b border-white/5 ${i % 2 === 0 ? "bg-black/40" : "bg-[#0a0a0a]/40"}`}>
+                  <tr key={i} className={`border-b border-white/5 ${i % 2 === 0 ? "bg-black/40" : "bg-black/40"}`}>
                     <td className="p-4 text-white font-semibold">{area}</td>
                     <td className="p-4 text-center text-[#FB0000]/80">{before}</td>
                     <td className="p-4 text-center text-[#47d8ff]/90 font-medium">{after}</td>
@@ -639,7 +640,7 @@ export default function Home() {
                 viewport={{ once: true, margin: "-40px" }} transition={{ duration: 0.5, delay: i * 0.1 }}
               >
                 <Card
-                  className={`card-glow-lilac h-full border transition-all duration-300 ${featured ? "border-[#47d8ff]/40 bg-[#47d8ff]/5" : "border-[#AEA1EA]/20 bg-[#0a0a0a]"}`}
+                  className={`card-glow-lilac h-full border transition-all duration-300 ${featured ? "border-[#47d8ff]/40 bg-[#47d8ff]/5" : "border-[#AEA1EA]/20 bg-black"}`}
                   data-testid={`testimonial-card-${i}`}
                 >
                   <CardContent className="pt-6 h-full flex flex-col">
@@ -688,7 +689,7 @@ export default function Home() {
                 initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-40px" }} transition={{ duration: 0.5, delay: i * 0.1 }}
               >
-                <Card className="card-glow-lilac bg-[#0a0a0a] border border-white/10 h-full text-center p-6 hover-elevate">
+                <Card className="card-glow-lilac bg-black border border-white/10 h-full text-center p-6 hover-elevate">
                   <div className="text-4xl font-black mb-3 stat-glow" style={{ color, fontFamily: 'Nunito, sans-serif' }}>{stat}</div>
                   <p className="text-white/80 text-sm leading-relaxed mb-4">{desc}</p>
                   <p className="text-[#AEA1EA]/60 text-xs font-semibold">{source}</p>
@@ -743,7 +744,7 @@ export default function Home() {
 
           {/* Personal story */}
           <div className="max-w-4xl mx-auto mb-14">
-            <div className="bg-[#0a0a0a] border border-[#AEA1EA]/20 rounded-2xl p-8 card-glow-lilac">
+            <div className="bg-black border border-[#AEA1EA]/20 rounded-2xl p-8 card-glow-lilac">
               <p className="text-white/90 text-base leading-relaxed mb-4">
                 Here's what most consultants won't tell you: they've never actually run a clinic. They've studied one. They've consulted from the outside. And when you ask them to stay late because your front desk coordinator just quit the night before your son's soccer practice,{" "}
                 <span className="text-[#AEA1EA] font-semibold">they go home.</span>
@@ -777,7 +778,7 @@ export default function Home() {
                 initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-40px" }} transition={{ duration: 0.5, delay: i * 0.08 }}
               >
-                <Card className="card-glow-lilac bg-[#0a0a0a] border border-[#AEA1EA]/20 h-full hover-elevate transition-all duration-300">
+                <Card className="card-glow-lilac bg-black border border-[#AEA1EA]/20 h-full hover-elevate transition-all duration-300">
                   <CardHeader className="pb-3">
                     <div className="w-11 h-11 rounded-xl bg-[#AEA1EA]/10 flex items-center justify-center mb-3 border border-[#AEA1EA]/25">
                       <Icon className="h-5 w-5 text-[#AEA1EA]" />
@@ -813,7 +814,7 @@ export default function Home() {
           <div className="overflow-x-auto rounded-2xl border border-white/15 shadow-[0_0_50px_rgba(174,161,234,0.08)]">
             <table className="w-full min-w-[750px] text-sm" data-testid="comparison-table">
               <thead>
-                <tr className="bg-[#0a0a0a] border-b border-white/10">
+                <tr className="bg-black border-b border-white/10">
                   <th className="text-left p-4 text-[#AEA1EA] font-bold text-sm w-[30%]">Criteria</th>
                   <th className="text-center p-4 text-[#47d8ff] font-black text-sm bg-[#47d8ff]/5">
                     <div className="flex flex-col items-center gap-1">
@@ -842,10 +843,10 @@ export default function Home() {
                     if (val === true) return <Check className="h-5 w-5 text-[#47d8ff] mx-auto" />;
                     if (val === false) return <X className="h-5 w-5 text-[#FB0000]/70 mx-auto" />;
                     const text = typeof val === "string" ? val : "—";
-                    return <span className="text-yellow-400/80 text-xs font-medium capitalize">{text}</span>;
+                    return <span className="text-[#AEA1EA] text-xs font-medium capitalize">{text}</span>;
                   };
                   return (
-                    <tr key={i} className={`border-b border-white/5 ${i % 2 === 0 ? "bg-black/30" : "bg-[#0a0a0a]/30"}`}>
+                    <tr key={i} className={`border-b border-white/5 ${i % 2 === 0 ? "bg-black/30" : "bg-black/30"}`}>
                       <td className="p-4 text-white/90 font-medium">{criteria}</td>
                       <td className="p-4 text-center bg-[#47d8ff]/3">{renderCell(pxc)}</td>
                       <td className="p-4 text-center">{renderCell(bigBox)}</td>
@@ -865,7 +866,7 @@ export default function Home() {
               { q: "What if I've tried consultants and failed?", a: "Most consultants give advice. PXC implements. The difference in outcomes is the difference between a strategy deck and an embedded partner." },
               { q: "Is the free session really free?", a: "100%. No credit card. No pitch hidden inside. Genuine diagnostic value. Many practices implement their first quick win before ever paying a dollar." },
             ].map(({ q, a }, i) => (
-              <div key={i} className="bg-[#0a0a0a] border border-white/10 rounded-xl p-5 text-left">
+              <div key={i} className="bg-black border border-white/10 rounded-xl p-5 text-left">
                 <p className="text-[#47d8ff] font-bold text-sm mb-2">{q}</p>
                 <p className="text-white/70 text-xs leading-relaxed">{a}</p>
               </div>
@@ -944,7 +945,7 @@ export default function Home() {
 
               {/* Award */}
               <div className="flex justify-center">
-                <div className="flex items-center gap-4 bg-[#0a0a0a] border border-[#AEA1EA]/20 rounded-xl p-4 card-glow-lilac max-w-sm w-full">
+                <div className="flex items-center gap-4 bg-black border border-[#AEA1EA]/20 rounded-xl p-4 card-glow-lilac max-w-sm w-full">
                   <img src={pxAwardImage} alt="Patient Experience Professional Award — Jennifer Radu" className="h-14 w-14 object-contain rounded-lg flex-shrink-0" />
                   <div>
                     <p className="text-white font-bold text-sm">Award-Winning Authority</p>
@@ -1039,7 +1040,7 @@ export default function Home() {
                 initial={{ opacity: 0, y: 25 }} whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-40px" }} transition={{ duration: 0.5, delay: i * 0.1 }}
               >
-                <Card className="card-glow-lilac bg-[#0a0a0a] h-full flex flex-col transition-all duration-300"
+                <Card className="card-glow-lilac bg-black h-full flex flex-col transition-all duration-300"
                   style={{ border: `1px solid ${color}30` }}
                   data-testid={`pricing-card-${i}`}
                 >
@@ -1068,7 +1069,7 @@ export default function Home() {
           </div>
 
           <div className="max-w-3xl mx-auto mb-10">
-            <Card className="card-glow-lilac bg-[#0a0a0a] border border-[#AEA1EA]/30">
+            <Card className="card-glow-lilac bg-black border border-[#AEA1EA]/30">
               <CardContent className="pt-6">
                 <div className="flex flex-col sm:flex-row gap-5 items-start sm:items-center">
                   <div className="flex-shrink-0 w-14 h-14 rounded-2xl bg-[#AEA1EA]/10 flex items-center justify-center border border-[#AEA1EA]/30">
@@ -1136,7 +1137,7 @@ export default function Home() {
                 viewport={{ once: true, margin: "-40px" }} transition={{ duration: 0.5, delay: i * 0.12 }}
                 className="relative z-10"
               >
-                <Card className="card-glow-lilac bg-[#0a0a0a] border border-white/10 h-full text-center hover:border-white/20 transition-all duration-300">
+                <Card className="card-glow-lilac bg-black border border-white/10 h-full text-center hover:border-white/20 transition-all duration-300">
                   <CardHeader className="pb-4">
                     <div className="w-14 h-14 rounded-full flex items-center justify-center mx-auto mb-4 border-2"
                       style={{ backgroundColor: `${color}15`, borderColor: color }}>
@@ -1186,7 +1187,7 @@ export default function Home() {
 
           {/* YouTube Video Placeholder */}
           <div className="mb-14 max-w-3xl mx-auto">
-            <div className="relative w-full aspect-video bg-[#0a0a0a] rounded-2xl border border-[#47d8ff]/25 overflow-hidden group shadow-[0_0_50px_rgba(71,216,255,0.12)] cursor-pointer">
+            <div className="relative w-full aspect-video bg-black rounded-2xl border border-[#47d8ff]/25 overflow-hidden group shadow-[0_0_50px_rgba(71,216,255,0.12)] cursor-pointer">
               <img src={jenniferHeadshot} alt="Watch: Your Free Puzzle Pyramid Strategy Session Explained" className="w-full h-full object-cover object-top opacity-40" />
               <div className="absolute inset-0 bg-gradient-to-br from-black/60 via-black/40 to-black/70" />
               <div className="absolute inset-0 flex items-center justify-center">
@@ -1245,7 +1246,7 @@ export default function Home() {
 
             {/* Right: CTAs */}
             <div className="space-y-6">
-              <div className="bg-[#0a0a0a] border border-[#AEA1EA]/25 rounded-2xl p-8 card-glow-lilac space-y-6">
+              <div className="bg-black border border-[#AEA1EA]/25 rounded-2xl p-8 card-glow-lilac space-y-6">
                 <div className="text-center">
                   <div className="text-4xl font-black text-[#47d8ff] mb-2" style={{ fontFamily: 'Nunito, sans-serif' }}>Free</div>
                   <p className="text-white/60 text-sm line-through">Valued at $1,200</p>
@@ -1287,12 +1288,12 @@ export default function Home() {
                   <Mail className="h-4 w-4 text-[#AEA1EA] flex-shrink-0" />
                   <span>Email Jennifer</span>
                 </a>
-                <a href="tel:+1"
-                  className="flex items-center gap-2 bg-white/5 border border-white/10 rounded-xl p-3 hover-elevate transition-all duration-200 text-white/80 text-xs"
+                <div
+                  className="flex items-center gap-2 bg-white/5 border border-white/10 rounded-xl p-3 text-white/80 text-xs"
                   data-testid="contact-phone-link">
                   <Phone className="h-4 w-4 text-[#AEA1EA] flex-shrink-0" />
-                  <span>Call Our Office</span>
-                </a>
+                  <span>(XXX) XXX-XXXX — New Number Coming Soon</span>
+                </div>
               </div>
             </div>
           </div>
@@ -1314,7 +1315,7 @@ export default function Home() {
             {faqData.map(({ q, a }, i) => (
               <div
                 key={i}
-                className="card-glow-lilac bg-[#0a0a0a] border border-white/10 rounded-xl overflow-hidden hover:border-[#AEA1EA]/30 transition-all duration-300"
+                className="card-glow-lilac bg-black border border-white/10 rounded-xl overflow-hidden hover:border-[#AEA1EA]/30 transition-all duration-300"
                 data-testid={`faq-item-${i}`}
               >
                 <button
@@ -1384,7 +1385,7 @@ export default function Home() {
                   key={i}
                   initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true, margin: "-20px" }} transition={{ duration: 0.5, delay: i * 0.1 }}
-                  className="flex items-start gap-4 bg-[#0a0a0a] border border-[#AEA1EA]/15 rounded-xl p-4 card-glow-lilac"
+                  className="flex items-start gap-4 bg-black border border-[#AEA1EA]/15 rounded-xl p-4 card-glow-lilac"
                 >
                   <div className="w-10 h-10 rounded-xl bg-[#47d8ff]/10 flex items-center justify-center flex-shrink-0 border border-[#47d8ff]/25">
                     <Icon className="h-5 w-5 text-[#47d8ff]" />
@@ -1467,14 +1468,13 @@ export default function Home() {
                   impact@patientexperienceconsulting.com
                 </a>
                 <div className="w-px h-4 bg-white/20 hidden sm:block" />
-                <a
-                  href="tel:+1"
-                  className="flex items-center gap-2 text-[#AEA1EA] hover:text-white transition-colors"
+                <span
+                  className="flex items-center gap-2 text-[#AEA1EA]"
                   data-testid="final-phone-link"
                 >
                   <Phone className="h-4 w-4" />
-                  Call Our Office — Number Coming Soon
-                </a>
+                  (XXX) XXX-XXXX — New Number Coming Soon
+                </span>
               </div>
 
               <p className="text-white/40 text-xs mt-8">
