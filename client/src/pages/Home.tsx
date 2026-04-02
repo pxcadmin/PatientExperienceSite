@@ -1057,7 +1057,7 @@ export default function Home() {
                 <p className="text-[#AEA1EA] text-base italic font-semibold leading-relaxed">
                   "I built the system I wish existed when I was on the other side of the desk — overwhelmed, under-resourced, and searching for a partner who actually understood what running a practice feels like from the inside."
                 </p>
-                <p className="text-white/60 text-sm mt-3 font-medium">— Jennifer Radu, Founder & CPPM</p>
+                <p className="text-sm mt-3 font-medium text-[#ffffff]">— Jennifer Radu, Founder & CPPM</p>
               </div>
 
               <Button
