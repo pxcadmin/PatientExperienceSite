@@ -173,7 +173,7 @@ export default function Home() {
                     "That moment is exactly why Patient eXperience Consulting exists."
                   </p>
                 </div>
-                <p>
+                <p className="text-[17px]">
                   I'm Jennifer Radu — and for 20+ years I've been inside the walls of independent medical practices, building systems, training teams, and turning operational chaos into{" "}
                   <span className="text-white font-bold font-body">thriving, scalable, patient-centered practices.</span>
                 </p>
