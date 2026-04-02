@@ -17,11 +17,11 @@ import medStaffTable from "@assets/MED_STAFF_TALKING_AT_TABLE_1765985324650.jpg"
 import threeStaffLaughing from "@assets/THREE_MED_STAFF_LAUGHNING_1765985348106.jpg";
 import adminAndMa from "@assets/ADMIN_AND_MA_1765985324649.jpg";
 import twoFemaleDocsImage from "@assets/TWO_FEMALE_DOCS_AT_TABLE_SMILING_AND_WORKING_1775066184335.jpg";
-import bookPresentationImage from "@assets/Book_Presentation_1775065364093.png";
-import stageSpeechImage from "@assets/giving_a_live_speech_with_logo_in_background_1775065364094.png";
-import podcastImage from "@assets/podcast_interview_-_Edited_1775065364095.png";
-import trainingImage from "@assets/px_pres_in_caf_1775065364096.png";
-import speechImage from "@assets/speech_1775065364097.png";
+import bookPresentationImage from "@assets/Book_Presentation_1775146204288.png";
+import stageSpeechImage from "@assets/giving_a_live_speech_with_logo_in_background_-_Edited_1775146204289.png";
+import podcastImage from "@assets/podcast_interview_-_Edited_1775146204289.png";
+import trainingImage from "@assets/px_pres_in_caf_1775146204290.png";
+import speechImage from "@assets/speech_1775146204291.png";
 import pxAwardImage from "@assets/Patient_experience_professional_1775065477601.png";
 
 function AnimatedCounter({
@@ -968,26 +968,26 @@ export default function Home() {
                   if (Math.abs(diff) > 50) { diff > 0 ? nextSlide() : prevSlide(); }
                 }}
               >
-                <div
-                  className="carousel-track h-full"
-                  style={{ transform: `translateX(-${carouselIndex * 100}%)` }}
-                >
-                  {carouselImages.map((img, i) => (
-                    <div key={i} className="min-w-full h-full relative flex-shrink-0">
-                      <img src={img.src} alt={img.label} className="w-full h-full object-cover" />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
-                      <div className="absolute bottom-4 left-4 right-4">
-                        <Badge className="bg-black/70 text-[#47d8ff] border border-[#47d8ff]/30 text-xs backdrop-blur-sm">
-                          {img.label}
-                        </Badge>
-                      </div>
+                {carouselImages.map((img, i) => (
+                  <div
+                    key={i}
+                    className="absolute inset-0 transition-opacity duration-500"
+                    style={{ opacity: i === carouselIndex ? 1 : 0, zIndex: i === carouselIndex ? 2 : 1 }}
+                  >
+                    <img src={img.src} alt={img.label} className="w-full h-full object-cover" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
+                    <div className="absolute bottom-4 left-4 right-4">
+                      <Badge className="bg-black/70 text-[#47d8ff] border border-[#47d8ff]/30 text-xs backdrop-blur-sm">
+                        {img.label}
+                      </Badge>
                     </div>
-                  ))}
-                </div>
+                  </div>
+                ))}
 
                 <button
                   onClick={prevSlide}
                   className="absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 bg-black/70 rounded-full flex items-center justify-center border border-white/20 transition-all duration-200 z-10 hover:bg-black"
+                  style={{ zIndex: 10 }}
                   aria-label="Previous image" data-testid="carousel-prev"
                 >
                   <ChevronLeft className="h-4 w-4 text-white" />
@@ -995,6 +995,7 @@ export default function Home() {
                 <button
                   onClick={nextSlide}
                   className="absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 bg-black/70 rounded-full flex items-center justify-center border border-white/20 transition-all duration-200 z-10 hover:bg-black"
+                  style={{ zIndex: 10 }}
                   aria-label="Next image" data-testid="carousel-next"
                 >
                   <ChevronRight className="h-4 w-4 text-white" />
