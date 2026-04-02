@@ -169,7 +169,7 @@ export default function Home() {
                   <span className="text-[#AEA1EA] font-semibold font-body">exhausted before you've even started.</span> You're watching your front desk staff struggle, your patients leave frustrated, and your retention numbers quietly crumble.
                 </p>
                 <div className="border-l-2 border-[#47d8ff] pl-4 py-2 bg-[#47d8ff]/5 rounded-r-md text-[21px] font-black">
-                  <p className="font-quote text-[#47d8ff] text-[26px] font-semibold">
+                  <p className="font-quote text-[#47d8ff] text-[26px] font-extrabold">
                     "That moment is exactly why Patient eXperience Consulting exists."
                   </p>
                 </div>
