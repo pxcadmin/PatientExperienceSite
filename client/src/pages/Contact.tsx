@@ -274,7 +274,7 @@ export default function Contact() {
                       <div>
                         <div className="font-semibold mb-1 text-[#47d8ff]">Service Area</div>
                         <p className="text-gray-600">
-                          Serving all of Central & Southern Florida
+                          Serving Central & Southern Florida & Nationwide
                         </p>
                       </div>
                     </CardContent>

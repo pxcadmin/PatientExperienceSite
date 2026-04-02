@@ -69,7 +69,7 @@ const faqData = [
   },
   {
     q: "How is this different from just hiring an HR firm or a general business consultant?",
-    a: "HR firms focus on compliance and hiring processes. General business consultants focus on strategy decks they hand you and walk away from. PXC is the only firm in Florida that combines 20+ years of clinical operations experience, AI-powered tools, proprietary patient experience frameworks, and hands-on implementation — meaning we don't just tell you what to do, we do it with you. We are embedded partners, not drive-by advisors."
+    a: "HR firms focus on compliance and hiring processes. General business consultants focus on strategy decks they hand you and walk away from. PXC is the only firm in Florida — and one of the only firms nationally — that combines 20+ years of clinical operations experience, AI-powered tools, proprietary patient experience frameworks, and hands-on implementation — meaning we don't just tell you what to do, we do it with you. We are embedded partners, not drive-by advisors."
   },
   {
     q: "When will I start seeing measurable results?",
@@ -93,7 +93,7 @@ const faqData = [
   },
   {
     q: "Can Jennifer work with practices outside of Florida?",
-    a: "Jennifer's primary service market is Central and Southern Florida — this is where she has deep local market knowledge, referral networks, and the ability to provide hands-on, in-person implementation support. However, virtual consulting engagements are available for practices outside Florida. If you're located outside our primary service area and interested, reach out and we'll discuss what's possible."
+    a: "Absolutely. While Jennifer's deepest local market expertise is in Central and Southern Florida, PXC actively serves clients nationwide. Jennifer has worked regularly with practices in North Carolina, Georgia, and across the Southeast. Virtual engagements are available for any practice in the US. In-person intensive engagements are available nationally by arrangement — reach out to discuss what's right for your practice."
   },
   {
     q: "What makes the IMPACT Framework different from other practice management frameworks?",
@@ -359,7 +359,7 @@ export default function Home() {
         </div>
         <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-[#FB0000] text-sm font-bold uppercase tracking-widest mb-8">
-            Trusted by Independent Practices Across Florida
+            Trusted by Independent Practices Across Florida &amp; Nationwide
           </p>
           <div className="flex flex-wrap justify-center gap-3 mb-12">
             {["Orlando", "Miami", "Tampa", "Sarasota", "Naples", "Fort Lauderdale", "Jacksonville", "Palm Beach"].map(city => (
@@ -924,7 +924,7 @@ export default function Home() {
 
           <div className="mt-10 grid md:grid-cols-3 gap-4">
             {[
-              { q: "Is PXC right for my practice?", a: "If you're an independent or small-to-mid-size medical practice in Florida experiencing patient retention issues, staff turnover, revenue instability, or operational chaos — yes." },
+              { q: "Is PXC right for my practice?", a: "If you're an independent or small-to-mid-size medical practice — in Florida or anywhere nationwide — experiencing patient retention issues, staff turnover, revenue instability, or operational chaos — yes." },
               { q: "What if I've tried consultants and failed?", a: "Most consultants give advice. PXC implements. The difference in outcomes is the difference between a strategy deck and an embedded partner." },
               { q: "Is the free session really free?", a: "100%. No credit card. No pitch hidden inside. Genuine diagnostic value. Many practices implement their first quick win before ever paying a dollar." },
             ].map(({ q, a }, i) => (
@@ -1051,7 +1051,7 @@ export default function Home() {
                     "AI Healthcare Implementation Specialist",
                     "Creator of the Unified PXC System™",
                     "Podcast Guest — AI in Healthcare Series",
-                    "Florida Healthcare Leadership Recognized Authority",
+                    "Florida & National Healthcare Leadership Recognized Authority",
                   ].map((cred, i) => (
                     <div key={i} className="flex items-center gap-3">
                       <CheckCircle2 className="h-4 w-4 text-[#47d8ff] flex-shrink-0" />
@@ -1537,7 +1537,7 @@ export default function Home() {
               </div>
 
               <p className="text-white/40 text-xs mt-8">
-                Serving Independent Medical Practices in Central & Southern Florida · HIPAA-Compliant Systems · CPPM Certified
+                Serving Independent Medical Practices in Central & Southern Florida & Nationwide · HIPAA-Compliant Systems · CPPM Certified
               </p>
             </div>
           </div>

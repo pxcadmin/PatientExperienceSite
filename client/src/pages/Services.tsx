@@ -40,7 +40,7 @@ const pricingFaq = [
   },
   {
     q: "Does PXC work with practices outside of Florida?",
-    a: "Jennifer's primary service market is Central and Southern Florida — where she has deep local market knowledge, referral networks, and in-person implementation capabilities. However, Engage Essentials™ and Educate Advantage™ are available virtually nationwide. Excel Transformation™ full on-site engagements are currently Florida-only. Contact us to discuss your specific situation."
+    a: "Yes — PXC serves clients nationwide. Jennifer has worked regularly with practices in North Carolina, Georgia, and across the Southeast, in addition to her primary Florida market. Engage Essentials™ and Educate Advantage™ are fully available virtually for any US-based practice. Excel Transformation™ in-person engagements are available nationwide by arrangement. Contact us to discuss your specific situation and location."
   },
 ];
 
@@ -810,7 +810,7 @@ export default function Services() {
               { stat: "15+ pts", label: "Patient satisfaction (NPS) improvement", source: "PXC Client Data" },
               { stat: "10–20h", label: "Per week reclaimed by providers via AI", source: "PXC Client Data" },
               { stat: "43%", label: "Reduction in burnout metrics within 120 days", source: "PXC Client Data" },
-              { stat: "326+", label: "Providers supported across Florida", source: "PXC Database" },
+              { stat: "326+", label: "Providers supported across Florida & Nationally", source: "PXC Database" },
               { stat: "Zero", label: "Failed implementations in PXC history", source: "PXC Track Record" },
             ].map(({ stat, label, source }) => (
               <div key={label} className="bg-black border border-white/10 rounded-xl p-5 card-glow-lilac text-center">
