@@ -340,7 +340,7 @@ export default function Home() {
                     transition={{ duration: 4.8, repeat: Infinity, ease: "easeInOut", delay: 0.6 }}
                     data-testid="stat-card-name"
                   >
-                    <p className="text-white font-black text-sm" style={{ fontFamily: 'Nunito, sans-serif' }}>Jennifer Radu, CPXP</p>
+                    <p className="text-white font-black text-sm" style={{ fontFamily: 'Nunito, sans-serif' }}>Jennifer Radu, CPPM</p>
                     <p className="text-[#47d8ff] text-xs">Founder & Chief Experience Officer</p>
                   </motion.div>
                 </div>
@@ -505,7 +505,7 @@ export default function Home() {
               <p className="text-xl text-[#AEA1EA] font-bold leading-relaxed" style={{ fontFamily: 'Nunito, sans-serif' }}>
                 "None of this is your fault. You were trained to be an exceptional clinician — not a systems architect, a culture engineer, and an AI strategist simultaneously. That's what we're here for."
               </p>
-              <p className="text-[#47d8ff] font-semibold mt-4 text-sm">— Jennifer Radu, Founder & CPXP</p>
+              <p className="text-[#47d8ff] font-semibold mt-4 text-sm">— Jennifer Radu, Founder & CPPM</p>
             </div>
           </div>
         </div>
@@ -833,7 +833,7 @@ export default function Home() {
               { icon: Cpu, title: "AI-Enhanced + People-First (Not Either/Or)", body: "Every AI tool we deploy is paired with a human culture layer. Technology without culture breaks. Culture without technology stalls. We engineer both simultaneously." },
               { icon: Shield, title: "90-Day Results Guarantee — In Writing", body: "If you don't see measurable improvement within 90 days, we keep working at no additional cost until you do. Backed by our zero failed implementation track record." },
               { icon: Heart, title: "Built Exclusively for Independent Practices", body: "Our systems aren't adapted from hospital frameworks. They were designed from the ground up for the operational realities of independent and small-to-mid-size medical practices." },
-              { icon: BookOpen, title: "Published Author & Nationally Recognized CPXP", body: "Jennifer is a Certified Patient Experience Professional (CPXP) and published author. Her frameworks are grounded in both real-world clinical leadership and academic rigor." },
+              { icon: BookOpen, title: "Published Author & Nationally Recognized CPPM", body: "Jennifer is a Certified Physician Practice Manager (CPPM) and published author. Her frameworks are grounded in both real-world clinical leadership and academic rigor." },
             ].map(({ icon: Icon, title, body }, i) => (
               <motion.div
                 key={i}
@@ -942,7 +942,7 @@ export default function Home() {
           <div className="text-center mb-14">
             <p className="text-[#AEA1EA] text-sm font-bold uppercase tracking-widest mb-4">Meet Your Partner</p>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white" style={{ fontFamily: 'Nunito, sans-serif' }}>
-              Meet Jennifer Radu, CPXP —{" "}
+              Meet Jennifer Radu, CPPM —{" "}
               <span className="text-[#47d8ff]">Florida's Patient Experience Authority</span>
             </h2>
           </div>
@@ -1011,7 +1011,7 @@ export default function Home() {
                   <img src={pxAwardImage} alt="Patient Experience Professional Award — Jennifer Radu" className="h-14 w-14 object-contain rounded-lg flex-shrink-0" />
                   <div>
                     <p className="text-white font-bold text-sm">Award-Winning Authority</p>
-                    <p className="text-[#AEA1EA] text-xs">Certified Patient Experience Professional (CPXP)</p>
+                    <p className="text-[#AEA1EA] text-xs">Certified Physician Practice Manager (CPPM)</p>
                     <p className="text-[#AEA1EA] text-xs">Published Author · National Speaker</p>
                   </div>
                 </div>
@@ -1036,7 +1036,7 @@ export default function Home() {
                 <p className="text-[#47d8ff] font-bold text-sm mb-4 uppercase tracking-wide">Credentials & Expertise</p>
                 <div className="grid grid-cols-1 gap-2">
                   {[
-                    "Certified Patient Experience Professional (CPXP)",
+                    "Certified Physician Practice Manager (CPPM)",
                     "Published Author — Patient Experience Leadership",
                     "National Healthcare Conference Speaker",
                     "20+ Years Independent Practice Operations",
@@ -1057,7 +1057,7 @@ export default function Home() {
                 <p className="text-[#AEA1EA] text-base italic font-semibold leading-relaxed">
                   "I built the system I wish existed when I was on the other side of the desk — overwhelmed, under-resourced, and searching for a partner who actually understood what running a practice feels like from the inside."
                 </p>
-                <p className="text-white/60 text-sm mt-3 font-medium">— Jennifer Radu, Founder & CPXP</p>
+                <p className="text-white/60 text-sm mt-3 font-medium">— Jennifer Radu, Founder & CPPM</p>
               </div>
 
               <Button
@@ -1261,7 +1261,7 @@ export default function Home() {
                   </div>
                   <div className="flex-grow min-w-0">
                     <p className="text-white font-bold text-sm truncate">Your Free Puzzle Pyramid Strategy Session — What to Expect</p>
-                    <p className="text-[#AEA1EA] text-xs">Jennifer Radu, CPXP · Patient eXperience Consulting</p>
+                    <p className="text-[#AEA1EA] text-xs">Jennifer Radu, CPPM · Patient eXperience Consulting</p>
                   </div>
                   <Badge className="bg-[#AEA1EA]/20 text-[#AEA1EA] border border-[#AEA1EA]/30 text-xs flex-shrink-0">
                     Video — Coming Soon
@@ -1334,7 +1334,7 @@ export default function Home() {
                     </div>
                     <div className="flex items-center gap-1.5">
                       <Award className="h-3 w-3 text-[#47d8ff]" />
-                      <span className="text-[#47d8ff] text-xs">CPXP Certified</span>
+                      <span className="text-[#47d8ff] text-xs">CPPM Certified</span>
                     </div>
                   </div>
                 </div>
@@ -1457,7 +1457,7 @@ export default function Home() {
                 <p className="text-xl text-white font-bold leading-relaxed italic">
                   "This is not a dream. This is the documented outcome of the Unified PXC System™ — deployed inside 326+ practices, verified by metrics, guaranteed by contract."
                 </p>
-                <p className="text-[#AEA1EA] mt-4 font-semibold text-sm">— Jennifer Radu, Founder & CPXP</p>
+                <p className="text-[#AEA1EA] mt-4 font-semibold text-sm">— Jennifer Radu, Founder & CPPM</p>
               </div>
             </div>
           </motion.div>
@@ -1534,7 +1534,7 @@ export default function Home() {
               </div>
 
               <p className="text-white/40 text-xs mt-8">
-                Serving Independent Medical Practices in Central & Southern Florida · HIPAA-Compliant Systems · CPXP Certified
+                Serving Independent Medical Practices in Central & Southern Florida · HIPAA-Compliant Systems · CPPM Certified
               </p>
             </div>
           </div>

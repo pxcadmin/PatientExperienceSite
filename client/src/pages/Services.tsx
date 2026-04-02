@@ -759,7 +759,7 @@ export default function Services() {
                 className="w-full rounded-2xl object-cover"
               />
               <div className="absolute bottom-4 left-4 right-4 bg-black/80 backdrop-blur-sm rounded-xl p-3">
-                <p className="text-white text-xs font-semibold text-center">Jennifer Radu, CPXP · Founder & CEO · Patient eXperience Consulting</p>
+                <p className="text-white text-xs font-semibold text-center">Jennifer Radu, CPPM · Founder & CEO · Patient eXperience Consulting</p>
               </div>
             </div>
             <div>
@@ -774,7 +774,7 @@ export default function Services() {
               <p className="text-black/70 leading-relaxed mb-6">
                 We don't give you a report and wave goodbye. We stay embedded in your practice until results show up. That's a commitment you won't find anywhere else in this space."
               </p>
-              <p className="text-[#FB0000] font-black" style={{ fontFamily: 'Nunito, sans-serif' }}>— Jennifer Radu, Founder & CPXP</p>
+              <p className="text-[#FB0000] font-black" style={{ fontFamily: 'Nunito, sans-serif' }}>— Jennifer Radu, Founder & CPPM</p>
               <div className="grid grid-cols-2 gap-4 mt-8">
                 {[
                   { icon: Shield, text: "90-Day Results Commitment" },
