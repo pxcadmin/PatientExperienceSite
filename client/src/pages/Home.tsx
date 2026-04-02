@@ -806,7 +806,7 @@ export default function Home() {
 
           {/* Personal story */}
           <div className="max-w-4xl mx-auto mb-14">
-            <div className="bg-black border border-[#AEA1EA]/20 rounded-2xl p-8 card-glow-lilac">
+            <div className="border border-[#AEA1EA]/20 rounded-2xl p-8 card-glow-lilac bg-[#00bbff26]">
               <p className="text-white/90 text-base leading-relaxed mb-4">
                 Here's what most consultants won't tell you: they've never actually run a clinic. They've studied one. They've consulted from the outside. And when you ask them to stay late because your front desk coordinator just quit the night before your son's soccer practice,{" "}
                 <span className="text-[#AEA1EA] font-semibold">they go home.</span>
