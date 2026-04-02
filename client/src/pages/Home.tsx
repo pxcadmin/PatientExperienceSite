@@ -930,7 +930,7 @@ export default function Home() {
             ].map(({ q, a }, i) => (
               <div key={i} className="bg-black border border-white/10 rounded-xl p-5 text-left">
                 <p className="text-[#47d8ff] font-bold text-sm mb-2">{q}</p>
-                <p className="text-white/70 text-xs leading-relaxed">{a}</p>
+                <p className="text-xs leading-relaxed text-[#aea1ea]">{a}</p>
               </div>
             ))}
           </div>
