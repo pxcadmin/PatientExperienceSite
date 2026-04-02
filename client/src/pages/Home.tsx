@@ -240,94 +240,111 @@ export default function Home() {
             </motion.div>
 
             {/* RIGHT: Jennifer Photo — Red Rectangle + Glowing Cyan Circles */}
-            <motion.div className="relative flex items-center justify-center min-h-[500px] sm:min-h-[560px]"
+            <motion.div className="relative flex items-center justify-center min-h-[620px] sm:min-h-[680px]"
               initial={{ opacity: 0, x: 40 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.9, delay: 0.2 }}>
 
-              {/* Outer rotating cyan circle — thick with neon glow */}
-              <div
-                className="absolute w-[400px] h-[400px] sm:w-[460px] sm:h-[460px] rounded-full pointer-events-none animate-[spin_18s_linear_infinite]"
-                style={{
-                  border: "3px solid rgba(71,216,255,0.55)",
-                  boxShadow: "0 0 28px rgba(71,216,255,0.45), 0 0 60px rgba(71,216,255,0.2), inset 0 0 28px rgba(71,216,255,0.15)",
-                }}
-              />
-              {/* Middle rotating cyan circle — reverse, thick with glow */}
-              <div
-                className="absolute w-[310px] h-[310px] sm:w-[360px] sm:h-[360px] rounded-full pointer-events-none animate-[spin_24s_linear_infinite_reverse]"
-                style={{
-                  border: "3px solid rgba(71,216,255,0.40)",
-                  boxShadow: "0 0 22px rgba(71,216,255,0.35), 0 0 45px rgba(71,216,255,0.15), inset 0 0 22px rgba(71,216,255,0.10)",
-                }}
-              />
-              {/* Inner rotating cyan circle */}
-              <div
-                className="absolute w-[220px] h-[220px] sm:w-[265px] sm:h-[265px] rounded-full pointer-events-none animate-[spin_32s_linear_infinite]"
-                style={{
-                  border: "3px solid rgba(71,216,255,0.25)",
-                  boxShadow: "0 0 16px rgba(71,216,255,0.25), inset 0 0 16px rgba(71,216,255,0.08)",
-                }}
-              />
+              {/* Inner wrapper — all visual elements shifted up to center in viewport */}
+              <div className="relative flex items-center justify-center -translate-y-20 lg:-translate-y-28">
 
-              {/* Red glowing rectangle — slightly larger than image, moves in square path */}
-              <motion.div
-                className="absolute w-[274px] sm:w-[338px] h-[348px] sm:h-[428px] rounded-2xl pointer-events-none z-10"
-                style={{
-                  border: "3px solid #FB0000",
-                  boxShadow: "0 0 55px rgba(251,0,0,0.70), 0 0 110px rgba(251,0,0,0.32), inset 0 0 18px rgba(251,0,0,0.12)",
-                }}
-                animate={{ x: [0, 10, 10, -10, -10, 0], y: [-10, -10, 10, 10, -10, -10] }}
-                transition={{ duration: 9, repeat: Infinity, ease: "linear" }}
-              />
+                {/* Outer orbiting ellipse — VISIBLY rotates because width ≠ height */}
+                <motion.div
+                  className="absolute w-[450px] h-[375px] sm:w-[510px] sm:h-[430px] rounded-full pointer-events-none"
+                  style={{
+                    border: "3px solid rgba(71,216,255,0.55)",
+                    boxShadow: "0 0 28px rgba(71,216,255,0.45), 0 0 60px rgba(71,216,255,0.2), inset 0 0 28px rgba(71,216,255,0.15)",
+                    zIndex: 0,
+                  }}
+                  animate={{ rotate: 360 }}
+                  transition={{ duration: 18, repeat: Infinity, ease: "linear" }}
+                />
 
-              {/* Static image — centered inside rectangle */}
-              <div className="relative z-20">
-                <div
-                  className="w-[250px] sm:w-[310px] h-[320px] sm:h-[400px] rounded-2xl overflow-hidden"
-                  style={{ border: "2px solid rgba(251,0,0,0.30)" }}
-                >
-                  <img
-                    src={jenniferHeadshot}
-                    alt="Jennifer Radu — Founder, Patient eXperience Consulting"
-                    className="w-full h-full object-cover object-top"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent" />
+                {/* Middle orbiting ellipse — reverse rotation */}
+                <motion.div
+                  className="absolute w-[345px] h-[280px] sm:w-[395px] sm:h-[325px] rounded-full pointer-events-none"
+                  style={{
+                    border: "3px solid rgba(71,216,255,0.40)",
+                    boxShadow: "0 0 22px rgba(71,216,255,0.35), 0 0 45px rgba(71,216,255,0.15), inset 0 0 22px rgba(71,216,255,0.10)",
+                    zIndex: 0,
+                  }}
+                  animate={{ rotate: -360 }}
+                  transition={{ duration: 24, repeat: Infinity, ease: "linear" }}
+                />
+
+                {/* Inner orbiting ellipse */}
+                <motion.div
+                  className="absolute w-[245px] h-[195px] sm:w-[285px] sm:h-[235px] rounded-full pointer-events-none"
+                  style={{
+                    border: "3px solid rgba(71,216,255,0.25)",
+                    boxShadow: "0 0 16px rgba(71,216,255,0.25), inset 0 0 16px rgba(71,216,255,0.08)",
+                    zIndex: 0,
+                  }}
+                  animate={{ rotate: 360 }}
+                  transition={{ duration: 32, repeat: Infinity, ease: "linear" }}
+                />
+
+                {/* Red glowing rectangle — ~1/2 inch wider, ~1 inch taller than image, square-path motion */}
+                <motion.div
+                  className="absolute w-[322px] sm:w-[386px] h-[444px] sm:h-[524px] rounded-2xl pointer-events-none"
+                  style={{
+                    border: "3px solid #FB0000",
+                    boxShadow: "0 0 55px rgba(251,0,0,0.70), 0 0 110px rgba(251,0,0,0.32), inset 0 0 18px rgba(251,0,0,0.12)",
+                    zIndex: 10,
+                  }}
+                  animate={{ x: [0, 10, 10, -10, -10, 0], y: [-10, -10, 10, 10, -10, -10] }}
+                  transition={{ duration: 9, repeat: Infinity, ease: "linear" }}
+                />
+
+                {/* Static image — centered, in front of rectangle */}
+                <div className="relative" style={{ zIndex: 20 }}>
+                  <div
+                    className="w-[250px] sm:w-[310px] h-[320px] sm:h-[400px] rounded-2xl overflow-hidden"
+                    style={{ border: "2px solid rgba(251,0,0,0.30)" }}
+                  >
+                    <img
+                      src={jenniferHeadshot}
+                      alt="Jennifer Radu — Founder, Patient eXperience Consulting"
+                      className="w-full h-full object-cover object-top"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent" />
+                  </div>
+
+                  {/* 326+ card — upper RIGHT, above Jennifer's head */}
+                  <motion.div
+                    className="absolute -right-10 -top-10 bg-black border border-[#47d8ff]/50 rounded-xl p-3 text-center"
+                    style={{ boxShadow: "0 0 20px rgba(71,216,255,0.25)", zIndex: 30 }}
+                    animate={{ y: [0, -8, 0] }}
+                    transition={{ duration: 3.5, repeat: Infinity, ease: "easeInOut" }}
+                    data-testid="stat-card-326"
+                  >
+                    <p className="text-[#47d8ff] font-black text-2xl" style={{ fontFamily: 'Nunito, sans-serif' }}>326+</p>
+                    <p className="text-white text-xs">Practices Transformed</p>
+                  </motion.div>
+
+                  {/* 20+ Years card — LEFT, vertically centered on image */}
+                  <motion.div
+                    className="absolute -left-12 top-1/2 -translate-y-1/2 bg-black border border-[#FB0000]/50 rounded-xl p-3 text-center"
+                    style={{ boxShadow: "0 0 20px rgba(251,0,0,0.25)", zIndex: 30 }}
+                    animate={{ y: [0, -7, 0] }}
+                    transition={{ duration: 4.2, repeat: Infinity, ease: "easeInOut", delay: 1.2 }}
+                    data-testid="stat-card-20years"
+                  >
+                    <p className="text-[#FB0000] font-black text-2xl" style={{ fontFamily: 'Nunito, sans-serif' }}>20+</p>
+                    <p className="text-white text-xs">Years Experience</p>
+                  </motion.div>
+
+                  {/* Name card — CENTER BOTTOM of image, overlapping the bottom edge */}
+                  <motion.div
+                    className="absolute bottom-4 left-1/2 -translate-x-1/2 bg-black/90 border border-[#AEA1EA]/50 rounded-xl px-5 py-2.5 text-center whitespace-nowrap"
+                    style={{ boxShadow: "0 0 20px rgba(174,161,234,0.25)", zIndex: 30 }}
+                    animate={{ y: [0, -6, 0] }}
+                    transition={{ duration: 4.8, repeat: Infinity, ease: "easeInOut", delay: 0.6 }}
+                    data-testid="stat-card-name"
+                  >
+                    <p className="text-white font-black text-sm" style={{ fontFamily: 'Nunito, sans-serif' }}>Jennifer Radu, CPXP</p>
+                    <p className="text-[#47d8ff] text-xs">Founder & Chief Experience Officer</p>
+                  </motion.div>
                 </div>
 
-                {/* 326+ card — upper RIGHT, above Jennifer's head */}
-                <motion.div
-                  className="absolute -right-10 -top-10 bg-black border border-[#47d8ff]/50 rounded-xl p-3 text-center z-30"
-                  style={{ boxShadow: "0 0 20px rgba(71,216,255,0.25)" }}
-                  animate={{ y: [0, -8, 0] }}
-                  transition={{ duration: 3.5, repeat: Infinity, ease: "easeInOut" }}
-                  data-testid="stat-card-326"
-                >
-                  <p className="text-[#47d8ff] font-black text-2xl" style={{ fontFamily: 'Nunito, sans-serif' }}>326+</p>
-                  <p className="text-white text-xs">Practices Transformed</p>
-                </motion.div>
-
-                {/* 20+ Years card — LEFT, vertically centered on image */}
-                <motion.div
-                  className="absolute -left-12 top-1/2 -translate-y-1/2 bg-black border border-[#FB0000]/50 rounded-xl p-3 text-center z-30"
-                  style={{ boxShadow: "0 0 20px rgba(251,0,0,0.25)" }}
-                  animate={{ y: [0, -7, 0] }}
-                  transition={{ duration: 4.2, repeat: Infinity, ease: "easeInOut", delay: 1.2 }}
-                  data-testid="stat-card-20years"
-                >
-                  <p className="text-[#FB0000] font-black text-2xl" style={{ fontFamily: 'Nunito, sans-serif' }}>20+</p>
-                  <p className="text-white text-xs">Years Experience</p>
-                </motion.div>
-
-                {/* Name card — CENTER BOTTOM of image, overlapping the bottom edge */}
-                <motion.div
-                  className="absolute bottom-4 left-1/2 -translate-x-1/2 bg-black/90 border border-[#AEA1EA]/50 rounded-xl px-5 py-2.5 text-center z-30 whitespace-nowrap"
-                  style={{ boxShadow: "0 0 20px rgba(174,161,234,0.25)" }}
-                  animate={{ y: [0, -6, 0] }}
-                  transition={{ duration: 4.8, repeat: Infinity, ease: "easeInOut", delay: 0.6 }}
-                  data-testid="stat-card-name"
-                >
-                  <p className="text-white font-black text-sm" style={{ fontFamily: 'Nunito, sans-serif' }}>Jennifer Radu, CPXP</p>
-                  <p className="text-[#47d8ff] text-xs">Founder & Chief Experience Officer</p>
-                </motion.div>
               </div>
             </motion.div>
           </div>
