@@ -501,7 +501,7 @@ export default function Home() {
           </div>
 
           <div className="text-center max-w-3xl mx-auto">
-            <div className="border border-[#AEA1EA]/30 bg-[#AEA1EA]/5 rounded-2xl p-8">
+            <div className="border border-[#AEA1EA]/30 bg-[#AEA1EA]/5 rounded-2xl p-8 text-[26px]">
               <p className="font-quote text-xl text-[#AEA1EA] font-bold leading-relaxed">
                 "None of this is your fault. You were trained to be an exceptional clinician — not a systems architect, a culture engineer, and an AI strategist simultaneously. That's what we're here for."
               </p>
