@@ -1348,12 +1348,13 @@ export default function Home() {
                   <Mail className="h-4 w-4 text-[#AEA1EA] flex-shrink-0" />
                   <span>Email Jennifer</span>
                 </a>
-                <div
-                  className="flex items-center gap-2 bg-white/5 border border-white/10 rounded-xl p-3 text-white/80 text-xs"
+                <a
+                  href="tel:+19412392309"
+                  className="flex items-center gap-2 bg-white/5 border border-white/10 rounded-xl p-3 hover-elevate transition-all duration-200 text-white/80 text-xs"
                   data-testid="contact-phone-link">
                   <Phone className="h-4 w-4 text-[#AEA1EA] flex-shrink-0" />
-                  <span>(XXX) XXX-XXXX — New Number Coming Soon</span>
-                </div>
+                  <span>(941) 239-2309</span>
+                </a>
               </div>
             </div>
           </div>
@@ -1525,13 +1526,14 @@ export default function Home() {
                   impact@patientexperienceconsulting.com
                 </a>
                 <div className="w-px h-4 bg-white/20 hidden sm:block" />
-                <span
-                  className="flex items-center gap-2 text-[#AEA1EA]"
+                <a
+                  href="tel:+19412392309"
+                  className="flex items-center gap-2 text-[#AEA1EA] hover:text-white transition-colors"
                   data-testid="final-phone-link"
                 >
                   <Phone className="h-4 w-4" />
-                  (XXX) XXX-XXXX — New Number Coming Soon
-                </span>
+                  (941) 239-2309
+                </a>
               </div>
 
               <p className="text-white/40 text-xs mt-8">

@@ -85,9 +85,9 @@ export function Footer() {
               </li>
               <li className="flex items-start space-x-2">
                 <Phone className="h-4 w-4 mt-0.5 text-[#FB0000]" />
-                <span className="text-sm text-[#AEA1EA]" data-testid="footer-link-phone">
-                  (XXX) XXX-XXXX — New Number Coming Soon
-                </span>
+                <a href="tel:+19412392309" className="text-sm text-[#AEA1EA] hover:text-white transition-colors" data-testid="footer-link-phone">
+                  (941) 239-2309
+                </a>
               </li>
             </ul>
           </div>

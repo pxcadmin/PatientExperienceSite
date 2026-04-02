@@ -916,10 +916,10 @@ export default function Services() {
                 <Mail className="h-4 w-4" />
                 impact@patientexperienceconsulting.com
               </a>
-              <span className="flex items-center gap-2 text-[#AEA1EA]" data-testid="services-phone">
+              <a href="tel:+19412392309" className="flex items-center gap-2 text-[#AEA1EA] hover:text-white transition-colors" data-testid="services-phone">
                 <Phone className="h-4 w-4" />
-                (XXX) XXX-XXXX — New Number Coming Soon
-              </span>
+                (941) 239-2309
+              </a>
             </div>
           </div>
         </div>
