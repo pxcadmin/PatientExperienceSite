@@ -164,7 +164,7 @@ export default function Home() {
 
               {/* Story paragraph */}
               <div className="space-y-4 text-white/85 text-sm leading-relaxed font-body">
-                <p>
+                <p className="text-[17px]">
                   There's a moment every practice owner knows. You're sitting in your car in the parking lot before your first appointment of the day — and instead of feeling energized, you feel{" "}
                   <span className="text-[#AEA1EA] font-semibold font-body">exhausted before you've even started.</span> You're watching your front desk staff struggle, your patients leave frustrated, and your retention numbers quietly crumble.
                 </p>
