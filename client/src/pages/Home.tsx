@@ -419,7 +419,7 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-10 items-center max-w-5xl mx-auto">
+          <div className="grid md:grid-cols-2 gap-10 items-center max-w-5xl mx-auto bg-[#00eaff26]">
             <div className="text-center">
               <div className="text-7xl sm:text-8xl font-black text-[#FB0000] stat-glow" style={{ fontFamily: 'Nunito, sans-serif' }}>
                 $82K–<br />$140K
