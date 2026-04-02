@@ -403,7 +403,7 @@ export default function Home() {
             viewport={{ once: true, margin: "-80px" }} transition={{ duration: 0.7 }}
             className="text-center mb-12"
           >
-            <p className="text-[#AEA1EA] text-sm font-bold uppercase tracking-widest mb-4">The Root Problem</p>
+            <p className="text-[#AEA1EA] uppercase tracking-widest mb-4 text-[21px] font-black">The Root Problem</p>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white leading-tight" style={{ fontFamily: 'Nunito, sans-serif' }}>
               What Is the{" "}
               <span className="text-[#47d8ff]">Experience Instability Trap™</span>
