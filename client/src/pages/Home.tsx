@@ -1456,7 +1456,7 @@ export default function Home() {
 
             <div className="max-w-2xl mx-auto">
               <div className="border-l-4 border-[#FB0000] bg-[#FB0000]/5 rounded-r-2xl p-8">
-                <p className="font-quote text-xl text-white leading-relaxed">
+                <p className="font-quote text-xl leading-relaxed text-[#00d9ff]">
                   "This is not a dream. This is the documented outcome of the Unified PXC System™ — deployed inside 326+ practices, verified by metrics, guaranteed by contract."
                 </p>
                 <p className="text-[#AEA1EA] mt-4 font-semibold text-sm">— Jennifer Radu, Founder & CPPM</p>
