@@ -905,7 +905,7 @@ export default function Home() {
                     if (val === true) return <Check className="h-5 w-5 text-[#47d8ff] mx-auto" />;
                     if (val === false) return <X className="h-5 w-5 text-[#FB0000]/70 mx-auto" />;
                     const text = typeof val === "string" ? val : "—";
-                    return <span className="text-[#AEA1EA] text-xs font-medium capitalize">{text}</span>;
+                    return <span className="text-[#AEA1EA] capitalize font-bold text-[17px]">{text}</span>;
                   };
                   return (
                     <tr key={i} className={`border-b border-white/5 ${i % 2 === 0 ? "bg-black/30" : "bg-black/30"}`}>
