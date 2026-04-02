@@ -842,7 +842,7 @@ export default function Home() {
               >
                 <Card className="card-glow-lilac bg-black border border-[#AEA1EA]/20 h-full hover-elevate transition-all duration-300">
                   <CardHeader className="pb-3">
-                    <div className="w-11 h-11 rounded-xl bg-[#AEA1EA]/10 flex items-center justify-center mb-3 border border-[#AEA1EA]/25">
+                    <div className="w-11 h-11 rounded-xl flex items-center justify-center mb-3 border border-[#AEA1EA]/25 bg-[#aea1ea29]">
                       <Icon className="h-5 w-5 text-[#AEA1EA]" />
                     </div>
                     <CardTitle className="text-[#AEA1EA] font-bold text-base leading-tight" style={{ fontFamily: 'Nunito, sans-serif' }}>
