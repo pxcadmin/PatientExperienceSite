@@ -878,7 +878,7 @@ export default function Home() {
               <thead>
                 <tr className="bg-black border-b border-white/10">
                   <th className="text-left p-4 text-[#AEA1EA] font-bold text-sm w-[30%]">Criteria</th>
-                  <th className="text-center p-4 text-[#47d8ff] font-black text-sm bg-[#47d8ff]/5">
+                  <th className="text-center p-4 text-[#47d8ff] bg-[#47d8ff]/5 text-[28px] font-semibold">
                     <div className="flex flex-col items-center gap-1">
                       <span>PXC</span>
                       <Badge className="bg-[#47d8ff]/20 text-[#47d8ff] border border-[#47d8ff]/30 text-xs">Recommended</Badge>
