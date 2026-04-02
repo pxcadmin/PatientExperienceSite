@@ -2,6 +2,72 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ================================================
+   PXC GLOBAL TYPOGRAPHY SYSTEM
+   ================================================
+   h1              → Nunito Extra Bold (800)
+   h2, h3, h4      → Nunito Bold (700)
+   h5, h6          → Nunito Semi Bold (600)
+   body / p / li   → Comfortaa Regular (400)
+   blockquote /
+   .quote /
+   .statement      → La Belle Aurore (400)
+   ================================================ */
+
+@layer base {
+  body, p, li, span, td, th, label, input, textarea, select, button {
+    font-family: 'Comfortaa', sans-serif;
+    font-weight: 400;
+  }
+
+  h1 {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+  }
+
+  h2, h3, h4 {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 700;
+  }
+
+  h5, h6 {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 600;
+  }
+
+  blockquote, .quote, .statement {
+    font-family: 'La Belle Aurore', cursive;
+    font-weight: 400;
+    font-size: 1.2em;
+  }
+}
+
+/* ================================================
+   PXC TYPOGRAPHY UTILITY CLASSES
+   (use these when HTML tags alone aren't enough)
+   ================================================ */
+
+.font-heading {
+  font-family: 'Nunito', sans-serif !important;
+  font-weight: 800 !important;
+}
+
+.font-subheading {
+  font-family: 'Nunito', sans-serif !important;
+  font-weight: 700 !important;
+}
+
+.font-body {
+  font-family: 'Comfortaa', sans-serif !important;
+  font-weight: 400 !important;
+}
+
+.font-quote {
+  font-family: 'La Belle Aurore', cursive !important;
+  font-weight: 400 !important;
+  font-size: 1.2em !important;
+}
+
 /* 
   PXC BRAND COLORS - EXACT PALETTE
   ================================
