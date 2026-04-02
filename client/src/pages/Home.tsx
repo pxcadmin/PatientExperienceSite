@@ -867,7 +867,7 @@ export default function Home() {
         </div>
         <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-14">
-            <p className="uppercase tracking-widest mb-4 text-[#47d8ff] font-extrabold text-[18px]">The Honest Comparison</p>
+            <p className="uppercase tracking-widest mb-4 text-[#47d8ff] font-extrabold text-[20px]">The Honest Comparison</p>
             <h2 className="sm:text-4xl lg:text-5xl text-[#aea1ea] text-[76px] font-bold" style={{ fontFamily: 'Nunito, sans-serif' }}>
               How Does PXC Compare to Every Other Option?
             </h2>
