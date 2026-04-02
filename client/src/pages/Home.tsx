@@ -940,7 +940,7 @@ export default function Home() {
       <section className="py-24 bg-black" aria-label="Meet Jennifer Radu" id="jennifer">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-14">
-            <p className="text-[#AEA1EA] text-sm font-bold uppercase tracking-widest mb-4">Meet Your Partner</p>
+            <p className="text-[#AEA1EA] font-bold uppercase tracking-widest mb-4 text-[20px]">Meet Your Partner</p>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white" style={{ fontFamily: 'Nunito, sans-serif' }}>
               Meet Jennifer Radu, CPPM —{" "}
               <span className="text-[#47d8ff]">Florida's Patient Experience Authority</span>
