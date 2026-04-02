@@ -447,7 +447,7 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <p className="text-[#AEA1EA] font-semibold mt-4">
+              <p className="text-[#AEA1EA] mt-4 font-black">
                 The trap is real. The escape is structured. And it doesn't have to take years.
               </p>
             </div>
