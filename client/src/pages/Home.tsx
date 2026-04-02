@@ -197,7 +197,7 @@ export default function Home() {
               </div>
 
               {/* Star rating */}
-              <div className="flex items-center gap-2">
+              <div className="flex items-center gap-2 bg-[#ff000017]">
                 <div className="flex gap-0.5">
                   {[1,2,3,4,5].map(i => (
                     <Star key={i} className="h-5 w-5 text-[#FFE600] fill-[#FFE600]" />
