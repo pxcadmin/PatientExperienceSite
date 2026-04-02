@@ -929,7 +929,7 @@ export default function Home() {
               { q: "Is the free session really free?", a: "100%. No credit card. No pitch hidden inside. Genuine diagnostic value. Many practices implement their first quick win before ever paying a dollar." },
             ].map(({ q, a }, i) => (
               <div key={i} className="bg-black border border-white/10 rounded-xl p-5 text-left">
-                <p className="text-[#47d8ff] font-bold text-sm mb-2">{q}</p>
+                <p className="text-[#47d8ff] mb-2 font-extrabold text-[17px]">{q}</p>
                 <p className="text-xs leading-relaxed text-[#aea1ea]">{a}</p>
               </div>
             ))}
