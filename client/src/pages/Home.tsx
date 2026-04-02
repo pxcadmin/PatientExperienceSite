@@ -1032,46 +1032,52 @@ export default function Home() {
                 </p>
               </div>
 
-              <div>
-                <p className="text-[#47d8ff] font-bold text-sm mb-4 uppercase tracking-wide">Credentials & Expertise</p>
-                <div className="grid grid-cols-1 gap-2">
-                  {[
-                    "Certified Physician Practice Manager (CPPM)",
-                    "Published Author — Patient Experience Leadership",
-                    "National Healthcare Conference Speaker",
-                    "20+ Years Independent Practice Operations",
-                    "AI Healthcare Implementation Specialist",
-                    "Creator of the Unified PXC System™",
-                    "Podcast Guest — AI in Healthcare Series",
-                    "Florida Healthcare Leadership Recognized Authority",
-                  ].map((cred, i) => (
-                    <div key={i} className="flex items-center gap-3">
-                      <CheckCircle2 className="h-4 w-4 text-[#47d8ff] flex-shrink-0" />
-                      <span className="text-white/80 text-sm">{cred}</span>
+              <div className="grid sm:grid-cols-2 gap-6 items-start">
+                {/* Left: Credentials + CTA */}
+                <div className="space-y-6">
+                  <div>
+                    <p className="text-[#47d8ff] font-bold text-sm mb-4 uppercase tracking-wide">Credentials & Expertise</p>
+                    <div className="grid grid-cols-1 gap-2">
+                      {[
+                        "Certified Physician Practice Manager (CPPM)",
+                        "Published Author — Patient Experience Leadership",
+                        "National Healthcare Conference Speaker",
+                        "20+ Years Independent Practice Operations",
+                        "AI Healthcare Implementation Specialist",
+                        "Creator of the Unified PXC System™",
+                        "Podcast Guest — AI in Healthcare Series",
+                        "Florida Healthcare Leadership Recognized Authority",
+                      ].map((cred, i) => (
+                        <div key={i} className="flex items-center gap-3">
+                          <CheckCircle2 className="h-4 w-4 text-[#47d8ff] flex-shrink-0" />
+                          <span className="text-white/80 text-sm">{cred}</span>
+                        </div>
+                      ))}
                     </div>
-                  ))}
+                  </div>
+
+                  <Button
+                    size="lg"
+                    className="cta-bounce bg-[#FB0000] text-white font-black px-8 py-5 w-full"
+                    style={{ fontFamily: 'Nunito, sans-serif' }}
+                    asChild
+                    data-testid="jennifer-button-session"
+                  >
+                    <a href="#book-session">
+                      Work With Jennifer — Book Your Strategy Session
+                      <ArrowRight className="ml-2 h-5 w-5" />
+                    </a>
+                  </Button>
+                </div>
+
+                {/* Right: Quote box */}
+                <div className="border-l-4 border-[#AEA1EA] pl-6 py-3 rounded-r-xl bg-[#aea1ea1f]">
+                  <p className="font-quote text-[#AEA1EA] text-lg leading-relaxed">
+                    "I built the system I wish existed when I was on the other side of the desk — overwhelmed, under-resourced, and searching for a partner who actually understood what running a practice feels like from the inside."
+                  </p>
+                  <p className="text-sm mt-3 font-medium text-[#ffffff]">— Jennifer Radu, Founder & CPPM</p>
                 </div>
               </div>
-
-              <div className="border-l-4 border-[#AEA1EA] pl-6 py-3 rounded-r-xl bg-[#aea1ea1f]">
-                <p className="text-[#AEA1EA] text-base italic font-semibold leading-relaxed">
-                  "I built the system I wish existed when I was on the other side of the desk — overwhelmed, under-resourced, and searching for a partner who actually understood what running a practice feels like from the inside."
-                </p>
-                <p className="text-sm mt-3 font-medium text-[#ffffff]">— Jennifer Radu, Founder & CPPM</p>
-              </div>
-
-              <Button
-                size="lg"
-                className="cta-bounce bg-[#FB0000] text-white font-black px-8 py-5"
-                style={{ fontFamily: 'Nunito, sans-serif' }}
-                asChild
-                data-testid="jennifer-button-session"
-              >
-                <a href="#book-session">
-                  Work With Jennifer — Book Your Strategy Session
-                  <ArrowRight className="ml-2 h-5 w-5" />
-                </a>
-              </Button>
             </div>
           </div>
         </div>
