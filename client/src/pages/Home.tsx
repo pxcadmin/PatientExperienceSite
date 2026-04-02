@@ -884,7 +884,7 @@ export default function Home() {
                       <Badge className="bg-[#47d8ff]/20 text-[#47d8ff] border border-[#47d8ff]/30 text-xs">Recommended</Badge>
                     </div>
                   </th>
-                  <th className="text-center p-4 text-white/70 font-bold text-sm">Big Box Consultants</th>
+                  <th className="text-center p-4 text-[#aea1ea] font-extrabold text-[17px]">Big Box Consultants</th>
                   <th className="text-center p-4 text-white/70 font-bold text-sm">DIY Courses</th>
                   <th className="text-center p-4 text-white/70 font-bold text-sm">In-House Only</th>
                   <th className="text-center p-4 text-white/70 font-bold text-sm">HR Firms</th>
