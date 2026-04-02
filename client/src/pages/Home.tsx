@@ -130,7 +130,7 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
 
             {/* LEFT: Copy */}
-            <motion.div className="space-y-5"
+            <motion.div className="space-y-5 lg:-mt-24"
               initial={{ opacity: 0, x: -40 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.8 }}>
 
               {/* Eyebrow badges — Zero Failed on top centered, two below */}
