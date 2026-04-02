@@ -819,7 +819,7 @@ export default function Home() {
           </div>
 
           {/* Answer capsule for guarantee */}
-          <div className="border-l-4 border-[#FB0000] bg-[#FB0000]/8 rounded-r-xl p-6 mb-14 max-w-4xl mx-auto">
+          <div className="border-l-4 border-[#FB0000] rounded-r-xl p-6 mb-14 max-w-4xl mx-auto bg-[#ff000017]">
             <p className="text-[#FB0000] text-xs font-bold uppercase tracking-widest mb-3">On The 90-Day Guarantee</p>
             <p className="text-white text-base leading-relaxed">
               The Unified PXC System <strong>guarantees measurable results starting within 90 days</strong> — not because we overpromise, but because the methodology was engineered for speed. Quick wins in Phase 1 of the Puzzle Pyramid are specifically designed to be visible, measurable, and morale-building within the first 30–60 days of engagement.
