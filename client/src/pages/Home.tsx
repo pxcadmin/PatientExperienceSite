@@ -1425,7 +1425,7 @@ export default function Home() {
             initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-80px" }} transition={{ duration: 0.8 }}
           >
-            <p className="text-[#AEA1EA] text-sm font-bold uppercase tracking-widest mb-6">Imagine This</p>
+            <p className="text-[#AEA1EA] font-bold uppercase tracking-widest mb-6 text-[20px]">Imagine This</p>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white leading-tight mb-10" style={{ fontFamily: 'Nunito, sans-serif' }}>
               What Does Your Practice Look Like{" "}
               <span className="text-[#47d8ff]">Six Months From Now?</span>
