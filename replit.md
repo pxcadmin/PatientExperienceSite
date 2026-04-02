@@ -36,13 +36,21 @@ Preferred communication style: Simple, everyday language.
 - Motion and interactive elements for engagement
 
 **Key Pages:**
-- Home: Hero section with CTA, value propositions, testimonials
+- Home: Full 19-section marketing site rewrite (hero, pain points, frameworks, proof, comparison, pricing, testimonials, FAQ, CTA)
 - About: Brand story, team, values
-- Services: IMPACT Framework breakdown, Puzzle Pyramid methodology
+- Services: Comprehensive offer stack — free lead magnets (Strategy Session + AI Quiz), Tier 1 Engage Essentials™ ($97–$297/mo), Tier 2 Educate Advantage™ ($2K–$5K/6mo), Tier 3 Excel Transformation™ ($5K–$15K/mo), P3 Community ($197/mo), full tier comparison table, ROI stats, FAQ, final CTA
 - Contact: Multi-step strategy session application form with FAQ
 - Blog: Content marketing with featured posts
-- Shop: Product catalog (courses, consultations, membership)
 - County Pages: Dynamic geo-targeted service pages for 16 Florida counties
+
+**Brand Color Discipline (STRICT):**
+- Black: bg-black backgrounds
+- Red: #FB0000 (primary CTA, accents)
+- Cyan: #47d8ff (HSL 193 100% 64%) — secondary accents, highlights
+- Lilac: #AEA1EA — tertiary accents, Tier 1 / P3 color
+- White: text and light surfaces
+- OLD #B2EBF9 is BANNED — never use it
+- OLD #FF2020 is BANNED — always use #FB0000
 
 ### Backend Architecture
 
