@@ -1510,7 +1510,7 @@ export default function Home() {
                   data-testid="final-cta-button-book"
                 >
                   <Link href="/contact">
-                    Claim My Free Puzzle Pyramid Strategy Session
+                    Apply For My Complimentary Puzzle Pyramid Strategy Session
                     <ArrowRight className="ml-2 h-6 w-6" />
                   </Link>
                 </Button>
