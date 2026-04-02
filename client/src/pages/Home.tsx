@@ -17,6 +17,7 @@ import medStaffTable from "@assets/MED_STAFF_TALKING_AT_TABLE_1765985324650.jpg"
 import threeStaffLaughing from "@assets/THREE_MED_STAFF_LAUGHNING_1765985348106.jpg";
 import adminAndMa from "@assets/ADMIN_AND_MA_1765985324649.jpg";
 import twoFemaleDocsImage from "@assets/TWO_FEMALE_DOCS_AT_TABLE_SMILING_AND_WORKING_1775066184335.jpg";
+import lilGirlDocImage from "@assets/lil_girl_doc_1775152867914.jpg";
 import bookPresentationImage from "@assets/Book_Presentation_1775146204288.png";
 import stageSpeechImage from "@assets/giving_a_live_speech_with_logo_in_background_-_Edited_1775146204289.png";
 import podcastImage from "@assets/podcast_interview_-_Edited_1775146204289.png";
@@ -871,8 +872,9 @@ export default function Home() {
       {/* ===== SECTION 12: COMPARISON TABLE ===== */}
       <section className="relative py-24 overflow-hidden" aria-label="Comparison" id="comparison">
         <div className="absolute inset-0">
-          <img src={adminAndMa} alt="" className="w-full h-full object-cover opacity-30" aria-hidden />
-          <div className="absolute inset-0 bg-gradient-to-br from-black/92 via-black/85 to-black/92" />
+          <img src={lilGirlDocImage} alt="" className="w-full h-full object-cover opacity-40 object-center" aria-hidden />
+          <div className="absolute inset-0 bg-gradient-to-br from-black/80 via-[#FB0000]/15 to-black/80" />
+          <div className="absolute inset-0 bg-[#FB0000]/10" />
         </div>
         <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-14">
