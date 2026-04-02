@@ -180,7 +180,7 @@ export default function Home() {
               </div>
 
               {/* Trust badges grid */}
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 pt-2">
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 pt-2 bg-[#9e69fa26]">
                 {[
                   { icon: Shield, label: "HIPAA-Compliant Systems" },
                   { icon: Award, label: "20+ Years Healthcare" },
