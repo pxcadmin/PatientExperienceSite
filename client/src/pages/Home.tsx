@@ -902,8 +902,8 @@ export default function Home() {
                   { criteria: "Verified Outcomes (326+ Practices)", pxc: true, bigBox: "rarely", diy: false, inHouse: "internal", hr: false },
                 ].map(({ criteria, pxc, bigBox, diy, inHouse, hr }, i) => {
                   const renderCell = (val: boolean | string | null) => {
-                    if (val === true) return <Check className="h-5 w-5 text-[#47d8ff] mx-auto" />;
-                    if (val === false) return <X className="h-5 w-5 text-[#FB0000]/70 mx-auto" />;
+                    if (val === true) return <Check className="h-[22px] w-[22px] text-[#47d8ff] mx-auto" strokeWidth={3.5} />;
+                    if (val === false) return <X className="h-[22px] w-[22px] text-[#FB0000] mx-auto" strokeWidth={3.5} />;
                     const text = typeof val === "string" ? val : "—";
                     return <span className="text-[#AEA1EA] capitalize font-bold text-[17px]">{text}</span>;
                   };
