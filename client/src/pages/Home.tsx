@@ -163,10 +163,10 @@ export default function Home() {
               </h2>
 
               {/* Story paragraph */}
-              <div className="space-y-4 text-white/85 text-base leading-relaxed">
+              <div className="space-y-4 text-white/85 text-sm leading-relaxed font-body">
                 <p>
                   There's a moment every practice owner knows. You're sitting in your car in the parking lot before your first appointment of the day — and instead of feeling energized, you feel{" "}
-                  <span className="text-[#AEA1EA] font-semibold">exhausted before you've even started.</span> You're watching your front desk staff struggle, your patients leave frustrated, and your retention numbers quietly crumble.
+                  <span className="text-[#AEA1EA] font-semibold font-body">exhausted before you've even started.</span> You're watching your front desk staff struggle, your patients leave frustrated, and your retention numbers quietly crumble.
                 </p>
                 <div className="border-l-2 border-[#47d8ff] pl-4 py-2 bg-[#47d8ff]/5 rounded-r-md">
                   <p className="font-quote text-[#47d8ff] text-[26.5px] font-bold">
@@ -175,7 +175,7 @@ export default function Home() {
                 </div>
                 <p>
                   I'm Jennifer Radu — and for 20+ years I've been inside the walls of independent medical practices, building systems, training teams, and turning operational chaos into{" "}
-                  <span className="text-white font-bold">thriving, scalable, patient-centered practices.</span>
+                  <span className="text-white font-bold font-body">thriving, scalable, patient-centered practices.</span>
                 </p>
               </div>
 
@@ -203,8 +203,8 @@ export default function Home() {
                     <Star key={i} className="h-5 w-5 text-[#FFE600] fill-[#FFE600]" />
                   ))}
                 </div>
-                <span className="text-white font-bold">4.9/5</span>
-                <span className="text-[#AEA1EA] text-sm">across 326+ transformed practices</span>
+                <span className="text-white font-bold font-body">4.9/5</span>
+                <span className="text-[#AEA1EA] text-xs font-body">across 326+ transformed practices</span>
               </div>
 
               {/* CTAs */}
