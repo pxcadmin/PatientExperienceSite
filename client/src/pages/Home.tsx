@@ -885,7 +885,7 @@ export default function Home() {
                     </div>
                   </th>
                   <th className="text-center p-4 text-[#aea1ea] font-extrabold text-[17px]">Big Box Consultants</th>
-                  <th className="text-center p-4 text-white/70 font-bold text-sm">DIY Courses</th>
+                  <th className="text-center p-4 text-[#aea1ea] font-extrabold text-[17px]">DIY Courses</th>
                   <th className="text-center p-4 text-white/70 font-bold text-sm">In-House Only</th>
                   <th className="text-center p-4 text-white/70 font-bold text-sm">HR Firms</th>
                 </tr>
