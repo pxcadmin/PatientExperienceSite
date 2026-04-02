@@ -116,7 +116,6 @@ export default function Home() {
 
   return (
     <div className="flex flex-col overflow-x-hidden">
-
       {/* ===== SECTION 1: HERO ===== */}
       <section className="relative min-h-screen bg-black flex items-center overflow-hidden" aria-label="Hero">
         {/* Floating ambient dots */}
@@ -351,7 +350,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* ===== SECTION 2: SOCIAL PROOF STRIP ===== */}
       <section className="relative py-20 overflow-hidden bg-white" aria-label="Social Proof">
         {/* Medical image overlay — subtle, white-washed, brand-appropriate */}
@@ -393,7 +391,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* ===== SECTION 3: PROBLEM IDENTIFICATION ===== */}
       <section className="relative py-24 overflow-hidden" aria-label="The Problem" id="problem">
         <div className="absolute inset-0">
@@ -457,7 +454,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* ===== SECTION 4: PAIN POINTS ===== */}
       <section className="py-24 bg-black" aria-label="Pain Points" id="pain-points">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -514,7 +510,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* ===== SECTIONS 5+6: SOLUTION (CONDENSED) ===== */}
       <section className="py-24 bg-black border-t border-white/5" aria-label="The Solution" id="solution">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -599,7 +594,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* ===== SECTION 7: ANIMATED STATS ===== */}
       <section className="py-24 bg-black border-t border-white/5" aria-label="Proven Results" id="results">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -639,7 +633,6 @@ export default function Home() {
           </p>
         </div>
       </section>
-
       {/* ===== SECTION 8: BEFORE / AFTER ===== */}
       <section className="relative py-24 overflow-hidden" aria-label="Before and After Transformation" id="before-after">
         <div className="absolute inset-0">
@@ -687,7 +680,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* ===== SECTION 9: TESTIMONIALS ===== */}
       <section className="py-24 bg-black" aria-label="Client Testimonials" id="testimonials">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -734,7 +726,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* ===== SECTION 10: INDUSTRY AUTHORITY ===== */}
       <section className="py-24 bg-black border-t border-white/5" aria-label="Industry Authority" id="authority">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -790,7 +781,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* ===== SECTION 11: WHY PXC IS DIFFERENT ===== */}
       <section className="py-24 bg-black border-t border-white/5" aria-label="Why PXC Is Different" id="why-different">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -868,7 +858,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* ===== SECTION 12: COMPARISON TABLE ===== */}
       <section className="relative py-24 overflow-hidden" aria-label="Comparison" id="comparison">
         <div className="absolute inset-0">
@@ -920,7 +909,7 @@ export default function Home() {
                   };
                   return (
                     <tr key={i} className={`border-b border-white/5 ${i % 2 === 0 ? "bg-black/30" : "bg-black/30"}`}>
-                      <td className="p-4 text-white/90 font-medium">{criteria}</td>
+                      <td className="p-4 font-semibold text-[#00eeffe6]">{criteria}</td>
                       <td className="p-4 text-center bg-[#47d8ff]/3">{renderCell(pxc)}</td>
                       <td className="p-4 text-center">{renderCell(bigBox)}</td>
                       <td className="p-4 text-center">{renderCell(diy)}</td>
@@ -947,7 +936,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* ===== SECTION 13: MEET JENNIFER (CAROUSEL) ===== */}
       <section className="py-24 bg-black" aria-label="Meet Jennifer Radu" id="jennifer">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1088,7 +1076,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* ===== SECTION 14: PRICING (CONDENSED) ===== */}
       <section className="py-24 bg-black border-t border-white/5" aria-label="Engagement Tiers" id="pricing">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1180,7 +1167,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* ===== SECTION 15: 3-STEP PROCESS ===== */}
       <section className="relative py-24 overflow-hidden" aria-label="How It Works" id="process">
         <div className="absolute inset-0">
@@ -1244,7 +1230,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* ===== SECTION 16: STRATEGY SESSION CTA + YOUTUBE PLACEHOLDER ===== */}
       <section className="py-24 bg-black border-t border-white/5" aria-label="Book Your Strategy Session" id="book-session">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1373,7 +1358,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* ===== SECTION 17: FAQ ===== */}
       <section className="py-24 bg-black border-t border-white/5" aria-label="Frequently Asked Questions" id="faq">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1432,7 +1416,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       {/* ===== SECTION 18: EMOTIONAL CLOSE ===== */}
       <section className="py-24 bg-black border-t border-white/5" aria-label="Envision Your Transformed Practice" id="vision">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -1480,7 +1463,6 @@ export default function Home() {
           </motion.div>
         </div>
       </section>
-
       {/* ===== SECTION 19: FINAL CTA ===== */}
       <section className="py-24 bg-black border-t border-white/5" aria-label="Final Call to Action" id="final-cta">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1558,7 +1540,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
     </div>
   );
 }
