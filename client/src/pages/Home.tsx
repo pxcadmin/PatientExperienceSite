@@ -368,7 +368,7 @@ export default function Home() {
               </Badge>
             ))}
           </div>
-          <div className="max-w-3xl mx-auto">
+          <div className="max-w-3xl mx-auto bg-[#00e1ff14]">
             <Quote className="h-10 w-10 text-[#AEA1EA] mx-auto mb-6 opacity-60" />
             <blockquote className="text-xl sm:text-2xl lg:text-3xl text-black font-bold leading-relaxed italic" style={{ fontFamily: 'Nunito, sans-serif' }}>
               "Jennifer didn't just transform our patient experience —{" "}
