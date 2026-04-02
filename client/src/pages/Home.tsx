@@ -189,7 +189,7 @@ export default function Home() {
                   { icon: Target, label: "Zero Failed Implementations" },
                   { icon: Star, label: "4.9/5 Client Satisfaction" },
                 ].map(({ icon: Icon, label }) => (
-                  <div key={label} className="flex items-center gap-2 bg-white/5 rounded-md px-3 py-2 border border-white/10">
+                  <div key={label} className="flex items-center gap-2 rounded-md px-3 py-2 border border-white/10 bg-[#00e7ff14]">
                     <Icon className="h-4 w-4 text-[#47d8ff] flex-shrink-0" />
                     <span className="text-xs text-white/80 font-medium">{label}</span>
                   </div>
