@@ -224,7 +224,7 @@ export default function Home() {
                 <Button
                   size="lg"
                   variant="outline"
-                  className="border-[#AEA1EA]/60 text-[#AEA1EA] backdrop-blur-sm bg-white/5 text-base px-8 py-6"
+                  className="cta-bounce-lilac border-white bg-[#AEA1EA]/20 text-white font-black text-base px-8 py-6"
                   style={{ fontFamily: 'Nunito, sans-serif' }}
                   asChild
                   data-testid="hero-button-quiz"
