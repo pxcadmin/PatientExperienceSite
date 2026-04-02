@@ -872,7 +872,7 @@ export default function Home() {
       {/* ===== SECTION 12: COMPARISON TABLE ===== */}
       <section className="relative py-24 overflow-hidden" aria-label="Comparison" id="comparison">
         <div className="absolute inset-0">
-          <img src={lilGirlDocImage} alt="" className="w-full h-full object-cover opacity-40 object-center" aria-hidden />
+          <img src={lilGirlDocImage} alt="" className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-[90%] w-auto opacity-35 object-contain" aria-hidden />
           <div className="absolute inset-0 bg-gradient-to-br from-black/80 via-[#FB0000]/15 to-black/80" />
           <div className="absolute inset-0 bg-[#FB0000]/10" />
         </div>
