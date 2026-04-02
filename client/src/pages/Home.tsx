@@ -414,7 +414,7 @@ export default function Home() {
           {/* AEO Answer Capsule */}
           <div className="border-l-4 border-[#47d8ff] bg-[#47d8ff]/8 rounded-r-xl p-6 mb-12 max-w-4xl mx-auto">
             <p className="text-[#47d8ff] uppercase tracking-widest mb-3 text-[17px] font-extrabold">Direct Answer</p>
-            <p className="text-white text-lg leading-relaxed">
+            <p className="text-white text-[23px] font-light">
               The <strong>Experience Instability Trap™</strong> is the silent cycle that destroys independent medical practices: inconsistent patient experiences create poor retention, poor retention drives negative online reviews, negative reviews kill new patient acquisition, and depleted revenue forces staff cuts — which creates worse patient experiences. Without a structured intervention, it compounds every single quarter.
             </p>
           </div>
