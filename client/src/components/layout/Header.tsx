@@ -56,7 +56,7 @@ export function Header() {
               <img 
                 src={Patient_eXperience_Consulting__Hoodies_} 
                 alt="Patient Experience Consulting - From Patients to Profits" 
-                className="h-48 w-auto pt-[-23px] pb-[-23px] mt-[0px] mb-[0px] ml-[0px] mr-[0px] pl-[0px] pr-[0px]"
+                className="h-48 w-auto ml-[0px] mr-[0px] pl-[0px] pr-[0px] mt-[0px] mb-[0px] pt-[20px] pb-[20px]"
               />
             </div>
           </Link>
