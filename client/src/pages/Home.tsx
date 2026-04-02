@@ -1053,7 +1053,7 @@ export default function Home() {
                 </div>
               </div>
 
-              <div className="border-l-4 border-[#AEA1EA] pl-6 py-3 bg-[#AEA1EA]/5 rounded-r-xl">
+              <div className="border-l-4 border-[#AEA1EA] pl-6 py-3 rounded-r-xl bg-[#aea1ea1f]">
                 <p className="text-[#AEA1EA] text-base italic font-semibold leading-relaxed">
                   "I built the system I wish existed when I was on the other side of the desk — overwhelmed, under-resourced, and searching for a partner who actually understood what running a practice feels like from the inside."
                 </p>
