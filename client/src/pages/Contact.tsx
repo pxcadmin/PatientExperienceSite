@@ -830,8 +830,8 @@ export default function Contact() {
                 {
                   icon: MapPin,
                   label: "Office",
-                  value: "7210 Manatee Ave W, Bradenton FL 34209",
-                  href: "https://maps.google.com/?q=7210+Manatee+Ave+W+Bradenton+FL+34209",
+                  value: "7210 Manatee Ave W, Ste. 1261, Bradenton, FL 34209",
+                  href: "https://maps.google.com/?q=7210+Manatee+Ave+W+Ste+1261+Bradenton+FL+34209",
                 },
               ].map((info, i) => {
                 const Icon = info.icon;
@@ -867,7 +867,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <p className="font-mono text-[10px] uppercase tracking-widest text-[#AEA1EA] mb-1">Hours</p>
-                    <p className="text-white font-bold text-sm">Mon–Fri, 9AM–5PM EST</p>
+                    <p className="text-white font-bold text-sm">Mon–Thu: 11AM–7PM EST | Fri: 10AM–5PM EST</p>
                     <p className="text-[#AEA1EA] text-xs mt-1">Responses within 1 business day</p>
                   </div>
                 </CardContent>
