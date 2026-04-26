@@ -853,7 +853,7 @@ export default function Contact() {
                           <p className="font-mono text-[10px] uppercase tracking-widest text-[#AEA1EA] mb-1">
                             {info.label}
                           </p>
-                          <p className="text-white font-bold text-sm break-all">{info.value}</p>
+                          <p className="text-white font-bold break-all text-[13px]">{info.value}</p>
                         </div>
                       </CardContent>
                     </Card>
