@@ -740,7 +740,7 @@ export default function Contact() {
       <section className="py-20 bg-black border-t border-white/5">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <p className="font-quote text-[#AEA1EA] text-2xl mb-2" style={{ fontFamily: '"La Belle Aurore", cursive' }}>
+            <p className="font-quote text-[#AEA1EA] mb-2 text-[22px]" style={{ fontFamily: '"La Belle Aurore", cursive' }}>
               How it works
             </p>
             <h2
@@ -1063,7 +1063,7 @@ export default function Contact() {
       <section className="py-20 bg-black border-t border-white/5">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-10">
-            <p className="font-quote text-[#AEA1EA] text-2xl mb-2" style={{ fontFamily: '"La Belle Aurore", cursive' }}>
+            <p className="font-quote text-[#AEA1EA] mb-2 text-[22px]" style={{ fontFamily: '"La Belle Aurore", cursive' }}>
               Frequently asked
             </p>
             <h2 className="text-3xl sm:text-4xl font-black text-white" style={{ fontFamily: 'Nunito, sans-serif' }}>
