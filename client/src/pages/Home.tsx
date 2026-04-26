@@ -173,7 +173,7 @@ export default function Home() {
                   There's a moment every practice owner knows. You're sitting in your car in the parking lot before your first appointment of the day — and instead of feeling energized, you feel{" "}
                   <span className="text-[#AEA1EA] font-semibold font-body">exhausted before you've even started.</span> You're watching your front desk staff struggle, your patients leave frustrated, and your retention numbers quietly crumble.
                 </p>
-                <div className="border-l-2 border-[#47d8ff] pl-4 py-2 rounded-r-md text-[21px] font-black bg-[#47d8ff29]">
+                <div className="border-l-2 border-[#47d8ff] pl-4 py-2 rounded-r-md bg-[#47d8ff29] text-[24px] font-black">
                   <p className="font-quote text-[#47d8ff] text-[26px] font-extrabold">
                     "That moment is exactly why Patient eXperience Consulting exists."
                   </p>
@@ -196,7 +196,7 @@ export default function Home() {
                 ].map(({ icon: Icon, label }) => (
                   <div key={label} className="flex items-center gap-1.5 rounded-md px-2 py-2 border border-white/10 bg-[#00e7ff14]">
                     <Icon className="h-4 w-4 text-[#47d8ff] flex-shrink-0" />
-                    <span className="text-[11px] font-medium text-[#a094ff] leading-tight">{label}</span>
+                    <span className="font-medium text-[#a094ff] text-[10px]">{label}</span>
                   </div>
                 ))}
               </div>
