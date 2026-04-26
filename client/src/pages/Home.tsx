@@ -538,7 +538,7 @@ export default function Home() {
           <div className="border-l-4 border-[#47d8ff] bg-[#47d8ff]/8 rounded-r-xl p-6 mb-14 max-w-4xl mx-auto">
             <p className="text-[#47d8ff] font-bold uppercase tracking-widest mb-3 text-[18px]">Direct Answer</p>
             <p className="text-white text-[19px]">
-              The <strong>Unified PXC System™</strong> is a three-framework proprietary methodology that transforms independent medical practices by simultaneously engineering patient experience, building high-performance team culture, and implementing AI-powered operational systems — all in one integrated, 90-day-to-results engagement. It is not a course, a playbook, or a template. It is a full-scale implementation partnership built for independent clinics — and every engagement is backed by the <strong className="text-[#47d8ff]">Self-Funding Guarantee — Contractual</strong>.
+              The <strong>Unified PXC System™</strong> is a three-framework proprietary methodology that transforms independent medical practices by simultaneously engineering patient experience, building high-performance team culture, and implementing AI-powered operational systems — all in one integrated, results-driven engagement with measurable wins inside the first 30–60 days. It is not a course, a playbook, or a template. It is a full-scale implementation partnership built for independent clinics — and every engagement is backed by the <strong className="text-[#47d8ff]">Self-Funding Guarantee — Contractual</strong>: documented ROI within 6 months, in writing.
             </p>
           </div>
 
