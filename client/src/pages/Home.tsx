@@ -3,7 +3,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import {
   ArrowRight, CheckCircle2, Star, X, Check, ChevronLeft, ChevronRight, Play,
-  TrendingUp, Clock, Shield, Award, Users, Zap, Target, BookOpen, Brain,
+  TrendingUp, Clock, Shield, BadgeCheck, Award, Users, Zap, Target, BookOpen, Brain,
   BarChart3, RefreshCw, Heart, Flame, AlertTriangle, Quote, ChevronDown,
   Activity, Cpu, TrendingDown, Frown, Phone, Mail, ChevronUp
 } from "lucide-react";
@@ -190,7 +190,7 @@ export default function Home() {
                   { icon: Shield, label: "HIPAA-Compliant Systems" },
                   { icon: Award, label: "20+ Years Healthcare" },
                   { icon: Brain, label: "AI-Enhanced, Human-Led" },
-                  { icon: TrendingUp, label: "Self-Funding Guarantee" },
+                  { icon: BadgeCheck, label: "Self-Funding Guarantee" },
                   { icon: Target, label: "Zero Failed Implementations" },
                   { icon: Star, label: "4.9/5 Client Satisfaction" },
                 ].map(({ icon: Icon, label }) => (
@@ -455,6 +455,9 @@ export default function Home() {
               <p className="text-[#AEA1EA] mt-4 font-black">
                 The trap is real. The escape is structured. And it doesn't have to take years.
               </p>
+              <p className="text-white/85 text-sm leading-relaxed mt-3">
+                Every PXC engagement is backed by our <span className="text-[#47d8ff] font-bold">Self-Funding Guarantee — Contractual</span>: documented savings from staff retention, reclaimed physician hours, and operational efficiency exceed your investment within 6 months — in writing — or PXC keeps working at no additional charge until they do.
+              </p>
             </div>
           </div>
         </div>
@@ -535,7 +538,7 @@ export default function Home() {
           <div className="border-l-4 border-[#47d8ff] bg-[#47d8ff]/8 rounded-r-xl p-6 mb-14 max-w-4xl mx-auto">
             <p className="text-[#47d8ff] font-bold uppercase tracking-widest mb-3 text-[18px]">Direct Answer</p>
             <p className="text-white text-[19px]">
-              The <strong>Unified PXC System™</strong> is a three-framework proprietary methodology that transforms independent medical practices by simultaneously engineering patient experience, building high-performance team culture, and implementing AI-powered operational systems — all in one integrated, 90-day-to-results engagement. It is not a course, a playbook, or a template. It is a full-scale implementation partnership built for independent clinics.
+              The <strong>Unified PXC System™</strong> is a three-framework proprietary methodology that transforms independent medical practices by simultaneously engineering patient experience, building high-performance team culture, and implementing AI-powered operational systems — all in one integrated, 90-day-to-results engagement. It is not a course, a playbook, or a template. It is a full-scale implementation partnership built for independent clinics — and every engagement is backed by the <strong className="text-[#47d8ff]">Self-Funding Guarantee — Contractual</strong>.
             </p>
           </div>
 
@@ -617,7 +620,7 @@ export default function Home() {
               { target: 68, suffix: "%", label: "Improvement in long-term patient retention sustainability", color: "#47d8ff" },
               { target: 326, suffix: "+", label: "Providers transformed across Central & Southern Florida", color: "#FB0000" },
               { target: 200, suffix: "+", label: "Healthcare professionals trained in the IMPACT Framework", color: "#AEA1EA" },
-              { target: 90, suffix: " Days", label: "Guaranteed timeline to measurable, verifiable results", color: "#FB0000" },
+              { target: 6, suffix: " Mo", label: "Self-Funding payback window — contractual ROI, in writing", color: "#FB0000" },
             ].map(({ target, suffix, label, color }, i) => (
               <motion.div
                 key={i}
@@ -1092,7 +1095,7 @@ export default function Home() {
               <span className="text-[#47d8ff]">Built for Where Your Practice Is Today</span>
             </h2>
             <p className="text-[#AEA1EA] mt-6 text-base max-w-3xl mx-auto">
-              Every engagement begins with the Practice Clarity &amp; AI Readiness Assessment™. We'll identify which tier is the right fit for your practice's current challenges, goals, and budget — before you invest a single dollar in transformation.
+              Every engagement begins with the Practice Clarity &amp; AI Readiness Assessment™. We'll identify which tier is the right fit for your practice's current challenges, goals, and budget — before you invest a single dollar in transformation. Need a fast intensive instead of a full engagement? Ask about the <strong className="text-[#47d8ff]">AI Blueprint Day™</strong>, our one-day on-site sprint that delivers a custom AI implementation roadmap for your Florida practice in under 8 hours.
             </p>
           </div>
 
