@@ -575,7 +575,7 @@ export default function Contact() {
     {
       icon: Calendar,
       color: "#AEA1EA",
-      badge: "45 Minutes · Complimentary · No Sales Pitch",
+      badge: "45 Minutes · Complimentary",
       title: "Book Your Strategy Session",
       description:
         "Ready to talk? Book your complimentary 45-minute Strategy Session directly. Jennifer identifies where your practice is leaking time, money, and energy — and maps your best path forward.",
