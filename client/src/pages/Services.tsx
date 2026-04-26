@@ -276,9 +276,9 @@ function ExcelCalculator() {
 export default function Services() {
   useSEO({
     title: "Services & Offer Stack | Patient eXperience Consulting (PXC) — AI-Powered Medical Practice Solutions",
-    description: "Explore PXC's full offer stack: Practice Clarity Assessment™, IMPACT Blueprint™, EXCEL Transformation™, Practice Professionals Playground™, AI Blueprint Day™, and the AI Readiness Score™. AI-powered medical practice consulting backed by the Self-Funding Guarantee — Contractual. Serving Florida and nationwide.",
+    description: "Explore PXC's full offer stack: Practice Clarity & AI Readiness Assessment™, PXC IMPACT Blueprint™, EXCEL Transformation Partnership™, Practice Professionals Playground™, and AI Blueprint Day™. AI-powered medical practice consulting backed by the Self-Funding Guarantee — Contractual. Serving Florida and nationwide.",
     path: "/services",
-    keywords: "medical practice consulting services, IMPACT Blueprint, EXCEL Transformation, Practice Clarity Assessment, AI Blueprint Day, Practice Professionals Playground, healthcare AI integration, medical practice management Florida, patient experience services",
+    keywords: "medical practice consulting services, PXC IMPACT Blueprint, EXCEL Transformation Partnership, Practice Clarity AI Readiness Assessment, AI Blueprint Day, Practice Professionals Playground, healthcare AI integration, medical practice management Florida, patient experience services, Self-Funding Guarantee",
     jsonLd: [
       breadcrumbJsonLd([
         { name: "Home", path: "/" },
@@ -289,9 +289,9 @@ export default function Services() {
         "@type": "ItemList",
         name: "PXC Offer Stack",
         itemListElement: [
-          { "@type": "Service", name: "Practice Clarity Assessment™", provider: { "@id": `${SITE_URL}/#organization` }, serviceType: "Medical Practice Diagnostic" },
-          { "@type": "Service", name: "IMPACT Blueprint™", provider: { "@id": `${SITE_URL}/#organization` }, serviceType: "Strategic Practice Transformation" },
-          { "@type": "Service", name: "EXCEL Transformation™", provider: { "@id": `${SITE_URL}/#organization` }, serviceType: "Comprehensive Practice Overhaul" },
+          { "@type": "Service", name: "Practice Clarity & AI Readiness Assessment™", provider: { "@id": `${SITE_URL}/#organization` }, serviceType: "Medical Practice Diagnostic + AI Readiness Evaluation" },
+          { "@type": "Service", name: "PXC IMPACT Blueprint™", provider: { "@id": `${SITE_URL}/#organization` }, serviceType: "Fractional fCAIOX Strategic Transformation" },
+          { "@type": "Service", name: "EXCEL Transformation Partnership™", provider: { "@id": `${SITE_URL}/#organization` }, serviceType: "Comprehensive Practice Overhaul with Self-Funding Guarantee" },
           { "@type": "Service", name: "Practice Professionals Playground™", provider: { "@id": `${SITE_URL}/#organization` }, serviceType: "Healthcare Professional Community" },
           { "@type": "Service", name: "AI Blueprint Day™", provider: { "@id": `${SITE_URL}/#organization` }, serviceType: "AI Integration Workshop" },
         ],
@@ -479,7 +479,7 @@ export default function Services() {
       </section>
 
       {/* ===== ASSESSMENT SECTION ===== */}
-      <section id="assessment" className="py-24 bg-black border-b border-white/5" aria-label="Practice Clarity Assessment">
+      <section id="assessment" className="py-24 bg-black border-b border-white/5" aria-label="Practice Clarity and AI Readiness Assessment">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
           {/* Header */}

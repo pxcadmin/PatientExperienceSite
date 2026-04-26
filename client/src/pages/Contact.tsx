@@ -455,12 +455,12 @@ export default function Contact() {
         {
           question: "Do you work with practices outside Florida?",
           answer:
-            "Yes — we offer virtual consulting nationwide. On-site visits for EXCEL Transformation™ clients are included for Florida-based practices. Out-of-state travel is quoted separately.",
+            "Yes — we offer virtual consulting nationwide. On-site visits for EXCEL Transformation Partnership™ clients are included for Florida-based practices. Out-of-state travel is quoted separately.",
         },
         {
           question: "How soon can we start?",
           answer:
-            "After the Strategy Session and Practice Clarity Assessment™, implementation typically begins within 2–3 weeks of contract signing.",
+            "After the Strategy Session and Practice Clarity & AI Readiness Assessment™, implementation typically begins within 2–3 weeks of contract signing.",
         },
         {
           question: "Can I book Jennifer for a speaking engagement or workshop?",
@@ -520,12 +520,12 @@ export default function Contact() {
     {
       question: "Do you work with practices outside Florida?",
       answer:
-        "Yes — we offer virtual consulting nationwide. On-site visits for EXCEL Transformation™ clients are included for Florida-based practices. Out-of-state travel is quoted separately.",
+        "Yes — we offer virtual consulting nationwide. On-site visits for EXCEL Transformation Partnership™ clients are included for Florida-based practices. Out-of-state travel is quoted separately.",
     },
     {
       question: "How soon can we start?",
       answer:
-        "After the Strategy Session and Practice Clarity Assessment™, implementation typically begins within 2–3 weeks of contract signing. Jennifer keeps availability limited to ensure every client gets her full attention.",
+        "After the Strategy Session and Practice Clarity & AI Readiness Assessment™, implementation typically begins within 2–3 weeks of contract signing. Jennifer keeps availability limited to ensure every client gets her full attention.",
     },
     {
       question: "Can I book Jennifer for a speaking engagement or workshop?",
@@ -989,9 +989,9 @@ export default function Contact() {
                               </FormControl>
                               <SelectContent className="bg-black border-white/10 text-white">
                                 <SelectItem value="strategy-session">Book Strategy Session</SelectItem>
-                                <SelectItem value="assessment">Practice Clarity Assessment™</SelectItem>
+                                <SelectItem value="assessment">Practice Clarity &amp; AI Readiness Assessment™</SelectItem>
                                 <SelectItem value="impact">IMPACT Blueprint™ (Tier 2)</SelectItem>
-                                <SelectItem value="excel">EXCEL Transformation™ (Tier 3)</SelectItem>
+                                <SelectItem value="excel">EXCEL Transformation Partnership™</SelectItem>
                                 <SelectItem value="playground">Practice Professionals Playground™</SelectItem>
                                 <SelectItem value="blueprint-day">AI Blueprint Day™ Workshop / Speaking</SelectItem>
                                 <SelectItem value="general">General Question</SelectItem>

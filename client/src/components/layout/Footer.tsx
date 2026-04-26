@@ -62,17 +62,17 @@ export function Footer() {
             <ul className="space-y-2 text-sm text-[#AEA1EA]">
               <li>
                 <Link href="/services#assessment" className="hover:text-[#47d8ff] transition-colors" data-testid="footer-link-assessment">
-                  Practice Clarity Assessment™
+                  Practice Clarity & AI Readiness Assessment™
                 </Link>
               </li>
               <li>
                 <Link href="/services#impact" className="hover:text-[#47d8ff] transition-colors" data-testid="footer-link-impact">
-                  IMPACT Blueprint™
+                  PXC IMPACT Blueprint™
                 </Link>
               </li>
               <li>
                 <Link href="/services#excel" className="hover:text-[#47d8ff] transition-colors" data-testid="footer-link-excel">
-                  EXCEL Transformation™
+                  EXCEL Transformation Partnership™
                 </Link>
               </li>
               <li>
