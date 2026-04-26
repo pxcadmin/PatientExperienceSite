@@ -135,7 +135,7 @@ export default function Home() {
         <motion.div className="absolute right-[5%] top-[55%] w-4 h-4 rounded-full bg-[#FB0000]/25 blur-md pointer-events-none"
           animate={{ y: [0, -12, 0] }} transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut", delay: 0.5 }} />
 
-        <div className="relative z-10 max-w-[1700px] mx-auto px-3 sm:px-4 lg:px-6 py-8 lg:py-14 w-full">
+        <div className="relative z-10 max-w-[1700px] mx-auto px-3 sm:px-4 lg:px-6 py-8 lg:py-14 w-full lg:-mt-24">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10 items-center">
 
             {/* LEFT: Copy — full half-page width, edge → midpoint */}
@@ -174,7 +174,7 @@ export default function Home() {
                   <span className="text-[#AEA1EA] font-semibold font-body">exhausted before you've even started.</span> You're watching your front desk staff struggle, your patients leave frustrated, and your retention numbers quietly crumble.
                 </p>
                 <div className="border-l-2 border-[#47d8ff] pl-4 py-2 rounded-r-md text-[21px] font-black bg-[#47d8ff29]">
-                  <p className="font-quote text-[#47d8ff] text-[26px] font-extrabold">
+                  <p className="font-quote text-[#47d8ff] text-[28px] font-bold">
                     "That moment is exactly why Patient eXperience Consulting exists."
                   </p>
                 </div>
