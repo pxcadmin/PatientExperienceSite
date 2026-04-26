@@ -2,6 +2,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Heart, Lightbulb, Shield, Users, Rocket, Award, HandHeart, Target } from "lucide-react";
 import { Link } from "wouter";
+import { useSEO, breadcrumbJsonLd, SITE_URL } from "@/lib/useSEO";
 
 import jenniferBlue from "@assets/lower_size_blue_pretty_1765984670933.png";
 import jenniferSpeaking from "@assets/speech_1765984670936.png";
@@ -13,6 +14,39 @@ import medStaffTable from "@assets/MED_STAFF_TALKING_AT_TABLE_1765985324650.jpg"
 import px_pres_in_caf from "@assets/px pres in caf.png";
 
 export default function About() {
+  useSEO({
+    title: "About Jennifer Radu, fCAIOX | Founder of Patient eXperience Consulting (PXC)",
+    description: "Meet Jennifer Radu, Founder & Fractional Chief AI Experience Officer (fCAIOX) of Patient eXperience Consulting. 20+ years rebuilding medical practices through the Triple Perspective lens (Educator, Operator, Patient) and the AI-powered Unified PX System™. Serving Florida and nationwide.",
+    path: "/about",
+    keywords: "Jennifer Radu, fCAIOX, fractional Chief AI Experience Officer, MED-AI Studio, Patient eXperience Consulting founder, healthcare consultant Florida, medical practice management expert, Triple Perspective, CPPM, Bradenton healthcare consultant",
+    jsonLd: [
+      breadcrumbJsonLd([
+        { name: "Home", path: "/" },
+        { name: "About", path: "/about" },
+      ]),
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "@id": `${SITE_URL}/about#jennifer-radu`,
+        name: "Jennifer Radu",
+        jobTitle: "Founder & Fractional Chief AI Experience Officer (fCAIOX)",
+        worksFor: { "@id": `${SITE_URL}/#organization` },
+        url: `${SITE_URL}/about`,
+        description: "Healthcare insider turned AI-integration strategist with 20+ years of hands-on medical practice management experience. Founder of Patient eXperience Consulting and creator of the Unified PX System™.",
+        knowsAbout: [
+          "Medical practice management",
+          "Patient experience transformation",
+          "AI integration for healthcare",
+          "Healthcare leadership development",
+          "Staff retention",
+          "Practice operations",
+        ],
+        hasCredential: ["Certified Physician Practice Manager (CPPM)"],
+        award: "Patient Experience Professional Workshop Winner 2020",
+      },
+    ],
+  });
+
   const brandValues = [
     { icon: Heart, title: "Compassion", desc: "Prioritizing the human element in healthcare for patients and staff" },
     { icon: Lightbulb, title: "Innovation", desc: "Leveraging cutting-edge AI and modern strategies for transformative solutions" },

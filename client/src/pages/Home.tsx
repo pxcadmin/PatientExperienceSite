@@ -10,6 +10,7 @@ import {
 import { Link } from "wouter";
 import { motion, useInView } from "framer-motion";
 import { useState, useRef, useEffect, useCallback } from "react";
+import { useSEO, breadcrumbJsonLd } from "@/lib/useSEO";
 
 import jenniferHeadshot from "@assets/red_blazer_1765984670936.png";
 import unifiedPxcSystem from "@assets/unified_px_system_1765984964786.png";
@@ -60,8 +61,8 @@ const carouselImages = [
 
 const faqData = [
   {
-    q: "What exactly is the Puzzle Pyramid Strategy Session and what will I walk away with?",
-    a: "The Puzzle Pyramid Strategy Session is a focused, 45-minute virtual deep dive into your practice's patient experience gaps, team alignment issues, and workflow bottlenecks. You'll walk away with a clear, prioritized roadmap of your top 3 quick wins you can implement immediately, a visual map of where your revenue, energy, and patient trust are leaking, and a custom next-step plan tailored to your practice's size, specialty, and goals — all at zero cost and zero obligation."
+    q: "What is the Practice Clarity & AI Readiness Assessment™ — and what will I walk away with?",
+    a: "The Practice Clarity & AI Readiness Assessment™ is a dual-purpose diagnostic — a full practice evaluation AND an AI readiness evaluation combined in one engagement. You receive a 10-domain AI Readiness Score™, a dollar-specific Lost Revenue & Wasted Time Report (your actual numbers), a custom AI Integration Opportunity Map with 10–15 AI use cases for your practice, and a Medical Practice AI Governance Starter Kit. Jennifer personally analyzes every finding. You leave with complete clarity about what is holding your practice back, how much it is costing you, and a precise plan to address it — or you receive a full refund."
   },
   {
     q: "We're a small independent practice. Is this really built for us, or is this designed for large hospital systems?",
@@ -73,11 +74,11 @@ const faqData = [
   },
   {
     q: "When will I start seeing measurable results?",
-    a: "Most practices see measurable results starting at 90 days — and often sooner. If you implement our strategies and don't see measurable improvement in at least one of the following — patient satisfaction scores, staff retention, appointment show rates, team communication, or operational efficiency — within 90 days, we will continue working with you at no additional cost until you do. We don't hand you a report and wave goodbye. We stay embedded in your practice until results show up. That's a commitment you won't find anywhere else in this space."
+    a: "Most practices begin seeing measurable changes within the first 30–60 days of engagement — particularly in staff communication, patient interaction quality, and appointment flow. The Self-Funding Guarantee — Contractual means documented savings from reduced staff turnover, reclaimed physician hours, and operational efficiency WILL exceed your total investment within 6 months. If they don't, PXC continues working at no additional charge until they do. Every dollar is tracked, documented, and measured against the total investment."
   },
   {
     q: "I've tried consultants before and it didn't work. Why would this be different?",
-    a: "Because most consultants hand you a 60-page PDF and disappear. Jennifer doesn't operate that way. The Unified PXC System is implemented with you, step by step, using the Puzzle Pyramid's three-phase approach: Engage → Educate → Excel. Every engagement is customized — not templated. Every tool is deployed in your actual practice, with your actual team. The difference is accountability, implementation support, and a system designed for real-world clinical environments — not theoretical boardrooms."
+    a: "Because most consultants hand you a 60-page PDF and disappear. Jennifer doesn't operate that way. As your Fractional Chief AI Experience Officer (fCAIOX), she is embedded in your practice's strategy — not a vendor you manage, not a report-writer who exits. Every engagement is customized — not templated. Every AI tool is built and deployed in your actual practice, with your actual team. The difference is contractual accountability, implementation support, and a Self-Funding Guarantee — Contractual that no traditional consultant offers."
   },
   {
     q: "Does this require AI tools or special technology we don't have?",
@@ -102,6 +103,14 @@ const faqData = [
 ];
 
 export default function Home() {
+  useSEO({
+    title: "Patient eXperience Consulting (PXC) | AI-Powered Medical Practice Transformation in Florida",
+    description: "Transform your medical practice with PXC's AI-powered Unified PX System™. Reduce staff turnover, eliminate burnout, and grow revenue. Founded by Jennifer Radu, fCAIOX. Serving Sarasota, Manatee, Orange, Miami-Dade, Broward, Palm Beach + 10 more Florida counties and nationwide.",
+    path: "/",
+    keywords: "medical practice consulting Florida, patient experience consulting, AI for medical practices, Unified PX System, healthcare consultant Florida, fractional Chief AI Experience Officer, fCAIOX, Jennifer Radu, IMPACT Framework, EXCEL Transformation, AI Blueprint Day",
+    jsonLd: breadcrumbJsonLd([{ name: "Home", path: "/" }]),
+  });
+
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [carouselIndex, setCarouselIndex] = useState(0);
   const touchStartX = useRef<number>(0);
@@ -217,7 +226,7 @@ export default function Home() {
                   data-testid="hero-button-book-session"
                 >
                   <a href="#book-session">
-                    Book Your Free Puzzle Pyramid Strategy Session
+                    Book a Free Strategy Session with Jennifer
                     <ArrowRight className="ml-2 h-5 w-5" />
                   </a>
                 </Button>
@@ -341,7 +350,7 @@ export default function Home() {
                     data-testid="stat-card-name"
                   >
                     <p className="text-white font-black text-sm" style={{ fontFamily: 'Nunito, sans-serif' }}>Jennifer Radu, CPPM</p>
-                    <p className="text-[#47d8ff] text-xs">Founder & Chief Experience Officer</p>
+                    <p className="text-[#47d8ff] text-xs">Fractional Chief AI Experience Officer (fCAIOX)</p>
                   </motion.div>
                 </div>
 
@@ -774,7 +783,7 @@ export default function Home() {
               data-testid="authority-button-book"
             >
               <a href="#book-session">
-                Book My Free Puzzle Pyramid Strategy Session
+                Book My Free Strategy Session with Jennifer
                 <ArrowRight className="ml-2 h-5 w-5" />
               </a>
             </Button>
@@ -820,9 +829,9 @@ export default function Home() {
 
           {/* Answer capsule for guarantee */}
           <div className="border-l-4 border-[#FB0000] rounded-r-xl p-6 mb-14 max-w-4xl mx-auto bg-[#ff000017]">
-            <p className="text-[#FB0000] text-xs font-bold uppercase tracking-widest mb-3">On The 90-Day Guarantee</p>
+            <p className="text-[#FB0000] text-xs font-bold uppercase tracking-widest mb-3">On The Self-Funding Guarantee — Contractual</p>
             <p className="text-white text-base leading-relaxed">
-              The Unified PXC System <strong>guarantees measurable results starting within 90 days</strong> — not because we overpromise, but because the methodology was engineered for speed. Quick wins in Phase 1 of the Puzzle Pyramid are specifically designed to be visible, measurable, and morale-building within the first 30–60 days of engagement.
+              The Self-Funding Guarantee is not a marketing promise. Documented savings from reduced staff turnover, reclaimed physician hours, and operational efficiency gains WILL exceed your total investment within 6 months — or PXC continues at no additional charge until they do. Every dollar is tracked, documented, and measured against the total investment.
             </p>
           </div>
 
@@ -831,7 +840,7 @@ export default function Home() {
               { icon: Award, title: "Founder-Led, Every Single Engagement", body: "Jennifer leads every client relationship personally. You don't get handed off to a junior associate or a generalist coach. You get the founder — with 20+ years of direct clinical experience." },
               { icon: RefreshCw, title: "Implementation Partner, Not Advice-Giver", body: "PXC doesn't hand you a strategy deck and disappear. We implement alongside your team — building the skills, systems, and habits that make transformation permanent." },
               { icon: Cpu, title: "AI-Enhanced + People-First (Not Either/Or)", body: "Every AI tool we deploy is paired with a human culture layer. Technology without culture breaks. Culture without technology stalls. We engineer both simultaneously." },
-              { icon: Shield, title: "90-Day Results Guarantee — In Writing", body: "If you don't see measurable improvement within 90 days, we keep working at no additional cost until you do. Backed by our zero failed implementation track record." },
+              { icon: Shield, title: "Self-Funding Guarantee — Contractual", body: "Documented savings WILL exceed your investment within 6 months — or PXC continues at no additional charge until they do. This is a contractual commitment backed by our zero failed implementation track record." },
               { icon: Heart, title: "Built Exclusively for Independent Practices", body: "Our systems aren't adapted from hospital frameworks. They were designed from the ground up for the operational realities of independent and small-to-mid-size medical practices." },
               { icon: BookOpen, title: "Published Author & Nationally Recognized CPPM", body: "Jennifer is a Certified Physician Practice Manager (CPPM) and published author. Her frameworks are grounded in both real-world clinical leadership and academic rigor." },
             ].map(({ icon: Icon, title, body }, i) => (
@@ -896,7 +905,7 @@ export default function Home() {
                   { criteria: "Founder-Led, Hands-On", pxc: true, bigBox: false, diy: false, inHouse: null, hr: false },
                   { criteria: "AI + People-First Solutions", pxc: true, bigBox: "sometimes", diy: "rarely", inHouse: false, hr: true },
                   { criteria: "Implements WITH You", pxc: true, bigBox: false, diy: false, inHouse: true, hr: false },
-                  { criteria: "90-Day Results Guarantee", pxc: true, bigBox: false, diy: false, inHouse: false, hr: false },
+                  { criteria: "Self-Funding Guarantee — Contractual", pxc: true, bigBox: false, diy: false, inHouse: false, hr: false },
                   { criteria: "Built for Independent Clinics", pxc: true, bigBox: false, diy: "generic", inHouse: null, hr: false },
                   { criteria: "Custom, Not Cookie-Cutter", pxc: true, bigBox: "rarely", diy: false, inHouse: "varies", hr: false },
                   { criteria: "Verified Outcomes (326+ Practices)", pxc: true, bigBox: "rarely", diy: false, inHouse: "internal", hr: false },
@@ -1087,15 +1096,15 @@ export default function Home() {
               <span className="text-[#47d8ff]">Built for Where Your Practice Is Today</span>
             </h2>
             <p className="text-[#AEA1EA] mt-6 text-base max-w-3xl mx-auto">
-              Every engagement begins with a free Puzzle Pyramid Strategy Session. We'll identify which tier is the right fit for your practice's current challenges, goals, and budget — before you invest a single dollar.
+              Every engagement begins with the Practice Clarity &amp; AI Readiness Assessment™. We'll identify which tier is the right fit for your practice's current challenges, goals, and budget — before you invest a single dollar in transformation.
             </p>
           </div>
 
           <div className="grid md:grid-cols-3 gap-6 mb-12">
             {[
-              { tier: "Tier 1", name: "The Puzzle Pyramid Strategy Session", tagline: "Your First Move", synopsis: "A focused, no-cost 45-minute diagnostic session where you'll receive a personalized roadmap, your top 3 quick wins, and a clear picture of exactly where your practice is losing patients, staff, and revenue. The starting point for every PXC engagement — and it's yours free.", highlight: "Always Free — No Obligation", color: "#47d8ff", badge: "Start Here" },
-              { tier: "Tier 2", name: "The Practice Diagnosis Intensive™", tagline: "Deep-Dive Diagnostic + Roadmap", synopsis: "A comprehensive 2-week assessment of your entire patient journey, team engagement, workflow architecture, technology stack, and leadership effectiveness. You receive a detailed findings report, implementation priorities, and a custom Unified PXC System deployment roadmap.", highlight: "Includes Full Practice Assessment Report", color: "#AEA1EA", badge: "Most Popular" },
-              { tier: "Tier 3", name: "Full IMPACT Framework Implementation", tagline: "Total Practice Transformation", synopsis: "The complete Unified PXC System deployment — all three frameworks activated simultaneously inside your practice over a 6-month engagement. Hands-on implementation, team training, AI tool deployment, bi-weekly coaching, and ongoing accountability until measurable transformation is verified.", highlight: "90-Day Guarantee Included", color: "#FB0000", badge: "Maximum Results" },
+              { tier: "Entry", name: "Practice Clarity & AI Readiness Assessment™", tagline: "Diagnosis + AI Readiness", synopsis: "A dual-purpose assessment that tells you exactly where your practice is losing time, money, and AI opportunity. You receive an AI Readiness Score™, a dollar-specific Lost Revenue Report, a custom AI Opportunity Map, and an AI Governance Starter Kit. Jennifer personally analyzes every finding.", highlight: "From $997 · Clarity Guarantee or Full Refund", color: "#47d8ff", badge: "Start Here" },
+              { tier: "Tier 2", name: "PXC IMPACT Blueprint™", tagline: "Fractional fCAIOX · 3–4 Months", synopsis: "Jennifer Radu embedded as your Fractional Chief AI Experience Officer for 3–4 months. 2–3 custom AI builds, AI Governance Framework, AI Champions Program, leadership development, culture redesign, and a Self-Funding Guarantee — Contractual.", highlight: "$8,500–$12,500/mo · Self-Funding Guarantee", color: "#AEA1EA", badge: "Most Popular" },
+              { tier: "Tier 3", name: "EXCEL Transformation Partnership™", tagline: "Fractional fCAIOX · 12 Months", synopsis: "The full 12-month embedded transformation — Jennifer as your fCAIOX building the PXC AI Experience OS, 4–6 custom AI builds, full AI governance management, quarterly on-site visits, and compounding ROI documented every quarter. Most practices extend.", highlight: "$13,500–$17,500/mo · Self-Funding Guarantee", color: "#FB0000", badge: "Maximum Results" },
             ].map(({ tier, name, tagline, synopsis, highlight, color, badge }, i) => (
               <motion.div
                 key={i}
@@ -1152,7 +1161,7 @@ export default function Home() {
           </div>
 
           <div className="text-center">
-            <p className="text-[#AEA1EA] mb-6 text-sm">Not sure which tier is right for you? Start with the free Strategy Session and we'll tell you exactly.</p>
+            <p className="text-[#AEA1EA] mb-6 text-sm">Not sure which tier is right for you? Start with the Assessment and we'll tell you exactly.</p>
             <Button
               size="lg"
               className="cta-bounce bg-[#FB0000] text-white font-black px-10 py-6 text-base"
@@ -1160,10 +1169,10 @@ export default function Home() {
               asChild
               data-testid="pricing-button-session"
             >
-              <a href="#book-session">
-                Book My Free Puzzle Pyramid Strategy Session
+              <Link href="/contact">
+                Book My Free Strategy Session with Jennifer
                 <ArrowRight className="ml-2 h-5 w-5" />
-              </a>
+              </Link>
             </Button>
           </div>
         </div>
@@ -1188,7 +1197,7 @@ export default function Home() {
             <div className="hidden md:block absolute top-[3.5rem] left-[calc(16.66%+1rem)] right-[calc(16.66%+1rem)] h-0.5 bg-gradient-to-r from-[#47d8ff]/50 via-[#AEA1EA]/50 to-[#FB0000]/50 z-0" />
 
             {[
-              { step: "01", phase: "Engage", title: "Puzzle Pyramid Strategy Session", desc: "We start with a deep, personalized diagnostic of your practice. You walk away with a clear roadmap, your top quick wins, and a transformation plan — in one focused session. Free. No pitch. Just pure strategic value.", color: "#47d8ff", icon: Target },
+              { step: "01", phase: "Engage", title: "Practice Clarity & AI Readiness Assessment™", desc: "We start with a comprehensive diagnostic of your practice AND your AI readiness. You walk away with an AI Readiness Score™, a dollar-specific Lost Revenue Report, a custom AI Opportunity Map, and a precise transformation plan. The Clarity Guarantee applies — full refund if it doesn't deliver clarity.", color: "#47d8ff", icon: Target },
               { step: "02", phase: "Educate", title: "Practice Diagnosis + System Deployment", desc: "We go deep. Full practice assessment, team training, IMPACT Framework integration, workflow redesign, and the first wave of AI tool deployment — all implemented alongside your existing team with zero disruption.", color: "#AEA1EA", icon: BookOpen },
               { step: "03", phase: "Excel", title: "Transformation, Accountability & Results", desc: "The metrics come in. Patient satisfaction scores rise. Staff turnover drops. No-shows decline. Revenue stabilizes. And the AI-Fueled PX Cycle ensures it doesn't stop — building momentum long after the engagement ends.", color: "#FB0000", icon: TrendingUp },
             ].map(({ step, phase, title, desc, color, icon: Icon }, i) => (
@@ -1237,8 +1246,8 @@ export default function Home() {
           <div className="text-center mb-12">
             <p className="text-[#AEA1EA] text-sm font-bold uppercase tracking-widest mb-4">Your Next Step</p>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white leading-tight" style={{ fontFamily: 'Nunito, sans-serif' }}>
-              Your Free Puzzle Pyramid Strategy Session —{" "}
-              <span className="text-[#FB0000]">Valued at $1,200. Yours Free.</span>
+              Your Free Strategy Session with Jennifer —{" "}
+              <span className="text-[#FB0000]">Zero Obligation. 100% Strategic Value.</span>
             </h2>
             <p className="text-[#AEA1EA] mt-6 text-base max-w-3xl mx-auto leading-relaxed">
               45 minutes. Zero sales pressure. 100% clinical strategy focus. This is a genuine working session — not a discovery call with a hidden pitch at the end.
@@ -1248,7 +1257,7 @@ export default function Home() {
           {/* YouTube Video Placeholder */}
           <div className="mb-14 max-w-3xl mx-auto">
             <div className="relative w-full aspect-video bg-black rounded-2xl border border-[#47d8ff]/25 overflow-hidden group shadow-[0_0_50px_rgba(71,216,255,0.12)] cursor-pointer">
-              <img src={jenniferHeadshot} alt="Watch: Your Free Puzzle Pyramid Strategy Session Explained" className="w-full h-full object-cover object-top opacity-40" />
+              <img src={jenniferHeadshot} alt="Watch: Your Free Strategy Session with Jennifer Explained" className="w-full h-full object-cover object-top opacity-40" />
               <div className="absolute inset-0 bg-gradient-to-br from-black/60 via-black/40 to-black/70" />
               <div className="absolute inset-0 flex items-center justify-center">
                 <div className="w-20 h-20 bg-[#FB0000] rounded-full flex items-center justify-center shadow-[0_0_50px_rgba(251,0,0,0.7)] group-hover:scale-110 transition-transform duration-300">
@@ -1261,7 +1270,7 @@ export default function Home() {
                     <Play className="h-3 w-3 text-white ml-0.5" />
                   </div>
                   <div className="flex-grow min-w-0">
-                    <p className="text-white font-bold text-sm truncate">Your Free Puzzle Pyramid Strategy Session — What to Expect</p>
+                    <p className="text-white font-bold text-sm truncate">Your Free Strategy Session with Jennifer — What to Expect</p>
                     <p className="text-[#AEA1EA] text-xs">Jennifer Radu, CPPM · Patient eXperience Consulting</p>
                   </div>
                   <Badge className="bg-[#AEA1EA]/20 text-[#AEA1EA] border border-[#AEA1EA]/30 text-xs flex-shrink-0">
@@ -1310,7 +1319,7 @@ export default function Home() {
                 <div className="text-center">
                   <div className="text-4xl font-black text-[#47d8ff] mb-2" style={{ fontFamily: 'Nunito, sans-serif' }}>Free</div>
                   <p className="text-white/60 text-sm line-through">Valued at $1,200</p>
-                  <p className="text-white font-bold mt-1">45-Minute Puzzle Pyramid Strategy Session</p>
+                  <p className="text-white font-bold mt-1">45-Minute Strategy Session with Jennifer</p>
                 </div>
 
                 <Button
@@ -1492,7 +1501,7 @@ export default function Home() {
                 {[
                   { label: "Completely Free Session", icon: CheckCircle2 },
                   { label: "No Credit Card Required", icon: Shield },
-                  { label: "90-Day Results Guarantee", icon: Award },
+                  { label: "Self-Funding Guarantee — Contractual", icon: Award },
                 ].map(({ label, icon: Icon }, i) => (
                   <div key={i} className="flex items-center justify-center gap-2 bg-white/5 rounded-xl p-3 border border-white/10">
                     <Icon className="h-4 w-4 text-[#47d8ff]" />
@@ -1510,7 +1519,7 @@ export default function Home() {
                   data-testid="final-cta-button-book"
                 >
                   <Link href="/contact">
-                    Apply For My Complimentary Puzzle Pyramid Strategy Session
+                    Apply For My Complimentary Strategy Session with Jennifer
                     <ArrowRight className="ml-2 h-6 w-6" />
                   </Link>
                 </Button>

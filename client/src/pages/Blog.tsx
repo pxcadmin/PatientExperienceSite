@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Calendar, ArrowRight, User } from "lucide-react";
 import { Link } from "wouter";
+import { useSEO, breadcrumbJsonLd } from "@/lib/useSEO";
 
 const samplePosts = [
   {
@@ -76,6 +77,17 @@ const samplePosts = [
 const categories = ["All", "Patient Experience", "Staff Management", "Leadership", "Technology", "Operations", "PXC Insights"];
 
 export default function Blog() {
+  useSEO({
+    title: "PXC Insights Blog | Medical Practice Transformation, AI Integration & Patient Experience",
+    description: "Expert insights from Jennifer Radu, fCAIOX — staff retention, AI tools for medical practices, leadership development, and patient experience strategies that actually work in real Florida medical practices.",
+    path: "/blog",
+    keywords: "medical practice blog, patient experience insights, AI healthcare blog, staff retention strategies, medical practice management tips, healthcare leadership articles, Jennifer Radu blog",
+    jsonLd: breadcrumbJsonLd([
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blog" },
+    ]),
+  });
+
   return (
     <div className="flex flex-col">
       {/* Hero Section - BLACK background */}

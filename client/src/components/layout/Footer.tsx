@@ -58,14 +58,38 @@ export function Footer() {
 
           {/* Services */}
           <div>
-            <h3 className="font-semibold mb-4 text-white">Our Services</h3>
+            <h3 className="font-semibold mb-4 text-white">Our Offer Stack</h3>
             <ul className="space-y-2 text-sm text-[#AEA1EA]">
-              <li>The Unified PXC System</li>
-              <li>IMPACT Framework</li>
-              <li>Puzzle Pyramid Deployment</li>
-              <li>AI-Fueled PX Cycle</li>
-              <li>Practice Diagnosis Intensive</li>
-              <li>Practice Professionals Playground</li>
+              <li>
+                <Link href="/services#assessment" className="hover:text-[#47d8ff] transition-colors" data-testid="footer-link-assessment">
+                  Practice Clarity Assessment™
+                </Link>
+              </li>
+              <li>
+                <Link href="/services#impact" className="hover:text-[#47d8ff] transition-colors" data-testid="footer-link-impact">
+                  IMPACT Blueprint™
+                </Link>
+              </li>
+              <li>
+                <Link href="/services#excel" className="hover:text-[#47d8ff] transition-colors" data-testid="footer-link-excel">
+                  EXCEL Transformation™
+                </Link>
+              </li>
+              <li>
+                <Link href="/services#playground" className="hover:text-[#47d8ff] transition-colors" data-testid="footer-link-playground">
+                  Practice Professionals Playground™
+                </Link>
+              </li>
+              <li>
+                <Link href="/services#blueprint-day" className="hover:text-[#47d8ff] transition-colors" data-testid="footer-link-blueprint-day">
+                  AI Blueprint Day™
+                </Link>
+              </li>
+              <li>
+                <Link href="/ai-readiness-score" className="hover:text-[#47d8ff] transition-colors" data-testid="footer-link-readiness">
+                  AI Readiness Score™
+                </Link>
+              </li>
             </ul>
           </div>
 

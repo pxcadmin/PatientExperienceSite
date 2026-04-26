@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { ArrowRight, MapPin, Users, TrendingUp, Phone } from "lucide-react";
 import { Link, useRoute } from "wouter";
+import { useSEO, breadcrumbJsonLd, SITE_URL } from "@/lib/useSEO";
 
 const COUNTY_DATA: Record<string, {
   name: string;
@@ -31,6 +32,53 @@ export default function CountyPage() {
   const [, params] = useRoute("/services/:county");
   const countySlug = params?.county || "";
   const county = COUNTY_DATA[countySlug];
+
+  useSEO({
+    title: county
+      ? `Medical Practice Consulting in ${county.name}, Florida | PXC — AI-Powered Transformation`
+      : "County Not Found | Patient eXperience Consulting",
+    description: county
+      ? `Patient eXperience Consulting (PXC) serves ${county.medicalPractices} medical practices in ${county.name}, ${county.region}. Reduce staff turnover, eliminate burnout, and grow revenue with the AI-powered Unified PX System™. Founded by Jennifer Radu, fCAIOX.`
+      : "The county page you're looking for doesn't exist.",
+    path: county ? `/services/${countySlug}` : `/services/${countySlug}`,
+    keywords: county
+      ? `medical practice consulting ${county.name}, healthcare consultant ${county.name} Florida, patient experience ${county.name}, AI medical practice ${county.name}, ${county.region} medical consulting, Jennifer Radu ${county.name}, PXC ${county.name}`
+      : undefined,
+    noindex: !county,
+    jsonLd: county
+      ? [
+          breadcrumbJsonLd([
+            { name: "Home", path: "/" },
+            { name: "Services", path: "/services" },
+            { name: county.name, path: `/services/${countySlug}` },
+          ]),
+          {
+            "@context": "https://schema.org",
+            "@type": "ProfessionalService",
+            "@id": `${SITE_URL}/services/${countySlug}#localbusiness`,
+            name: `Patient eXperience Consulting — Serving ${county.name}`,
+            url: `${SITE_URL}/services/${countySlug}`,
+            telephone: "+1-941-239-2309",
+            email: "impact@patientexperienceconsulting.com",
+            parentOrganization: { "@id": `${SITE_URL}/#organization` },
+            areaServed: {
+              "@type": "AdministrativeArea",
+              name: `${county.name}, Florida`,
+              containedInPlace: { "@type": "State", name: "Florida" },
+            },
+            description: `AI-powered medical practice transformation services for ${county.medicalPractices} practices serving ${county.population} residents in ${county.name}, ${county.region}.`,
+            serviceType: "Medical Practice Consulting",
+            knowsAbout: [
+              "Patient experience transformation",
+              "Medical practice AI integration",
+              "Staff retention",
+              "Healthcare leadership development",
+              "Practice operations optimization",
+            ],
+          },
+        ]
+      : undefined,
+  });
 
   if (!county) {
     return (
