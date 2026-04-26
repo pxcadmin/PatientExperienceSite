@@ -797,7 +797,7 @@ export default function Contact() {
       <section id="contact-form" className="py-20 bg-black border-t border-white/5">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <p className="font-quote text-[#FB0000] text-2xl mb-2" style={{ fontFamily: '"La Belle Aurore", cursive' }}>
+            <p className="font-quote text-[#FB0000] mb-2 text-[22px]" style={{ fontFamily: '"La Belle Aurore", cursive' }}>
               Prefer a direct approach?
             </p>
             <h2
