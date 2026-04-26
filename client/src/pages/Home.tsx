@@ -104,10 +104,10 @@ const faqData = [
 
 export default function Home() {
   useSEO({
-    title: "Patient eXperience Consulting (PXC) | AI-Powered Medical Practice Transformation in Florida",
-    description: "Transform your medical practice with PXC's AI-powered Unified PX System™. Reduce staff turnover, eliminate burnout, and grow revenue. Founded by Jennifer Radu, fCAIOX. Serving Sarasota, Manatee, Orange, Miami-Dade, Broward, Palm Beach + 10 more Florida counties and nationwide.",
+    title: "PXC | AI-Powered Medical Practice Transformation in Florida — Self-Funding Guarantee",
+    description: "Patient eXperience Consulting (PXC) helps independent medical practices in Florida cut staff turnover, end burnout, and grow revenue with the AI-powered Unified PXC System™. Backed by a contractual Self-Funding Guarantee — your transformation pays for itself in 6 months, in writing. Founded by Jennifer Radu, CPPM, fCAIOX, in Bradenton, FL. Serving Sarasota, Manatee, Orange, Miami-Dade, Broward, Palm Beach, Hillsborough, Pinellas, Lee, Collier, and 6+ more Florida counties — and nationwide.",
     path: "/",
-    keywords: "medical practice consulting Florida, patient experience consulting, AI for medical practices, Unified PX System, healthcare consultant Florida, fractional Chief AI Experience Officer, fCAIOX, Jennifer Radu, IMPACT Framework, EXCEL Transformation, AI Blueprint Day",
+    keywords: "medical practice consulting Florida, patient experience consulting, AI for medical practices, Unified PXC System, Self-Funding Guarantee healthcare consulting, healthcare consultant Florida, fractional Chief AI Experience Officer, fCAIOX, Jennifer Radu CPPM, IMPACT Framework, Puzzle Pyramid, EXCEL Transformation Partnership, PXC IMPACT Blueprint, Practice Clarity AI Readiness Assessment, Bradenton healthcare consulting, Sarasota medical practice consultant, Manatee County medical consulting, independent medical practice transformation",
     jsonLd: breadcrumbJsonLd([{ name: "Home", path: "/" }]),
   });
 
@@ -135,40 +135,36 @@ export default function Home() {
         <motion.div className="absolute right-[5%] top-[55%] w-4 h-4 rounded-full bg-[#FB0000]/25 blur-md pointer-events-none"
           animate={{ y: [0, -12, 0] }} transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut", delay: 0.5 }} />
 
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-14 w-full">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+        <div className="relative z-10 max-w-[1700px] mx-auto px-3 sm:px-4 lg:px-6 py-8 lg:py-14 w-full">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10 items-center">
 
-            {/* LEFT: Copy */}
+            {/* LEFT: Copy — full half-page width, edge → midpoint */}
             <motion.div className="space-y-5 lg:-mt-12"
               initial={{ opacity: 0, x: -40 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.8 }}>
 
-              {/* Eyebrow badges — Zero Failed on top centered, two below */}
-              <div className="flex flex-col gap-2">
-                <div className="flex justify-start">
-                  <Badge className="bg-[#FB0000]/15 text-[#FB0000] border border-[#FB0000]/30 text-xs font-semibold px-3 py-1">
-                    Zero Failed Implementations
-                  </Badge>
-                </div>
-                <div className="flex flex-wrap gap-2">
-                  <Badge className="bg-[#47d8ff]/15 text-[#47d8ff] border border-[#47d8ff]/30 text-xs font-semibold px-3 py-1">
-                    Florida's AI-Fueled Healthcare Consulting Authority
-                  </Badge>
-                  <Badge className="bg-[#AEA1EA]/15 text-[#AEA1EA] border border-[#AEA1EA]/30 text-xs font-semibold px-3 py-1">
-                    326+ Providers Transformed
-                  </Badge>
-                </div>
+              {/* Eyebrow badges — single inline row */}
+              <div className="flex flex-wrap gap-2">
+                <Badge className="bg-[#FB0000]/15 text-[#FB0000] border border-[#FB0000]/30 text-xs font-semibold px-3 py-1">
+                  Zero Failed Implementations
+                </Badge>
+                <Badge className="bg-[#47d8ff]/15 text-[#47d8ff] border border-[#47d8ff]/30 text-xs font-semibold px-3 py-1">
+                  Florida's AI-Fueled Healthcare Consulting Authority
+                </Badge>
+                <Badge className="bg-[#AEA1EA]/15 text-[#AEA1EA] border border-[#AEA1EA]/30 text-xs font-semibold px-3 py-1">
+                  326+ Providers Transformed
+                </Badge>
               </div>
 
-              {/* H1 */}
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight text-white" style={{ fontFamily: 'Nunito, sans-serif' }}>
+              {/* H1 — sized to fit on 1–1.5 lines in the wider column */}
+              <h1 className="text-3xl sm:text-4xl lg:text-[2.75rem] xl:text-5xl 2xl:text-[3.5rem] font-black leading-[1.1] text-white" style={{ fontFamily: 'Nunito, sans-serif' }}>
                 You Didn't Go Into Medicine{" "}
                 <span className="text-[#FB0000]">to Feel Like This.</span>
               </h1>
 
-              {/* H2 */}
-              <h2 className="text-lg sm:text-xl text-[#AEA1EA] font-semibold leading-relaxed" style={{ fontFamily: 'Nunito, sans-serif' }}>
-                Independent Medical Practices Are Collapsing Under Burnout, Revolving-Door Staff, and Operational Chaos —{" "}
-                <span className="text-[#47d8ff]">We Stop It in 90 Days or We Keep Working for Free.</span>
+              {/* H2 — Self-Funding Guarantee — Contractual ROI promise */}
+              <h2 className="text-base sm:text-lg lg:text-xl text-[#AEA1EA] font-semibold leading-relaxed" style={{ fontFamily: 'Nunito, sans-serif' }}>
+                Independent Medical Practices Across Florida Are Collapsing Under Burnout, Revolving-Door Staff, and Operational Chaos —{" "}
+                <span className="text-[#47d8ff]">Backed by Our Self-Funding Guarantee — Contractual: Your Transformation Pays for Itself, in Writing.</span>
               </h2>
 
               {/* Story paragraph */}
@@ -188,19 +184,19 @@ export default function Home() {
                 </p>
               </div>
 
-              {/* Trust badges grid */}
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 pt-2 bg-[#9e69fa26]">
+              {/* Trust badges — single horizontal row at desktop (lg:grid-cols-6) */}
+              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 pt-2 bg-[#9e69fa26]">
                 {[
                   { icon: Shield, label: "HIPAA-Compliant Systems" },
                   { icon: Award, label: "20+ Years Healthcare" },
                   { icon: Brain, label: "AI-Enhanced, Human-Led" },
-                  { icon: CheckCircle2, label: "90-Day Results Start" },
+                  { icon: TrendingUp, label: "Self-Funding Guarantee" },
                   { icon: Target, label: "Zero Failed Implementations" },
                   { icon: Star, label: "4.9/5 Client Satisfaction" },
                 ].map(({ icon: Icon, label }) => (
-                  <div key={label} className="flex items-center gap-2 rounded-md px-3 py-2 border border-white/10 bg-[#00e7ff14]">
+                  <div key={label} className="flex items-center gap-1.5 rounded-md px-2 py-2 border border-white/10 bg-[#00e7ff14]">
                     <Icon className="h-4 w-4 text-[#47d8ff] flex-shrink-0" />
-                    <span className="text-xs font-medium text-[#a094ff]">{label}</span>
+                    <span className="text-[11px] font-medium text-[#a094ff] leading-tight">{label}</span>
                   </div>
                 ))}
               </div>
@@ -371,7 +367,7 @@ export default function Home() {
             Trusted by Independent Practices Across Florida &amp; Nationwide
           </p>
           <div className="flex flex-wrap justify-center gap-3 mb-12">
-            {["Orlando", "Miami", "Tampa", "Sarasota", "Naples", "Fort Lauderdale", "Jacksonville", "Palm Beach"].map(city => (
+            {["Bradenton", "Sarasota", "Orlando", "Tampa", "Miami", "Fort Lauderdale", "Naples", "Fort Myers", "Jacksonville", "Palm Beach"].map(city => (
               <Badge key={city} className="bg-black text-white border border-black/20 text-sm px-4 py-1.5">
                 {city}
               </Badge>
