@@ -429,6 +429,188 @@
   /* Carousel transition */
   .carousel-track { display: flex; transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
 
+  /* ================================================
+     PXC LAUNCH MOTION LAYER (Task #7)
+     All effects respect prefers-reduced-motion.
+     ================================================ */
+
+  /* Rotating conic-gradient border (BeamCard) */
+  @property --beam-angle {
+    syntax: '<angle>';
+    initial-value: 0deg;
+    inherits: false;
+  }
+  @keyframes beamSpin {
+    to { --beam-angle: 360deg; }
+  }
+  .pxc-beam-card {
+    position: relative;
+    border-radius: 0.75rem;
+    isolation: isolate;
+  }
+  .pxc-beam-card::before {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    border-radius: inherit;
+    padding: 2px;
+    background: conic-gradient(
+      from var(--beam-angle, 0deg),
+      transparent 0deg,
+      #FB0000 60deg,
+      #47d8ff 180deg,
+      #AEA1EA 300deg,
+      transparent 360deg
+    );
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    animation: beamSpin 7s linear infinite;
+    pointer-events: none;
+    z-index: -1;
+  }
+  .pxc-beam-card.pxc-beam-cyan::before {
+    background: conic-gradient(
+      from var(--beam-angle, 0deg),
+      transparent 0deg,
+      #47d8ff 90deg,
+      #AEA1EA 180deg,
+      #47d8ff 270deg,
+      transparent 360deg
+    );
+  }
+
+  /* AuroraBackdrop — slow drifting blurred orbs */
+  @keyframes auroraDrift1 {
+    0%, 100% { transform: translate(-15%, -10%) scale(1); }
+    50% { transform: translate(15%, 10%) scale(1.15); }
+  }
+  @keyframes auroraDrift2 {
+    0%, 100% { transform: translate(20%, 15%) scale(1.1); }
+    50% { transform: translate(-10%, -15%) scale(0.95); }
+  }
+  @keyframes auroraDrift3 {
+    0%, 100% { transform: translate(0%, 25%) scale(1); }
+    50% { transform: translate(-25%, -5%) scale(1.2); }
+  }
+  .pxc-aurora-orb-1 { animation: auroraDrift1 14s ease-in-out infinite; }
+  .pxc-aurora-orb-2 { animation: auroraDrift2 18s ease-in-out infinite; }
+  .pxc-aurora-orb-3 { animation: auroraDrift3 22s ease-in-out infinite; }
+
+  /* AnswerCapsule halo pulse */
+  @keyframes haloPulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(71,216,255,0.0), 0 0 30px rgba(71,216,255,0.15); }
+    50% { box-shadow: 0 0 0 12px rgba(71,216,255,0.0), 0 0 55px rgba(71,216,255,0.35); }
+  }
+  .pxc-halo-pulse { animation: haloPulse 6s ease-in-out infinite; }
+
+  /* Marquee strip — horizontal infinite scroll */
+  @keyframes marqueeScroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+  .pxc-marquee-track {
+    display: flex;
+    width: max-content;
+    animation: marqueeScroll 38s linear infinite;
+  }
+  .pxc-marquee-track:hover { animation-play-state: paused; }
+
+  /* Animated SVG divider sweep */
+  @keyframes dividerSweep {
+    0% { stroke-dashoffset: 1000; opacity: 0.4; }
+    50% { opacity: 1; }
+    100% { stroke-dashoffset: 0; opacity: 0.4; }
+  }
+  .pxc-divider-path {
+    stroke-dasharray: 1000;
+    animation: dividerSweep 9s ease-in-out infinite;
+  }
+
+  /* Card lift utility — non-overflow-hidden alternative */
+  .pxc-card-lift {
+    transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.35s ease;
+  }
+  .pxc-card-lift:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(71,216,255,0.18), 0 0 0 1px rgba(71,216,255,0.35);
+  }
+
+  /* 3D tilt wrapper — perspective container */
+  .pxc-tilt-wrapper {
+    perspective: 900px;
+    transform-style: preserve-3d;
+  }
+  .pxc-tilt-target {
+    transition: transform 0.18s ease-out;
+    transform-style: preserve-3d;
+    will-change: transform;
+  }
+
+  /* Sticky scroll-CTA pill entrance */
+  @keyframes stickyCtaIn {
+    from { opacity: 0; transform: translateY(20px) scale(0.9); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  .pxc-sticky-cta-in { animation: stickyCtaIn 0.4s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+
+  /* Top scroll-progress bar */
+  .pxc-scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #FB0000 0%, #47d8ff 100%);
+    z-index: 100;
+    box-shadow: 0 0 12px rgba(71,216,255,0.5);
+    transform-origin: left center;
+    will-change: transform;
+    pointer-events: none;
+  }
+
+  /* Cursor-proximity glow (CSS variables driven by JS) */
+  .pxc-cursor-glow {
+    position: relative;
+    overflow: hidden;
+  }
+  .pxc-cursor-glow::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: radial-gradient(
+      280px circle at var(--mx, 50%) var(--my, 50%),
+      rgba(71,216,255,0.18),
+      transparent 70%
+    );
+    opacity: 0;
+    transition: opacity 0.35s ease;
+  }
+  .pxc-cursor-glow:hover::after { opacity: 1; }
+
+  /* Reduced-motion guard — kill all decorative motion */
+  @media (prefers-reduced-motion: reduce) {
+    .pxc-beam-card::before,
+    .pxc-aurora-orb-1,
+    .pxc-aurora-orb-2,
+    .pxc-aurora-orb-3,
+    .pxc-halo-pulse,
+    .pxc-marquee-track,
+    .pxc-divider-path,
+    .cta-bounce,
+    .cta-bounce-lilac,
+    .float-slow,
+    .float-medium,
+    .float-fast,
+    .stat-glow {
+      animation: none !important;
+    }
+    .pxc-card-lift:hover,
+    .pxc-tilt-target {
+      transform: none !important;
+    }
+  }
+
   .no-default-hover-elevate {}
 
   .no-default-active-elevate {}

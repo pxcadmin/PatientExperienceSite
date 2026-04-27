@@ -4,6 +4,8 @@ import { Badge } from "@/components/ui/badge";
 import { Calendar, ArrowRight, User } from "lucide-react";
 import { Link } from "wouter";
 import { useSEO, breadcrumbJsonLd } from "@/lib/useSEO";
+import { AnswerCapsule } from "@/components/effects/AnswerCapsule";
+import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 
 const samplePosts = [
   {
@@ -92,13 +94,26 @@ export default function Blog() {
     <div className="flex flex-col">
       {/* Hero Section - BLACK background */}
       <section className="relative py-20 bg-black">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 text-white">
-            PXC <span className="text-[#B2EBF9]">Insights</span>
-          </h1>
-          <p className="text-xl text-[#AEA1EA] mb-8 max-w-3xl mx-auto">
-            Expert guidance on patient experience, practice management, and healthcare transformation from the team at Patient eXperience Consulting.
-          </p>
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <Breadcrumbs
+            className="mb-6 justify-center flex"
+            items={[{ label: "Blog", href: "/blog" }]}
+          />
+          <div className="text-center">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 text-white">
+              PXC <span className="text-[#47d8ff]">Insights</span>
+            </h1>
+            <p className="text-xl text-[#AEA1EA] mb-8 max-w-3xl mx-auto">
+              Expert guidance on patient experience, practice management, and healthcare transformation from the team at Patient eXperience Consulting.
+            </p>
+          </div>
+          <div className="mt-10 max-w-3xl mx-auto">
+            <AnswerCapsule
+              jsonLdId="blog-aeo"
+              question="Where can independent medical practice owners get trustworthy, AI-aware patient experience and practice management insights?"
+              answer="The PXC Insights blog publishes field-tested guidance from Jennifer Radu, fCAIOX — covering staff retention, AI tools for medical practices, leadership development, no-show recovery, and patient satisfaction strategies that have actually worked inside Florida medical practices over 20+ years. Every article is written for independent and small-to-mid-size practices, not hospital systems."
+            />
+          </div>
         </div>
       </section>
 
@@ -137,7 +152,7 @@ export default function Blog() {
                   <div className="text-6xl">📊</div>
                 </div>
                 <div className="p-6 flex flex-col justify-center">
-                  <Badge className="w-fit mb-2 bg-[#B2EBF9] text-black">{samplePosts[0].category}</Badge>
+                  <Badge className="w-fit mb-2 bg-[#47d8ff] text-black">{samplePosts[0].category}</Badge>
                   <h2 className="text-3xl font-bold mb-4 text-black">{samplePosts[0].title}</h2>
                   <p className="text-gray-600 mb-6">{samplePosts[0].excerpt}</p>
                   <div className="flex items-center space-x-4 text-sm text-gray-500 mb-6">
@@ -185,7 +200,7 @@ export default function Blog() {
                   </div>
                 </div>
                 <CardHeader>
-                  <Badge className="w-fit mb-2 bg-[#B2EBF9] text-black">{post.category}</Badge>
+                  <Badge className="w-fit mb-2 bg-[#47d8ff] text-black">{post.category}</Badge>
                   <CardTitle className="line-clamp-2 text-white">{post.title}</CardTitle>
                   <CardDescription className="line-clamp-3 text-[#AEA1EA]">{post.excerpt}</CardDescription>
                 </CardHeader>
@@ -204,7 +219,7 @@ export default function Blog() {
                 <CardFooter>
                   <Button 
                     variant="outline" 
-                    className="w-full border-[#B2EBF9] text-[#B2EBF9] hover:bg-[#B2EBF9]/10" 
+                    className="w-full border-[#47d8ff] text-[#47d8ff] hover:bg-[#47d8ff]/10" 
                     asChild 
                     data-testid={`button-read-${post.id}`}
                   >

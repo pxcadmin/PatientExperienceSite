@@ -1,7 +1,7 @@
 import { Link, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Menu, X, ChevronDown } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -37,6 +37,14 @@ const FLORIDA_COUNTIES = [
 export function Header() {
   const [location] = useLocation();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 80);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   const navLinks = [
     { href: "/", label: "Home" },
@@ -47,16 +55,22 @@ export function Header() {
   ];
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-white/10 bg-black/95 backdrop-blur supports-[backdrop-filter]:bg-black/80">
+    <header
+      className={`sticky top-0 z-50 w-full border-b border-white/10 bg-black/95 backdrop-blur supports-[backdrop-filter]:bg-black/80 transition-shadow duration-300 ${scrolled ? "shadow-[0_4px_24px_rgba(71,216,255,0.15)]" : ""}`}
+      data-scrolled={scrolled}
+      data-testid="site-header"
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex h-52 items-center mt-[-32px] mb-[-32px]">
+        <div
+          className={`flex items-center transition-all duration-300 ease-out ${scrolled ? "h-16 mt-0 mb-0" : "h-52 mt-[-32px] mb-[-32px]"}`}
+        >
           {/* Logo - Left */}
           <Link href="/" data-testid="link-home" className="mr-8">
             <div className="flex items-center hover-elevate rounded-md cursor-pointer">
-              <img 
-                src={Patient_eXperience_Consulting__Hoodies_} 
-                alt="Patient Experience Consulting - From Patients to Profits" 
-                className="h-48 w-auto ml-[0px] mr-[0px] pl-[0px] pr-[0px] mt-[0px] mb-[0px] pt-[20px] pb-[20px]"
+              <img
+                src={Patient_eXperience_Consulting__Hoodies_}
+                alt="Patient Experience Consulting - From Patients to Profits"
+                className={`w-auto transition-all duration-300 ease-out ${scrolled ? "h-12 py-0" : "h-48 pt-[20px] pb-[20px]"}`}
               />
             </div>
           </Link>

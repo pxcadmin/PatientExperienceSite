@@ -6,6 +6,8 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
+import { ScrollProgressBar } from "@/components/effects/ScrollProgressBar";
+import { StickyBookCTA } from "@/components/effects/StickyBookCTA";
 import Home from "@/pages/Home";
 import About from "@/pages/About";
 import Services from "@/pages/Services";
@@ -28,6 +30,7 @@ function Router() {
   return (
     <div className="flex flex-col min-h-screen">
       <ScrollToTop />
+      <ScrollProgressBar />
       <Header />
       <main className="flex-1">
         <Switch>
@@ -42,6 +45,7 @@ function Router() {
         </Switch>
       </main>
       <Footer />
+      <StickyBookCTA />
     </div>
   );
 }

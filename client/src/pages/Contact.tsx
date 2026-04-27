@@ -41,6 +41,8 @@ import { insertContactSubmissionSchema, type InsertContactSubmission } from "@sh
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { Link } from "wouter";
 import { useSEO, breadcrumbJsonLd, faqJsonLd } from "@/lib/useSEO";
+import { AnswerCapsule } from "@/components/effects/AnswerCapsule";
+import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 
 const SCORECARD_QUESTIONS = [
   {
@@ -614,19 +616,32 @@ export default function Contact() {
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[500px] rounded-full blur-3xl bg-[#47d8ff]/10" />
           <div className="absolute bottom-0 right-0 w-[500px] h-[400px] rounded-full blur-3xl bg-[#FB0000]/10" />
         </div>
-        <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <p className="font-quote text-[#47d8ff] text-2xl sm:text-3xl mb-4" style={{ fontFamily: '"La Belle Aurore", cursive' }}>
-            We're ready when you are
-          </p>
-          <h1
-            className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black mb-6 text-white leading-tight"
-            style={{ fontFamily: 'Nunito, sans-serif' }}
-          >
-            Let's <span className="text-[#FB0000]">Restore</span> Your Practice.
-          </h1>
-          <p className="text-lg sm:text-xl text-[#AEA1EA] max-w-2xl mx-auto leading-relaxed">
-            Choose the path that fits where you are right now. Every journey to a thriving practice starts with one step.
-          </p>
+        <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <Breadcrumbs
+            className="mb-6 justify-center flex"
+            items={[{ label: "Contact", href: "/contact" }]}
+          />
+          <div className="text-center">
+            <p className="font-quote text-[#47d8ff] text-2xl sm:text-3xl mb-4" style={{ fontFamily: '"La Belle Aurore", cursive' }}>
+              We're ready when you are
+            </p>
+            <h1
+              className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black mb-6 text-white leading-tight"
+              style={{ fontFamily: 'Nunito, sans-serif' }}
+            >
+              Let's <span className="text-[#FB0000]">Restore</span> Your Practice.
+            </h1>
+            <p className="text-lg sm:text-xl text-[#AEA1EA] max-w-2xl mx-auto leading-relaxed">
+              Choose the path that fits where you are right now. Every journey to a thriving practice starts with one step.
+            </p>
+          </div>
+          <div className="mt-10 max-w-3xl mx-auto">
+            <AnswerCapsule
+              jsonLdId="contact-aeo"
+              question="How do I book a free strategy session with PXC and what should I expect?"
+              answer="Submit the contact form on this page (name, email, phone, practice name, inquiry type, and a short message), or call (941) 239-2309, or email impact@patientexperienceconsulting.com. Within one business day Jennifer Radu's team will reach out to schedule a 30-minute complimentary strategy session — no credit card, no pitch deck. On the call you'll get clarity on exactly what's costing your practice the most and the precise next step. Sessions are available virtually or in person across Central and Southern Florida and nationwide."
+            />
+          </div>
         </div>
       </section>
 

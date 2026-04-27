@@ -3,6 +3,8 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { ArrowRight, MapPin, Users, TrendingUp, Phone } from "lucide-react";
 import { Link, useRoute } from "wouter";
 import { useSEO, breadcrumbJsonLd, SITE_URL } from "@/lib/useSEO";
+import { AnswerCapsule } from "@/components/effects/AnswerCapsule";
+import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 
 const COUNTY_DATA: Record<string, {
   name: string;
@@ -101,28 +103,44 @@ export default function CountyPage() {
     <div className="flex flex-col">
       {/* Hero Section - BLACK background */}
       <section className="relative min-h-[70vh] flex items-center justify-center overflow-hidden bg-black">
-        <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center">
-          <div className="flex items-center justify-center space-x-2 mb-4">
-            <MapPin className="h-6 w-6 text-[#FB0000]" />
-            <span className="text-lg text-[#AEA1EA]">{county.region}</span>
+        <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+          <Breadcrumbs
+            className="mb-6 justify-center flex"
+            items={[
+              { label: "Services", href: "/services" },
+              { label: county.name },
+            ]}
+          />
+          <div className="text-center">
+            <div className="flex items-center justify-center space-x-2 mb-4">
+              <MapPin className="h-6 w-6 text-[#FB0000]" />
+              <span className="text-lg text-[#AEA1EA]">{county.region}</span>
+            </div>
+            <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 text-white">
+              Transform Your <span className="text-[#47d8ff]">{county.name}</span> Practice
+            </h1>
+            <p className="text-xl text-[#AEA1EA] mb-8 max-w-3xl mx-auto">
+              Serving medical practices in {county.name} with AI-powered patient experience solutions, proven leadership development, and sustainable growth frameworks.
+            </p>
+            <Button
+              size="lg"
+              className="text-lg px-8 py-6 h-auto bg-[#FB0000] hover:bg-[#FB0000] text-white transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]"
+              asChild
+              data-testid="button-book-county"
+            >
+              <a href="#book-session">
+                Book Your Free Strategy Session
+                <ArrowRight className="ml-2 h-5 w-5" />
+              </a>
+            </Button>
           </div>
-          <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 text-white">
-            Transform Your <span className="text-[#B2EBF9]">{county.name}</span> Practice
-          </h1>
-          <p className="text-xl text-[#AEA1EA] mb-8 max-w-3xl mx-auto">
-            Serving medical practices in {county.name} with AI-powered patient experience solutions, proven leadership development, and sustainable growth frameworks.
-          </p>
-          <Button 
-            size="lg" 
-            className="text-lg px-8 py-6 h-auto bg-[#FB0000] hover:bg-[#FB0000] text-white transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]" 
-            asChild 
-            data-testid="button-book-county"
-          >
-            <a href="#book-session">
-              Book Your Free Strategy Session
-              <ArrowRight className="ml-2 h-5 w-5" />
-            </a>
-          </Button>
+          <div className="mt-12 max-w-3xl mx-auto">
+            <AnswerCapsule
+              jsonLdId={`county-aeo-${countySlug}`}
+              question={`Who provides AI-powered medical practice consulting in ${county.name}, Florida?`}
+              answer={`Patient eXperience Consulting (PXC), founded by Jennifer Radu, fCAIOX, serves the ${county.medicalPractices} medical practices and ${county.population} residents of ${county.name} in ${county.region} with the AI-powered Unified PX System™. Engagements are available virtually or in person and are backed by the Self-Funding Guarantee — Contractual: documented savings exceed your investment within 6 months, in writing.`}
+            />
+          </div>
         </div>
       </section>
 
@@ -174,7 +192,7 @@ export default function CountyPage() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-white">
-              Services for <span className="text-[#B2EBF9]">{county.name}</span> Practices
+              Services for <span className="text-[#47d8ff]">{county.name}</span> Practices
             </h2>
             <p className="text-lg text-[#AEA1EA] max-w-3xl mx-auto">
               Location-specific expertise tailored to your community's unique healthcare landscape
@@ -206,7 +224,7 @@ export default function CountyPage() {
             ].map((service, i) => (
               <Card key={i} className="hover-elevate bg-white/5 border-white/10">
                 <CardHeader>
-                  <CardTitle className="text-xl text-[#B2EBF9]">{service.title}</CardTitle>
+                  <CardTitle className="text-xl text-[#47d8ff]">{service.title}</CardTitle>
                   <p className="text-sm text-[#AEA1EA]">
                     {service.description}
                   </p>
@@ -251,7 +269,7 @@ export default function CountyPage() {
             <Button 
               size="lg" 
               variant="outline" 
-              className="border-[#B2EBF9] text-[#B2EBF9] hover:bg-[#B2EBF9]/10" 
+              className="border-[#47d8ff] text-[#47d8ff] hover:bg-[#47d8ff]/10" 
               asChild 
               data-testid="button-call-county"
             >

@@ -11,6 +11,11 @@ import { Link } from "wouter";
 import { motion, useInView } from "framer-motion";
 import { useState, useRef, useEffect, useCallback } from "react";
 import { useSEO, breadcrumbJsonLd } from "@/lib/useSEO";
+import { AnswerCapsule } from "@/components/effects/AnswerCapsule";
+import { AuroraBackdrop } from "@/components/effects/AuroraBackdrop";
+import { BeamCard } from "@/components/effects/BeamCard";
+import { MarqueeStrip } from "@/components/effects/MarqueeStrip";
+import { LatestArticles } from "@/components/sections/LatestArticles";
 
 import jenniferHeadshot from "@assets/red_blazer_1765984670936.png";
 import unifiedPxcSystem from "@assets/unified_px_system_1765984964786.png";
@@ -127,6 +132,7 @@ export default function Home() {
     <div className="flex flex-col overflow-x-hidden">
       {/* ===== SECTION 1: HERO ===== */}
       <section className="relative min-h-screen bg-black flex items-center overflow-hidden" aria-label="Hero">
+        <AuroraBackdrop opacity={0.12} />
         {/* Floating ambient dots */}
         <motion.div className="absolute left-[5%] top-[30%] w-3 h-3 rounded-full bg-[#47d8ff]/40 blur-sm pointer-events-none"
           animate={{ y: [0, -20, 0] }} transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }} />
@@ -373,12 +379,14 @@ export default function Home() {
           <p className="text-[#FB0000] text-sm font-bold uppercase tracking-widest mb-8">
             Trusted by Independent Practices Across Florida &amp; Nationwide
           </p>
-          <div className="flex flex-wrap justify-center gap-3 mb-12">
-            {["Bradenton", "Sarasota", "Orlando", "Tampa", "Miami", "Fort Lauderdale", "Naples", "Fort Myers", "Jacksonville", "Palm Beach"].map(city => (
-              <Badge key={city} className="bg-black text-white border border-black/20 text-sm px-4 py-1.5">
-                {city}
-              </Badge>
-            ))}
+          <div className="mb-12">
+            <MarqueeStrip
+              items={["Bradenton", "Sarasota", "Orlando", "Tampa", "Miami", "Fort Lauderdale", "Naples", "Fort Myers", "Jacksonville", "Palm Beach"].map(city => (
+                <Badge key={city} className="bg-black text-white border border-black/20 text-sm px-4 py-1.5">
+                  {city}
+                </Badge>
+              ))}
+            />
           </div>
           <div className="max-w-3xl mx-auto bg-[#00e1ff14]">
             <Quote className="h-10 w-10 text-[#AEA1EA] mx-auto mb-6 opacity-60" />
@@ -403,6 +411,17 @@ export default function Home() {
           </div>
         </div>
       </section>
+      {/* ===== AEO ANSWER CAPSULE ===== */}
+      <section className="bg-black py-12 border-t border-white/5" aria-label="Direct Answer">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <AnswerCapsule
+            jsonLdId="home-aeo"
+            question="What does Patient eXperience Consulting (PXC) actually do?"
+            answer="Patient eXperience Consulting (PXC), founded by Jennifer Radu, fCAIOX, is a fractional Chief AI Experience Officer firm for independent medical practices. PXC deploys the Unified PX System™ — combining the Puzzle Pyramid™ deployment methodology, the IMPACT Framework™ strategic transformation, and the AI-Fueled People Powered PX Cycle™ sustainability model — to reduce staff turnover, eliminate burnout, automate operations with custom AI builds, and grow practice revenue. Every engagement is backed by the Self-Funding Guarantee — Contractual: documented savings exceed your investment within 6 months, in writing."
+          />
+        </div>
+      </section>
+
       {/* ===== SECTION 3: PROBLEM IDENTIFICATION ===== */}
       <section className="relative py-24 overflow-hidden" aria-label="The Problem" id="problem">
         <div className="absolute inset-0">
@@ -526,8 +545,9 @@ export default function Home() {
         </div>
       </section>
       {/* ===== SECTIONS 5+6: SOLUTION (CONDENSED) ===== */}
-      <section className="py-24 bg-black border-t border-white/5" aria-label="The Solution" id="solution">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="relative py-24 bg-black border-t border-white/5 overflow-hidden" aria-label="The Solution" id="solution">
+        <AuroraBackdrop opacity={0.08} colors={["#47d8ff", "#AEA1EA", "#47d8ff"]} />
+        <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-80px" }} transition={{ duration: 0.7 }}
@@ -561,6 +581,7 @@ export default function Home() {
                 viewport={{ once: true, margin: "-40px" }} transition={{ duration: 0.5, delay: i * 0.1 }}
                 className="group"
               >
+                <BeamCard cyan className="h-full">
                 <Card className="card-glow-lilac bg-black border border-white/10 h-full transition-all duration-300 hover:border-[#AEA1EA]/40">
                   <CardHeader className="pb-3">
                     <div className="flex items-center gap-3 mb-3">
@@ -582,6 +603,7 @@ export default function Home() {
                     </div>
                   </CardContent>
                 </Card>
+                </BeamCard>
               </motion.div>
             ))}
           </div>
@@ -1481,8 +1503,10 @@ export default function Home() {
         </div>
       </section>
       {/* ===== SECTION 19: FINAL CTA ===== */}
-      <section className="py-24 bg-black border-t border-white/5" aria-label="Final Call to Action" id="final-cta">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="relative py-24 bg-black border-t border-white/5 overflow-hidden" aria-label="Final Call to Action" id="final-cta">
+        <AuroraBackdrop opacity={0.1} />
+        <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <BeamCard className="rounded-3xl">
           <div className="relative rounded-3xl overflow-hidden border border-[#AEA1EA]/30 shadow-[0_0_80px_rgba(174,161,234,0.15)]">
             <div className="absolute inset-0 bg-gradient-to-br from-[#AEA1EA]/10 via-black to-[#47d8ff]/8" />
             <div className="absolute -right-20 -top-20 w-64 h-64 rounded-full border border-[#47d8ff]/15 animate-pulse" />
@@ -1556,8 +1580,11 @@ export default function Home() {
               </p>
             </div>
           </div>
+          </BeamCard>
         </div>
       </section>
+
+      <LatestArticles />
     </div>
   );
 }

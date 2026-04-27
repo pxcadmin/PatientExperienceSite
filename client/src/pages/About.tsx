@@ -3,6 +3,8 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight, Heart, Lightbulb, Shield, Users, Rocket, Award, HandHeart, Target } from "lucide-react";
 import { Link } from "wouter";
 import { useSEO, breadcrumbJsonLd, SITE_URL } from "@/lib/useSEO";
+import { AnswerCapsule } from "@/components/effects/AnswerCapsule";
+import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 
 import jenniferBlue from "@assets/lower_size_blue_pretty_1765984670933.png";
 import jenniferSpeaking from "@assets/speech_1765984670936.png";
@@ -62,16 +64,29 @@ export default function About() {
     <div className="flex flex-col">
       {/* Hero Section - BLACK background */}
       <section className="relative py-20 bg-black">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-lg text-[#AEA1EA] font-medium uppercase tracking-wider mb-4">
-            People First. AI Empowered. Results That Sustain.
-          </p>
-          <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 text-white">
-            Built by <span className="text-[#47d8ff]">Insiders</span>, Powered by <span className="text-[#FB0000]">Transformation</span>
-          </h1>
-          <p className="text-xl text-[#AEA1EA] mb-8 max-w-3xl mx-auto">
-            We guide overwhelmed practice owners from burnout and breakdown to people-first, high-performing practices where staff stay, patients return, and the business runs without you.
-          </p>
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <Breadcrumbs
+            className="mb-6 justify-center flex"
+            items={[{ label: "About", href: "/about" }]}
+          />
+          <div className="text-center">
+            <p className="text-lg text-[#AEA1EA] font-medium uppercase tracking-wider mb-4">
+              People First. AI Empowered. Results That Sustain.
+            </p>
+            <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 text-white">
+              Built by <span className="text-[#47d8ff]">Insiders</span>, Powered by <span className="text-[#FB0000]">Transformation</span>
+            </h1>
+            <p className="text-xl text-[#AEA1EA] mb-8 max-w-3xl mx-auto">
+              We guide overwhelmed practice owners from burnout and breakdown to people-first, high-performing practices where staff stay, patients return, and the business runs without you.
+            </p>
+          </div>
+          <div className="mt-10 max-w-3xl mx-auto">
+            <AnswerCapsule
+              jsonLdId="about-aeo"
+              question="Who is Jennifer Radu and what is her background?"
+              answer="Jennifer Radu is the Founder and Fractional Chief AI Experience Officer (fCAIOX) of Patient eXperience Consulting (PXC). She is a Certified Physician Practice Manager (CPPM) with 20+ years of hands-on medical practice management experience and a 2020 Patient Experience Professional Workshop Winner. Jennifer brings a unique Triple Perspective — Educator, Operator, and Patient (6 surgeries and extended hospitalizations) — and is the creator of the Unified PX System™. PXC is headquartered in Bradenton, Florida and serves practices across Florida and nationwide."
+            />
+          </div>
         </div>
       </section>
       {/* Origin Story - WHITE background with image */}
@@ -201,7 +216,7 @@ export default function About() {
                     <p className="text-lg text-[#d985ff] bg-[#ff0000bf]">
                       Jennifer Radu is a healthcare insider turned AI-integration strategist with over <strong className="text-black">two decades of hands-on medical practice management experience.</strong>
                     </p>
-                    <div className="border-l-4 border-[#B2EBF9] p-6 rounded-r-lg text-[#ce70ff] bg-[#69e3ff]">
+                    <div className="border-l-4 border-[#47d8ff] p-6 rounded-r-lg text-[#ce70ff] bg-[#47d8ff33]">
                       <p className="text-lg italic text-black mb-4">
                         "I started PXC after watching brilliant doctors burn out, talented staff walk out, and clinics lose heart."
                       </p>
@@ -318,7 +333,7 @@ export default function About() {
       <section className="py-20 bg-black">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl sm:text-4xl font-bold mb-6 text-white">
-            Ready to Go From <span className="text-[#FB0000]">Burnout</span> to <span className="text-[#B2EBF9]">Breakthrough</span>?
+            Ready to Go From <span className="text-[#FB0000]">Burnout</span> to <span className="text-[#47d8ff]">Breakthrough</span>?
           </h2>
           <p className="text-lg text-[#AEA1EA] mb-8 max-w-2xl mx-auto">
             Join the growing community of medical practices that have discovered the power of The Unified PXC System.
@@ -338,7 +353,7 @@ export default function About() {
             <Button 
               size="lg" 
               variant="outline" 
-              className="border-[#B2EBF9] text-[#B2EBF9] hover:bg-[#B2EBF9]/10"
+              className="border-[#47d8ff] text-[#47d8ff] hover:bg-[#47d8ff]/10"
               asChild 
               data-testid="button-learn-services"
             >

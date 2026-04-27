@@ -1,18 +1,79 @@
 import { Link } from "wouter";
-import { Mail, Phone, MapPin } from "lucide-react";
+import { Mail, Phone, MapPin, ArrowRight, Sparkles } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { BeamCard } from "@/components/effects/BeamCard";
+import { AuroraBackdrop } from "@/components/effects/AuroraBackdrop";
+import { MagneticButton } from "@/components/effects/MagneticButton";
 
 import _75_75_lOGO from "@assets/75 75 lOGO.png";
 
 export function Footer() {
   return (
     <footer className="bg-black border-t border-white/10 mt-auto">
+      {/* ===== Final Decisive Moment — mega CTA ===== */}
+      <section className="relative py-16 sm:py-20 overflow-hidden border-b border-white/10">
+        <AuroraBackdrop opacity={0.16} />
+        <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <BeamCard>
+            <div className="bg-black/85 rounded-xl p-8 sm:p-12 text-center">
+              <div className="inline-flex items-center gap-2 mb-4 px-3 py-1 rounded-full border border-[#47d8ff]/40 bg-[#47d8ff]/10">
+                <Sparkles className="h-3.5 w-3.5 text-[#47d8ff]" />
+                <span className="text-[10px] uppercase tracking-[0.2em] font-bold text-[#47d8ff]">
+                  Final Decisive Moment
+                </span>
+              </div>
+              <h2
+                className="text-3xl sm:text-4xl md:text-5xl font-black text-white mb-5 leading-tight"
+                style={{ fontFamily: "Nunito, sans-serif" }}
+              >
+                The Practice You Wish You Had Is{" "}
+                <span className="text-[#FB0000]">One Conversation Away.</span>
+              </h2>
+              <p className="text-base sm:text-lg text-[#AEA1EA] max-w-2xl mx-auto mb-8 leading-relaxed">
+                30 free minutes with Jennifer Radu, fCAIOX. No pitch deck. No
+                sales pressure. Just clarity on exactly what's costing you the
+                most — and the precise next step to fix it. Backed by the{" "}
+                <span className="text-[#47d8ff] font-semibold">
+                  Self-Funding Guarantee — Contractual.
+                </span>
+              </p>
+              <div className="flex flex-col sm:flex-row gap-3 justify-center items-center">
+                <MagneticButton>
+                  <Button
+                    size="lg"
+                    className="bg-[#FB0000] hover:bg-[#FB0000] text-white text-base font-extrabold shadow-[0_0_24px_rgba(251,0,0,0.55)] hover:shadow-[0_8px_36px_rgba(251,0,0,0.8)] transition-all duration-200"
+                    style={{ fontFamily: "Nunito, sans-serif" }}
+                    asChild
+                    data-testid="footer-cta-book-session"
+                  >
+                    <Link href="/contact">
+                      Book My Free Strategy Session
+                      <ArrowRight className="ml-2 h-5 w-5" />
+                    </Link>
+                  </Button>
+                </MagneticButton>
+                <Button
+                  size="lg"
+                  variant="outline"
+                  className="border-[#47d8ff] text-[#47d8ff] hover:bg-[#47d8ff]/10"
+                  asChild
+                  data-testid="footer-cta-explore-services"
+                >
+                  <Link href="/services">Explore Services</Link>
+                </Button>
+              </div>
+            </div>
+          </BeamCard>
+        </div>
+      </section>
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
           {/* Company Info */}
           <div className="space-y-4">
-            <img 
-              src={_75_75_lOGO} 
-              alt="Patient Experience Consulting" 
+            <img
+              src={_75_75_lOGO}
+              alt="Patient Experience Consulting"
               className="h-16 w-auto"
             />
             <p className="text-sm text-[#AEA1EA]">
@@ -20,7 +81,7 @@ export function Footer() {
             </p>
             <div className="flex items-center space-x-2 text-sm text-[#AEA1EA]">
               <MapPin className="h-4 w-4 text-[#FB0000]" />
-              <span className="text-[#ff000c]">Serving Central &amp; Southern Florida &amp; Nationwide</span>
+              <span className="text-[#FB0000]">Serving Central &amp; Southern Florida &amp; Nationwide</span>
             </div>
           </div>
 

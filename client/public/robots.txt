@@ -43,3 +43,4 @@ User-agent: DuckDuckBot
 Allow: /
 
 Sitemap: https://patientexperienceconsulting.com/sitemap.xml
+Sitemap: https://www.patientexperienceconsulting.com/sitemap.xml

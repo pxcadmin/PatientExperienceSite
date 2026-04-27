@@ -1,6 +1,8 @@
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { useSEO, breadcrumbJsonLd, SITE_URL } from "@/lib/useSEO";
+import { AnswerCapsule } from "@/components/effects/AnswerCapsule";
+import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import {
   CheckCircle2, ArrowRight, Star, Check, X, ChevronDown, ChevronUp,
   Shield, Award, Brain, Users, Target, Zap, Clock, TrendingUp,
@@ -340,6 +342,10 @@ export default function Services() {
             initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}
             className="max-w-3xl"
           >
+            <Breadcrumbs
+              className="mb-5"
+              items={[{ label: "Services", href: "/services" }]}
+            />
             <Badge className="bg-[#FB0000]/15 text-[#FB0000] border border-[#FB0000]/30 text-xs font-bold px-4 py-1.5 mb-6">
               PXC Offer Stack — The Complete System
             </Badge>
@@ -387,6 +393,14 @@ export default function Services() {
               </Button>
             </div>
             <p className="text-white/35 text-xs mt-4">Jennifer Radu — Fractional Chief AI Experience Officer (fCAIOX)</p>
+
+            <div className="mt-10 max-w-2xl">
+              <AnswerCapsule
+                jsonLdId="services-aeo"
+                question="What services does Patient eXperience Consulting (PXC) offer to medical practices?"
+                answer="PXC offers a full offer stack across five tiers: (1) Practice Clarity & AI Readiness Assessment™ — a paid diagnostic + AI readiness evaluation; (2) PXC IMPACT Blueprint™ — fractional Chief AI Experience Officer (fCAIOX) strategic transformation over 6 months; (3) EXCEL Transformation Partnership™ — comprehensive practice overhaul backed by the Self-Funding Guarantee — Contractual; (4) Practice Professionals Playground™ — a $197/mo healthcare professional community; and (5) AI Blueprint Day™ — a one-day AI integration workshop. All engagements are led by Jennifer Radu, fCAIOX, and serve independent medical practices in Central & Southern Florida and nationwide."
+              />
+            </div>
           </motion.div>
         </div>
       </section>
