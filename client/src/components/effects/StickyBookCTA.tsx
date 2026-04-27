@@ -1,20 +1,60 @@
 import { useEffect, useState } from "react";
-import { Link } from "wouter";
+import { Link, useLocation } from "wouter";
 import { ArrowRight } from "lucide-react";
 
 /**
- * StickyBookCTA — a bottom-right pill that fades in after the user
- * has scrolled ~600px. Always points to /contact for strategy session.
+ * StickyBookCTA — bottom-right pill that fades in after the user has
+ * scrolled ~600px. Auto-hides whenever the contact form is in view (the
+ * user is already at the next step) or when the user is on /contact.
  */
 export function StickyBookCTA() {
-  const [visible, setVisible] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const [contactInView, setContactInView] = useState(false);
+  const [location] = useLocation();
 
   useEffect(() => {
-    const onScroll = () => setVisible(window.scrollY > 600);
+    const onScroll = () => setScrolled(window.scrollY > 600);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  useEffect(() => {
+    if (typeof IntersectionObserver === "undefined") return;
+    let observer: IntersectionObserver | null = null;
+    let raf = 0;
+
+    const attach = () => {
+      const target =
+        document.querySelector("#contact-form") ||
+        document.querySelector("[data-contact-form]") ||
+        document.querySelector("form");
+      if (!target) {
+        raf = window.requestAnimationFrame(attach);
+        return;
+      }
+      observer = new IntersectionObserver(
+        (entries) => {
+          for (const entry of entries) {
+            setContactInView(entry.isIntersecting);
+          }
+        },
+        { rootMargin: "0px", threshold: 0.15 }
+      );
+      observer.observe(target);
+    };
+
+    setContactInView(false);
+    raf = window.requestAnimationFrame(attach);
+
+    return () => {
+      if (raf) window.cancelAnimationFrame(raf);
+      observer?.disconnect();
+    };
+  }, [location]);
+
+  const onContactRoute = location.startsWith("/contact");
+  const visible = scrolled && !contactInView && !onContactRoute;
 
   if (!visible) return null;
 

@@ -397,8 +397,8 @@ export default function Services() {
             <div className="mt-10 max-w-2xl">
               <AnswerCapsule
                 jsonLdId="services-aeo"
-                question="What services does Patient eXperience Consulting (PXC) offer to medical practices?"
-                answer="PXC offers a full offer stack across five tiers: (1) Practice Clarity & AI Readiness Assessment™ — a paid diagnostic + AI readiness evaluation; (2) PXC IMPACT Blueprint™ — fractional Chief AI Experience Officer (fCAIOX) strategic transformation over 6 months; (3) EXCEL Transformation Partnership™ — comprehensive practice overhaul backed by the Self-Funding Guarantee — Contractual; (4) Practice Professionals Playground™ — a $197/mo healthcare professional community; and (5) AI Blueprint Day™ — a one-day AI integration workshop. All engagements are led by Jennifer Radu, fCAIOX, and serve independent medical practices in Central & Southern Florida and nationwide."
+                question="How much does patient experience consulting for medical practices cost — and what's included?"
+                answer="Patient eXperience Consulting (PXC) offers a full offer stack across five tiers with transparent pricing: (1) Practice Clarity & AI Readiness Assessment™ — a paid diagnostic + AI readiness evaluation; (2) PXC IMPACT Blueprint™ — fractional Chief AI Experience Officer (fCAIOX) strategic transformation over 6 months ($2K–$5K total); (3) EXCEL Transformation Partnership™ — comprehensive practice overhaul ($5K–$15K/month) backed by the Self-Funding Guarantee — Contractual: documented savings exceed your investment within 6 months, in writing; (4) Practice Professionals Playground™ community ($197/mo); and (5) AI Blueprint Day™ — a one-day AI integration workshop. Every engagement is led by Jennifer Radu, fCAIOX, and serves independent medical practices in Central & Southern Florida and nationwide."
               />
             </div>
           </motion.div>

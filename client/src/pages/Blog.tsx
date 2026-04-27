@@ -110,8 +110,8 @@ export default function Blog() {
           <div className="mt-10 max-w-3xl mx-auto">
             <AnswerCapsule
               jsonLdId="blog-aeo"
-              question="Where can independent medical practice owners get trustworthy, AI-aware patient experience and practice management insights?"
-              answer="The PXC Insights blog publishes field-tested guidance from Jennifer Radu, fCAIOX — covering staff retention, AI tools for medical practices, leadership development, no-show recovery, and patient satisfaction strategies that have actually worked inside Florida medical practices over 20+ years. Every article is written for independent and small-to-mid-size practices, not hospital systems."
+              question="What are the most effective patient experience strategies for independent medical practices in 2026?"
+              answer="The most effective 2026 patient experience strategies for independent medical practices combine AI-powered automation (smart scheduling, intelligent triage, no-show recovery) with human-centered staff retention frameworks and leadership development. The PXC Insights blog — written by Jennifer Radu, fCAIOX — publishes field-tested playbooks covering staff retention, AI tools for medical practices, leadership development, no-show recovery, and patient satisfaction strategies that have actually worked inside Florida medical practices over 20+ years. Every article is written for independent and small-to-mid-size practices, not hospital systems."
             />
           </div>
         </div>

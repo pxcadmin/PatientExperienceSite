@@ -476,6 +476,54 @@ export default function Contact() {
         name: "Contact PXC — Book Your Strategy Session",
         url: "https://patientexperienceconsulting.com/contact",
       },
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "@id": "https://patientexperienceconsulting.com/about#jennifer-radu",
+        name: "Jennifer Radu",
+        givenName: "Jennifer",
+        familyName: "Radu",
+        honorificSuffix: "CPPM, fCAIOX",
+        jobTitle: "Founder & Fractional Chief AI Experience Officer (fCAIOX)",
+        worksFor: { "@id": "https://patientexperienceconsulting.com/#organization" },
+        url: "https://patientexperienceconsulting.com/about",
+        image: "https://patientexperienceconsulting.com/jennifer-radu.jpg",
+        sameAs: [
+          "https://www.linkedin.com/in/jenniferradu/",
+          "https://patientexperienceconsulting.com/about",
+        ],
+        knowsAbout: [
+          "Medical practice management",
+          "Patient experience transformation",
+          "AI integration for healthcare",
+          "Healthcare leadership development",
+          "Staff retention",
+          "Fractional Chief AI Experience Officer",
+        ],
+        hasCredential: [
+          {
+            "@type": "EducationalOccupationalCredential",
+            name: "Certified Physician Practice Manager (CPPM)",
+            credentialCategory: "Professional Certification",
+            recognizedBy: { "@type": "Organization", name: "American Academy of Professional Coders (AAPC)" },
+          },
+        ],
+        alumniOf: [
+          {
+            "@type": "EducationalOrganization",
+            name: "American Academy of Professional Coders (AAPC)",
+            url: "https://www.aapc.com/",
+          },
+        ],
+        contactPoint: {
+          "@type": "ContactPoint",
+          contactType: "Customer Service",
+          telephone: "+1-941-239-2309",
+          email: "impact@patientexperienceconsulting.com",
+          areaServed: "US",
+          availableLanguage: ["English"],
+        },
+      },
     ],
   });
 
@@ -638,8 +686,8 @@ export default function Contact() {
           <div className="mt-10 max-w-3xl mx-auto">
             <AnswerCapsule
               jsonLdId="contact-aeo"
-              question="How do I book a free strategy session with PXC and what should I expect?"
-              answer="Submit the contact form on this page (name, email, phone, practice name, inquiry type, and a short message), or call (941) 239-2309, or email impact@patientexperienceconsulting.com. Within one business day Jennifer Radu's team will reach out to schedule a 30-minute complimentary strategy session — no credit card, no pitch deck. On the call you'll get clarity on exactly what's costing your practice the most and the precise next step. Sessions are available virtually or in person across Central and Southern Florida and nationwide."
+              question="How do I book a free patient experience strategy session for my medical practice?"
+              answer="Submit the contact form on this page (name, email, phone, practice name, inquiry type, and a short message), or call (941) 239-2309, or email impact@patientexperienceconsulting.com. Within one business day Jennifer Radu's team will reach out to schedule a 30-minute complimentary patient experience strategy session — no credit card, no pitch deck. On the call you'll get clarity on exactly what's costing your practice the most in patient retention and staff turnover and the precise next step. Sessions are available virtually or in person across Central and Southern Florida and nationwide."
             />
           </div>
         </div>

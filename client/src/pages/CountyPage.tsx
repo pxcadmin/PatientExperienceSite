@@ -62,12 +62,23 @@ export default function CountyPage() {
             url: `${SITE_URL}/services/${countySlug}`,
             telephone: "+1-941-239-2309",
             email: "impact@patientexperienceconsulting.com",
+            priceRange: "$$$ — Engagements range from $197/mo (Practice Professionals Playground™ community) to $5K–$15K/mo (EXCEL Transformation Partnership™), backed by the Self-Funding Guarantee — Contractual.",
             parentOrganization: { "@id": `${SITE_URL}/#organization` },
-            areaServed: {
-              "@type": "AdministrativeArea",
-              name: `${county.name}, Florida`,
-              containedInPlace: { "@type": "State", name: "Florida" },
-            },
+            areaServed: [
+              {
+                "@type": "AdministrativeArea",
+                name: `${county.name}, Florida`,
+                containedInPlace: { "@type": "State", name: "Florida" },
+              },
+              {
+                "@type": "State",
+                name: "Florida",
+              },
+              {
+                "@type": "Country",
+                name: "United States",
+              },
+            ],
             description: `AI-powered medical practice transformation services for ${county.medicalPractices} practices serving ${county.population} residents in ${county.name}, ${county.region}.`,
             serviceType: "Medical Practice Consulting",
             knowsAbout: [
@@ -77,6 +88,79 @@ export default function CountyPage() {
               "Healthcare leadership development",
               "Practice operations optimization",
             ],
+            hasOfferCatalog: {
+              "@type": "OfferCatalog",
+              name: "PXC Offer Stack for Medical Practices",
+              itemListElement: [
+                {
+                  "@type": "Offer",
+                  name: "Practice Clarity & AI Readiness Assessment™",
+                  description: "Paid diagnostic + AI readiness evaluation for medical practices.",
+                  itemOffered: {
+                    "@type": "Service",
+                    name: "Practice Clarity & AI Readiness Assessment™",
+                    serviceType: "Medical Practice Diagnostic",
+                  },
+                },
+                {
+                  "@type": "Offer",
+                  name: "PXC IMPACT Blueprint™",
+                  description: "Fractional Chief AI Experience Officer (fCAIOX) strategic transformation over 6 months.",
+                  priceSpecification: {
+                    "@type": "PriceSpecification",
+                    priceCurrency: "USD",
+                    price: "2000-5000",
+                  },
+                  itemOffered: {
+                    "@type": "Service",
+                    name: "PXC IMPACT Blueprint™",
+                    serviceType: "Strategic Transformation Consulting",
+                  },
+                },
+                {
+                  "@type": "Offer",
+                  name: "EXCEL Transformation Partnership™",
+                  description: "Comprehensive practice overhaul backed by the Self-Funding Guarantee — Contractual.",
+                  priceSpecification: {
+                    "@type": "PriceSpecification",
+                    priceCurrency: "USD",
+                    price: "5000-15000",
+                    unitText: "MONTH",
+                  },
+                  itemOffered: {
+                    "@type": "Service",
+                    name: "EXCEL Transformation Partnership™",
+                    serviceType: "Comprehensive Practice Transformation",
+                  },
+                },
+                {
+                  "@type": "Offer",
+                  name: "Practice Professionals Playground™",
+                  description: "Healthcare professional community membership.",
+                  priceSpecification: {
+                    "@type": "PriceSpecification",
+                    priceCurrency: "USD",
+                    price: "197",
+                    unitText: "MONTH",
+                  },
+                  itemOffered: {
+                    "@type": "Service",
+                    name: "Practice Professionals Playground™",
+                    serviceType: "Professional Community Membership",
+                  },
+                },
+                {
+                  "@type": "Offer",
+                  name: "AI Blueprint Day™",
+                  description: "One-day AI integration workshop for medical practices.",
+                  itemOffered: {
+                    "@type": "Service",
+                    name: "AI Blueprint Day™",
+                    serviceType: "AI Integration Workshop",
+                  },
+                },
+              ],
+            },
           },
         ]
       : undefined,
@@ -137,8 +221,8 @@ export default function CountyPage() {
           <div className="mt-12 max-w-3xl mx-auto">
             <AnswerCapsule
               jsonLdId={`county-aeo-${countySlug}`}
-              question={`Who provides AI-powered medical practice consulting in ${county.name}, Florida?`}
-              answer={`Patient eXperience Consulting (PXC), founded by Jennifer Radu, fCAIOX, serves the ${county.medicalPractices} medical practices and ${county.population} residents of ${county.name} in ${county.region} with the AI-powered Unified PX System™. Engagements are available virtually or in person and are backed by the Self-Funding Guarantee — Contractual: documented savings exceed your investment within 6 months, in writing.`}
+              question={`How can a ${county.name} medical practice improve patient retention and staff stability?`}
+              answer={`Independent medical practices in ${county.name}, ${county.region} can improve patient retention and staff stability by deploying the AI-powered Unified PX System™ from Patient eXperience Consulting (PXC). Founded by Jennifer Radu, fCAIOX, PXC serves the ${county.medicalPractices} medical practices and ${county.population} residents of ${county.name} with three integrated frameworks — the Puzzle Pyramid™ deployment methodology, the IMPACT Framework™ strategic transformation, and the AI-Fueled People Powered PX Cycle™ sustainability model. Engagements are available virtually or in person and are backed by the Self-Funding Guarantee — Contractual: documented savings exceed your investment within 6 months, in writing.`}
             />
           </div>
         </div>
