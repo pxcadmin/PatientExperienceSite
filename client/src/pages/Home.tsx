@@ -178,10 +178,6 @@ export default function Home() {
                     "That moment is exactly why Patient eXperience Consulting exists."
                   </p>
                 </div>
-                <p className="text-[17px]">
-                  I'm Jennifer Radu — and for 20+ years I've been inside the walls of independent medical practices, building systems, training teams, and turning operational chaos into{" "}
-                  <span className="text-white font-bold font-body">thriving, scalable, patient-centered practices.</span>
-                </p>
               </div>
 
               {/* Trust badges — single horizontal row at desktop (lg:grid-cols-6) */}
@@ -348,6 +344,17 @@ export default function Home() {
                     <p className="text-white font-black text-sm" style={{ fontFamily: 'Nunito, sans-serif' }}>Jennifer Radu, CPPM</p>
                     <p className="text-[#47d8ff] text-xs">Fractional Chief AI Experience Officer (fCAIOX)</p>
                   </motion.div>
+
+                  {/* Jennifer intro caption — sits directly under image, on top of orbiting rings + red square */}
+                  <div
+                    className="absolute left-1/2 -translate-x-1/2 -bottom-44 sm:-bottom-48 w-[360px] sm:w-[460px] text-center px-3"
+                    style={{ zIndex: 30 }}
+                    data-testid="text-jennifer-intro"
+                  >
+                    <p className="text-white text-base sm:text-lg leading-snug" style={{ fontFamily: '"La Belle Aurore", cursive' }}>
+                      I'm Jennifer Radu — and for 20+ years I've been inside the walls of independent medical practices, building systems, training teams, and turning operational chaos into thriving, scalable, patient-centered practices.
+                    </p>
+                  </div>
                 </div>
 
               </div>
