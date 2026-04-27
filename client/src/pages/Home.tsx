@@ -706,30 +706,33 @@ export default function Home() {
               { quote: "Jennifer's approach is nothing like any consultant I've worked with. She doesn't hand you a deck and disappear. She's in it with you — training your team, fixing the workflows, and making sure everything sticks. Our no-show rate dropped from 22% to under 7% in 90 days.", name: "Office Manager", role: "Multi-Provider Family Practice, Sarasota", stars: 5 },
               { quote: "The AI tools Jennifer introduced have saved our administrative team almost 10 hours a week. But more than that, the culture shift has been profound. My staff is proud of where they work now. That's something no EHR upgrade can give you.", name: "Dr. C. Rivera", role: "Pediatric Practice, Miami-Dade County", stars: 5 },
               { quote: "I was skeptical about another consulting engagement after two previous failures. But Jennifer's Unified PXC System is different — it's built for real practices with real constraints. Six months later, we've retained 94% of our staff and our Google rating went from 3.6 to 4.8. The ROI has been extraordinary.", name: "Practice Administrator", role: "Specialty Clinic, Palm Beach County", stars: 5, featured: true },
-            ].map(({ quote, name, role, stars, featured }, i) => (
+            ].map(({ quote, name, role, stars }, i) => (
               <motion.div
                 key={i}
                 initial={{ opacity: 0, y: 25 }} whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-40px" }} transition={{ duration: 0.5, delay: i * 0.1 }}
+                className="h-full"
               >
-                <Card
-                  className={`card-glow-lilac h-full border transition-all duration-300 ${featured ? "border-[#47d8ff]/40 bg-[#47d8ff]/5" : "border-[#AEA1EA]/20 bg-black"}`}
-                  data-testid={`testimonial-card-${i}`}
-                >
-                  <CardContent className="pt-6 h-full flex flex-col">
-                    <div className="flex gap-0.5 mb-4">
-                      {Array.from({ length: stars }).map((_, j) => (
-                        <Star key={j} className="h-4 w-4 text-[#FB0000] fill-[#FB0000]" />
-                      ))}
-                    </div>
-                    <Quote className="h-6 w-6 text-[#AEA1EA]/40 mb-3" />
-                    <p className="text-white/85 text-sm leading-relaxed flex-grow italic">{quote}</p>
-                    <div className="mt-6 pt-4 border-t border-white/10">
-                      <p className="text-white font-bold text-sm">{name}</p>
-                      <p className="text-[#AEA1EA] text-xs">{role}</p>
-                    </div>
-                  </CardContent>
-                </Card>
+                <BeamCard cyan className="h-full">
+                  <Card
+                    className="h-full border-0 bg-black"
+                    data-testid={`testimonial-card-${i}`}
+                  >
+                    <CardContent className="pt-6 h-full flex flex-col">
+                      <div className="flex gap-0.5 mb-4">
+                        {Array.from({ length: stars }).map((_, j) => (
+                          <Star key={j} className="h-4 w-4 text-[#FB0000] fill-[#FB0000]" />
+                        ))}
+                      </div>
+                      <Quote className="h-6 w-6 text-[#AEA1EA]/40 mb-3" />
+                      <p className="text-white/85 text-sm leading-relaxed flex-grow italic">{quote}</p>
+                      <div className="mt-6 pt-4 border-t border-white/10">
+                        <p className="text-white font-bold text-sm">{name}</p>
+                        <p className="text-[#AEA1EA] text-xs">{role}</p>
+                      </div>
+                    </CardContent>
+                  </Card>
+                </BeamCard>
               </motion.div>
             ))}
           </div>
