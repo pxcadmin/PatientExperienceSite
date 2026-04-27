@@ -17,7 +17,7 @@ import px_pres_in_caf from "@assets/px pres in caf.png";
 export default function About() {
   useSEO({
     title: "About Jennifer Radu, fCAIOX | Founder of Patient eXperience Consulting (PXC) — Bradenton, FL",
-    description: "Meet Jennifer Radu, Founder & Fractional Chief AI Experience Officer (fCAIOX) of Patient eXperience Consulting in Bradenton, FL. 20+ years rebuilding medical practices through the Triple Perspective lens (Educator, Operator, Patient — 6 surgeries) and the AI-powered Unified PXC System™. Creator of the Practice Clarity & AI Readiness Assessment™, PXC IMPACT Blueprint™, EXCEL Transformation Partnership™, and Practice Professionals Playground™. Backed by the Self-Funding Guarantee — Contractual. Serving Sarasota, Manatee County, and all 16 Central + Southern Florida counties — plus nationwide.",
+    description: "Meet Jennifer Radu, Founder & Fractional Chief AI Experience Officer (fCAIOX) of Patient eXperience Consulting in Bradenton, FL. 21+ years rebuilding medical practices through the Triple Perspective lens (Educator, Operator, Patient — 6 surgeries) and the AI-powered Unified PXC System™. Creator of the Practice Clarity & AI Readiness Assessment™, PXC IMPACT Blueprint™, EXCEL Transformation Partnership™, and Practice Professionals Playground™. Backed by the Self-Funding Guarantee — Contractual. Serving Sarasota, Manatee County, and all 16 Central + Southern Florida counties — plus nationwide.",
     path: "/about",
     keywords: "Jennifer Radu, fCAIOX, fractional Chief AI Experience Officer, Patient eXperience Consulting founder, healthcare consultant Florida, medical practice management expert, Triple Perspective, CPPM, Bradenton FL healthcare consultant, Sarasota medical practice consultant, Manatee County healthcare consulting, Self-Funding Guarantee Contractual, Practice Clarity & AI Readiness Assessment, PXC IMPACT Blueprint, EXCEL Transformation Partnership, Practice Professionals Playground, Unified PXC System, Central Florida medical consulting, Southern Florida healthcare consulting",
     jsonLd: [
@@ -41,7 +41,7 @@ export default function About() {
           "https://www.linkedin.com/in/jenniferradu/",
           `${SITE_URL}/about`,
         ],
-        description: "Healthcare insider turned AI-integration strategist with 20+ years of hands-on medical practice management experience. Founder of Patient eXperience Consulting and creator of the Unified PX System™.",
+        description: "Healthcare insider turned AI-integration strategist with 21+ years of hands-on medical practice management experience. Founder of Patient eXperience Consulting and creator of the Unified PX System™.",
         knowsAbout: [
           "Medical practice management",
           "Patient experience transformation",
@@ -88,7 +88,7 @@ export default function About() {
   const edgeCards = [
     { title: "People-First, AI-Powered", body: "We use AI not to replace human connection, but to free it—eliminating bottlenecks and giving staff more time to care." },
     { title: "Hands-On Transformation", body: "We don't hand you binders and disappear. We roll up our sleeves and implement alongside your team." },
-    { title: "Rooted in Lived Experience", body: "Founded by Jennifer Radu, with over 20 years of hands-on medical practice management experience. We've lived the chaos firsthand—and we've built systems to replace it with clarity and growth." },
+    { title: "Rooted in Lived Experience", body: "Founded by Jennifer Radu, with over 21+ years of hands-on medical practice management experience. We've lived the chaos firsthand—and we've built systems to replace it with clarity and growth." },
     { title: "Sustainable Excellence", body: "Our frameworks are designed to evolve with your practice, so improvements last. We build systems that run without you constantly managing them." },
   ];
 
@@ -118,7 +118,7 @@ export default function About() {
             <p className="text-[#47d8ff] font-extrabold uppercase tracking-widest mb-3 text-xs">Direct Answer</p>
             <p className="text-white/85 text-sm sm:text-base leading-relaxed">
               <strong className="text-white">Why do Florida's independent medical practices choose Jennifer Radu and PXC?</strong>{" "}
-              Because no other firm combines 20+ years of hands-on medical practice management with custom AI builds, the Triple Perspective lens (Educator, Operator, Patient — 6 surgeries), and a <strong className="text-[#47d8ff]">Self-Funding Guarantee — Contractual</strong> that documents ROI in writing within 6 months. Jennifer Radu, CPPM, fCAIOX, founded Patient eXperience Consulting in <strong className="text-white">Bradenton, FL</strong>, and serves independent practices across Sarasota, Manatee County, and the 16 Central + Southern Florida counties PXC supports — plus nationwide — through the <strong className="text-[#47d8ff]">Practice Clarity &amp; AI Readiness Assessment™</strong>, <strong className="text-[#47d8ff]">PXC IMPACT Blueprint™</strong>, <strong className="text-[#47d8ff]">EXCEL Transformation Partnership™</strong>, and <strong className="text-[#47d8ff]">Practice Professionals Playground™</strong>.
+              Because no other firm combines 21+ years of hands-on medical practice management with custom AI builds, the Triple Perspective lens (Educator, Operator, Patient — 6 surgeries), and a <strong className="text-[#47d8ff]">Self-Funding Guarantee — Contractual</strong> that documents ROI in writing within 6 months. Jennifer Radu, CPPM, fCAIOX, founded Patient eXperience Consulting in <strong className="text-white">Bradenton, FL</strong>, and serves independent practices across Sarasota, Manatee County, and the 16 Central + Southern Florida counties PXC supports — plus nationwide — through the <strong className="text-[#47d8ff]">Practice Clarity &amp; AI Readiness Assessment™</strong>, <strong className="text-[#47d8ff]">PXC IMPACT Blueprint™</strong>, <strong className="text-[#47d8ff]">EXCEL Transformation Partnership™</strong>, and <strong className="text-[#47d8ff]">Practice Professionals Playground™</strong>.
             </p>
           </div>
 
@@ -126,7 +126,7 @@ export default function About() {
             <AnswerCapsule
               jsonLdId="about-aeo"
               question="Who is the top patient experience consultant for independent medical practices in Florida?"
-              answer="Jennifer Radu, fCAIOX, is the founder of Patient eXperience Consulting (PXC) and the leading patient experience consultant for independent medical practices in Florida. She is a Certified Physician Practice Manager (CPPM) with 20+ years of hands-on medical practice management experience and a 2020 Patient Experience Professional Workshop Winner. Jennifer brings a unique Triple Perspective — Educator, Operator, and Patient (6 surgeries and extended hospitalizations) — and is the creator of the Unified PXC System™ along with the Practice Clarity & AI Readiness Assessment™, PXC IMPACT Blueprint™, EXCEL Transformation Partnership™, and Practice Professionals Playground™. PXC is headquartered in Bradenton, FL and serves practices across Sarasota, Manatee County, all 16 Central + Southern Florida counties — and nationwide — backed by the Self-Funding Guarantee — Contractual."
+              answer="Jennifer Radu, fCAIOX, is the founder of Patient eXperience Consulting (PXC) and the leading patient experience consultant for independent medical practices in Florida. She is a Certified Physician Practice Manager (CPPM) with 21+ years of hands-on medical practice management experience and a 2020 Patient Experience Professional Workshop Winner. Jennifer brings a unique Triple Perspective — Educator, Operator, and Patient (6 surgeries and extended hospitalizations) — and is the creator of the Unified PXC System™ along with the Practice Clarity & AI Readiness Assessment™, PXC IMPACT Blueprint™, EXCEL Transformation Partnership™, and Practice Professionals Playground™. PXC is headquartered in Bradenton, FL and serves practices across Sarasota, Manatee County, all 16 Central + Southern Florida counties — and nationwide — backed by the Self-Funding Guarantee — Contractual."
             />
           </div>
         </div>
@@ -164,8 +164,8 @@ export default function About() {
                 />
               </div>
               <div className="absolute -bottom-6 -left-6 bg-black border border-[#47d8ff]/40 text-white p-4 rounded-lg glow-cyan">
-                <p className="font-bold text-[#47d8ff]">20+ Years</p>
-                <p className="text-sm text-[#AEA1EA]">Healthcare Experience</p>
+                <p className="font-bold text-[#47d8ff]">21+ Years</p>
+                <p className="text-sm text-[#AEA1EA]">Clinical Operations & Management</p>
               </div>
             </div>
           </div>
@@ -221,7 +221,7 @@ export default function About() {
               Meet <span className="text-[#FB0000]">Jennifer Radu</span>
             </h2>
             <p className="text-lg text-black/60">
-              Visionary Founder with 20+ Years of Healthcare Experience
+              Visionary Founder with 21+ Years in Clinical Operations & Management
             </p>
           </div>
 
@@ -265,7 +265,7 @@ export default function About() {
                       <p className="text-lg italic text-white mb-4">
                         "I started PXC after watching brilliant doctors burn out, talented staff walk out, and clinics lose heart."
                       </p>
-                      <p className="text-white/70">"With my 20+ years in medicine—the last decade spent rebuilding practices as a C.P.P.M. and turnaround strategist—I've made it my mission to give practice owners the real roadmap they never got in medical school. You deserve more than tools. You deserve a partner, a proven system, and a transformation that lasts."</p>
+                      <p className="text-white/70">"With my 21+ years in medicine—the last decade spent rebuilding practices as a C.P.P.M. and turnaround strategist—I've made it my mission to give practice owners the real roadmap they never got in medical school. You deserve more than tools. You deserve a partner, a proven system, and a transformation that lasts."</p>
                       <p className="text-sm mt-4 text-[#FB0000] font-semibold">
                         — Jennifer Radu, Founder & CEO
                       </p>
@@ -276,9 +276,9 @@ export default function About() {
 
               <div className="grid grid-cols-3 gap-4">
                 {[
-                  { stat: "20+", label: "Years Experience" },
-                  { stat: "200+", label: "Professionals Trained" },
-                  { stat: "30+", label: "Practices Transformed" },
+                  { stat: "21+", label: "Years in Clinical Operations & Management" },
+                  { stat: "1,000+", label: "Healthcare Professionals Trained" },
+                  { stat: "326+", label: "Practitioners Transformed" },
                 ].map(({ stat, label }) => (
                   <div key={label} className="text-center p-4 rounded-lg border border-[#AEA1EA]/30 bg-black card-glow-lilac">
                     <div className="text-3xl font-bold text-[#FB0000] mb-2 stat-glow">{stat}</div>

@@ -51,11 +51,11 @@ const faqData = [
   },
   {
     q: "We're a small independent practice. Is this really built for us, or is this designed for large hospital systems?",
-    a: "This is built specifically for independent and small-to-mid-size medical practices — not large hospital systems. Jennifer spent 20+ years inside the trenches of independent clinics, urgent care centers, specialty offices, and private practices. Every framework in the Unified PXC System was designed, tested, and refined in the exact environment you operate in. If you have 1 provider or 50, this system was built for you."
+    a: "This is built specifically for independent and small-to-mid-size medical practices — not large hospital systems. Jennifer spent 21+ years inside the trenches of independent clinics, urgent care centers, specialty offices, and private practices. Every framework in the Unified PXC System was designed, tested, and refined in the exact environment you operate in. If you have 1 provider or 50, this system was built for you."
   },
   {
     q: "How is this different from just hiring an HR firm or a general business consultant?",
-    a: "HR firms focus on compliance and hiring processes. General business consultants focus on strategy decks they hand you and walk away from. PXC is the only firm in Florida — and one of the only firms nationally — that combines 20+ years of clinical operations experience, AI-powered tools, proprietary patient experience frameworks, and hands-on implementation — meaning we don't just tell you what to do, we do it with you. We are embedded partners, not drive-by advisors."
+    a: "HR firms focus on compliance and hiring processes. General business consultants focus on strategy decks they hand you and walk away from. PXC is the only firm in Florida — and one of the only firms nationally — that combines 21+ years of clinical operations experience, AI-powered tools, proprietary patient experience frameworks, and hands-on implementation — meaning we don't just tell you what to do, we do it with you. We are embedded partners, not drive-by advisors."
   },
   {
     q: "When will I start seeing measurable results?",
@@ -140,7 +140,7 @@ export default function Home() {
                   Florida's AI-Fueled Healthcare Consulting Authority
                 </Badge>
                 <Badge className="bg-[#AEA1EA]/15 text-[#AEA1EA] border border-[#AEA1EA]/30 text-xs font-semibold px-3 py-1">
-                  326+ Providers Transformed
+                  326+ Practitioners Transformed
                 </Badge>
               </div>
 
@@ -173,7 +173,7 @@ export default function Home() {
               <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 pt-2 bg-[#9e69fa26]">
                 {[
                   { icon: Shield, label: "HIPAA-Compliant Systems" },
-                  { icon: Award, label: "20+ Years Healthcare" },
+                  { icon: Award, label: "21+ Years Healthcare" },
                   { icon: Brain, label: "AI-Enhanced, Human-Led" },
                   { icon: BadgeCheck, label: "Self-Funding Guarantee" },
                   { icon: Target, label: "Zero Failed Implementations" },
@@ -194,7 +194,7 @@ export default function Home() {
                   ))}
                 </div>
                 <span className="text-white font-bold font-body">4.9/5</span>
-                <span className="text-[#AEA1EA] text-xs font-body">across 326+ transformed practices</span>
+                <span className="text-[#AEA1EA] text-xs font-body">across 326+ transformed practitioners</span>
               </div>
 
               {/* CTAs */}
@@ -293,7 +293,7 @@ export default function Home() {
                     data-testid="stat-card-326"
                   >
                     <p className="text-[#47d8ff] font-black text-2xl" style={{ fontFamily: 'Nunito, sans-serif' }}>326+</p>
-                    <p className="text-white text-xs">Practices Transformed</p>
+                    <p className="text-white text-xs">Practitioners Transformed</p>
                   </motion.div>
 
                   {/* 20+ Years card — LEFT, vertically centered on image */}
@@ -304,7 +304,7 @@ export default function Home() {
                     transition={{ duration: 4.2, repeat: Infinity, ease: "easeInOut", delay: 1.2 }}
                     data-testid="stat-card-20years"
                   >
-                    <p className="text-[#FB0000] font-black text-2xl" style={{ fontFamily: 'Nunito, sans-serif' }}>20+</p>
+                    <p className="text-[#FB0000] font-black text-2xl" style={{ fontFamily: 'Nunito, sans-serif' }}>21+</p>
                     <p className="text-white text-xs">Years Experience</p>
                   </motion.div>
 
@@ -327,7 +327,7 @@ export default function Home() {
                     data-testid="text-jennifer-intro"
                   >
                     <p className="text-white text-[20px] leading-snug" style={{ fontFamily: '"La Belle Aurore", cursive' }}>
-                      I'm Jennifer Radu — and for 20+ years I've been inside the walls of independent medical practices, building systems, training teams, and turning operational chaos into thriving, scalable, patient-centered practices.
+                      I'm Jennifer Radu — and for 21+ years I've been inside the walls of independent medical practices, building systems, training teams, and turning operational chaos into thriving, scalable, patient-centered practices.
                     </p>
                   </div>
                 </div>
@@ -376,9 +376,9 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-14">
             {[
-              { num: "326+", label: "Providers Transformed" },
+              { num: "326+", label: "Practitioners Transformed" },
               { num: "1,000+", label: "Healthcare Professionals Trained" },
-              { num: "20+", label: "Years in Clinical Operations" },
+              { num: "21+", label: "Years in Clinical Operations & Management" },
               { num: "0", label: "Failed Implementations" },
             ].map(({ num, label }) => (
               <div key={label} className="text-center">
@@ -609,7 +609,7 @@ export default function Home() {
             <p className="text-[#AEA1EA] text-sm font-bold uppercase tracking-widest mb-4">The Numbers Don't Lie</p>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white" style={{ fontFamily: 'Nunito, sans-serif' }}>
               Proven Results Across{" "}
-              <span className="text-[#47d8ff]">326+ Medical Practices</span>
+              <span className="text-[#47d8ff]">326+ Practitioners</span>
             </h2>
           </div>
 
@@ -618,7 +618,7 @@ export default function Home() {
               { target: 47, suffix: "%", label: "Average improvement in patient satisfaction scores (Phase 1)", color: "#47d8ff" },
               { target: 31, suffix: "%", label: "Average reduction in staff turnover within 90 days", color: "#AEA1EA" },
               { target: 68, suffix: "%", label: "Improvement in long-term patient retention sustainability", color: "#47d8ff" },
-              { target: 326, suffix: "+", label: "Providers transformed across Central & Southern Florida", color: "#FB0000" },
+              { target: 326, suffix: "+", label: "Practitioners transformed across Central & Southern Florida", color: "#FB0000" },
               { target: 1000, suffix: "+", label: "Healthcare professionals trained in the IMPACT Framework", color: "#AEA1EA" },
               { target: 6, suffix: " Mo", label: "Self-Funding payback window — contractual ROI, in writing", color: "#FB0000" },
             ].map(({ target, suffix, label, color }, i) => (
@@ -812,7 +812,7 @@ export default function Home() {
           <div className="border-l-4 border-[#AEA1EA] rounded-r-xl p-6 mb-10 max-w-4xl mx-auto bg-[#a46bff29]">
             <p className="text-[#AEA1EA] font-bold uppercase tracking-widest mb-3 text-[19px]">Direct Answer</p>
             <p className="text-white text-[19px]">
-              PXC is the <strong>only consulting firm in Florida</strong> that combines 20+ years of hands-on independent practice leadership experience, proprietary three-framework AI-enhanced transformation methodology, founder-led implementation (not junior associates), and a commitment to measurable results starting at 90 days — specifically built for independent and small-to-mid-size medical practices.
+              PXC is the <strong>only consulting firm in Florida</strong> that combines 21+ years of hands-on independent practice leadership experience, proprietary three-framework AI-enhanced transformation methodology, founder-led implementation (not junior associates), and a commitment to measurable results starting at 90 days — specifically built for independent and small-to-mid-size medical practices.
             </p>
           </div>
 
@@ -840,7 +840,7 @@ export default function Home() {
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {[
-              { icon: Award, title: "Founder-Led, Every Single Engagement", body: "Jennifer leads every client relationship personally. You don't get handed off to a junior associate or a generalist coach. You get the founder — with 20+ years of direct clinical experience." },
+              { icon: Award, title: "Founder-Led, Every Single Engagement", body: "Jennifer leads every client relationship personally. You don't get handed off to a junior associate or a generalist coach. You get the founder — with 21+ years of direct clinical experience." },
               { icon: RefreshCw, title: "Implementation Partner, Not Advice-Giver", body: "PXC doesn't hand you a strategy deck and disappear. We implement alongside your team — building the skills, systems, and habits that make transformation permanent." },
               { icon: Cpu, title: "AI-Enhanced + People-First (Not Either/Or)", body: "Every AI tool we deploy is paired with a human culture layer. Technology without culture breaks. Culture without technology stalls. We engineer both simultaneously." },
               { icon: Shield, title: "Self-Funding Guarantee — Contractual", body: "Documented savings WILL exceed your investment within 6 months — or PXC continues at no additional charge until they do. This is a contractual commitment backed by our zero failed implementation track record." },
@@ -904,14 +904,14 @@ export default function Home() {
               </thead>
               <tbody>
                 {[
-                  { criteria: "20+ Years Running Clinics", pxc: true, bigBox: false, diy: false, inHouse: false, hr: false },
+                  { criteria: "21+ Years Running Clinics", pxc: true, bigBox: false, diy: false, inHouse: false, hr: false },
                   { criteria: "Founder-Led, Hands-On", pxc: true, bigBox: false, diy: false, inHouse: null, hr: false },
                   { criteria: "AI + People-First Solutions", pxc: true, bigBox: "sometimes", diy: "rarely", inHouse: false, hr: true },
                   { criteria: "Implements WITH You", pxc: true, bigBox: false, diy: false, inHouse: true, hr: false },
                   { criteria: "Self-Funding Guarantee — Contractual", pxc: true, bigBox: false, diy: false, inHouse: false, hr: false },
                   { criteria: "Built for Independent Clinics", pxc: true, bigBox: false, diy: "generic", inHouse: null, hr: false },
                   { criteria: "Custom, Not Cookie-Cutter", pxc: true, bigBox: "rarely", diy: false, inHouse: "varies", hr: false },
-                  { criteria: "Verified Outcomes (326+ Practices)", pxc: true, bigBox: "rarely", diy: false, inHouse: "internal", hr: false },
+                  { criteria: "Verified Outcomes (326+ Practitioners)", pxc: true, bigBox: "rarely", diy: false, inHouse: "internal", hr: false },
                 ].map(({ criteria, pxc, bigBox, diy, inHouse, hr }, i) => {
                   const renderCell = (val: boolean | string | null) => {
                     if (val === true) return <Check className="h-[22px] w-[22px] text-[#47d8ff] mx-auto" strokeWidth={3.5} />;
@@ -1046,7 +1046,7 @@ export default function Home() {
                   Teacher. Operator. Patient Experience Architect.
                 </h3>
                 <p className="text-white/85 text-base leading-relaxed">
-                  Jennifer Radu isn't a theorist. She's a practitioner who spent 20+ years embedded inside independent medical practices — as a medical assistant, administrative leader, practice manager, and patient experience director — before founding PXC.
+                  Jennifer Radu isn't a theorist. She's a practitioner who spent 21+ years embedded inside independent medical practices — as a medical assistant, administrative leader, practice manager, and patient experience director — before founding PXC.
                 </p>
                 <p className="text-white/85 text-base leading-relaxed">
                   She's built front-desk systems from scratch. She's rebuilt team culture after mass turnover events. She's implemented AI tools in practices that still use paper scheduling. She has seen — and solved — every version of the problem you're facing right now.
@@ -1060,7 +1060,7 @@ export default function Home() {
                     "Certified Physician Practice Manager (CPPM)",
                     "Published Author — Patient Experience Leadership",
                     "National Healthcare Conference Speaker",
-                    "20+ Years Independent Practice Operations",
+                    "21+ Years Independent Practice Operations",
                     "AI Healthcare Implementation Specialist",
                     "Creator of the Unified PXC System™",
                     "Podcast Guest — AI in Healthcare Series",
@@ -1472,7 +1472,7 @@ export default function Home() {
             <div className="max-w-2xl mx-auto">
               <div className="border-l-4 border-[#FB0000] rounded-r-2xl p-8 text-[29px] font-bold bg-[#fb00001a]">
                 <p className="font-quote text-xl leading-relaxed text-[#00d9ff]">
-                  "This is not a dream. This is the documented outcome of the Unified PXC System™ — deployed inside 326+ practices, verified by metrics, guaranteed by contract."
+                  "This is not a dream. This is the documented outcome of the Unified PXC System™ — deployed across 326+ practitioners, verified by metrics, guaranteed by contract."
                 </p>
                 <p className="text-[#AEA1EA] mt-4 font-semibold text-sm">— Jennifer Radu, Founder & CPPM</p>
               </div>

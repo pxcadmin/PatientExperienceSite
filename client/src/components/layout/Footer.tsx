@@ -182,12 +182,12 @@ export function Footer() {
         <div className="border-t border-white/10 pt-8 mb-8">
           <div className="grid grid-cols-2 md:grid-cols-5 gap-4 text-center text-sm">
             <div>
-              <div className="font-semibold text-white">20+ Years</div>
-              <div className="text-[#AEA1EA]">Healthcare Experience</div>
+              <div className="font-semibold text-white">21+ Years</div>
+              <div className="text-[#AEA1EA]">Clinical Operations & Management</div>
             </div>
             <div>
-              <div className="font-semibold text-white">200+</div>
-              <div className="text-[#AEA1EA]">Professionals Trained</div>
+              <div className="font-semibold text-white">1,000+</div>
+              <div className="text-[#AEA1EA]">Healthcare Professionals Trained</div>
             </div>
             <div>
               <div className="font-semibold text-white">Proven</div>

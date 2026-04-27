@@ -50,7 +50,7 @@ const faqData = [
   },
   {
     q: "How is PXC different from hiring an AI vendor or a traditional consultant?",
-    a: "Traditional consultants know culture but don't build AI. AI vendors build tools but don't understand how a medical practice actually runs. PXC is the only firm that brings both — 20 years of human-centered healthcare expertise combined with custom AI builds, governance frameworks, and contractual accountability. There is no other engagement model that does all of this in a single engagement with a single point of accountability."
+    a: "Traditional consultants know culture but don't build AI. AI vendors build tools but don't understand how a medical practice actually runs. PXC is the only firm that brings both — 21+ years of human-centered healthcare expertise combined with custom AI builds, governance frameworks, and contractual accountability. There is no other engagement model that does all of this in a single engagement with a single point of accountability."
   },
   {
     q: "What AI tools does PXC actually build — and who owns them?",
@@ -66,7 +66,7 @@ const faqData = [
   },
   {
     q: "What is the AI Blueprint Day™ and how is it different from a keynote?",
-    a: "The AI Blueprint Day™ is a hands-on, customized working session — not a generic AI keynote. Participants leave with an actionable AI roadmap, a custom AI Integration Opportunity Map for the group, and a 90-Day Implementation Roadmap. Jennifer brings 20 years of practice management, her patient perspective (6 surgeries, extended hospitalizations), and her educator background to a session where organizations leave with a plan, not just inspiration."
+    a: "The AI Blueprint Day™ is a hands-on, customized working session — not a generic AI keynote. Participants leave with an actionable AI roadmap, a custom AI Integration Opportunity Map for the group, and a 90-Day Implementation Roadmap. Jennifer brings 21+ years of practice management, her patient perspective (6 surgeries, extended hospitalizations), and her educator background to a session where organizations leave with a plan, not just inspiration."
   },
 ];
 
@@ -1398,7 +1398,7 @@ export default function Services() {
               AI Blueprint Day™ Workshop
             </h2>
             <p className="text-[#AEA1EA] text-lg font-semibold mb-4" style={{ fontFamily: 'Nunito, sans-serif' }}>
-              "A high-impact, intensive session that leaves your practice, association, or team with an actionable AI roadmap — and Jennifer's 20 years of healthcare expertise in the room."
+              "A high-impact, intensive session that leaves your practice, association, or team with an actionable AI roadmap — and Jennifer's 21+ years of healthcare expertise in the room."
             </p>
             <p className="text-white/70 max-w-3xl leading-relaxed">
               Jennifer's signature workshop experience — designed for medical associations, hospital systems, multi-practice groups, conferences, and leadership teams. This is NOT a generic AI keynote. Participants leave with a plan, not just inspiration.
@@ -1428,7 +1428,7 @@ export default function Services() {
                 {
                   num: "TOPIC 4",
                   title: "Patient Experience Excellence",
-                  desc: '"What actually moves patient satisfaction scores — and why it\'s not what most consultants sell. The PX frameworks built from 20 years in the room AND the patient bed."'
+                  desc: '"What actually moves patient satisfaction scores — and why it\'s not what most consultants sell. The PX frameworks built from 21+ years in the room AND the patient bed."'
                 },
                 {
                   num: "TOPIC 5",
@@ -1534,7 +1534,7 @@ export default function Services() {
           {/* Stats bar */}
           <div className="grid grid-cols-2 sm:grid-cols-5 gap-4 mb-10">
             {[
-              { val: "20 Years", label: "Healthcare Practice Expertise" },
+              { val: "21+ Years", label: "Clinical Operations & Management" },
               { val: "6", label: "Personal Surgeries + Patient Perspective" },
               { val: "326+", label: "Florida Practitioners Transformed" },
               { val: "5", label: "Topic Areas Available" },
@@ -1587,7 +1587,7 @@ export default function Services() {
             <h2 className="text-3xl sm:text-4xl font-black text-white mb-4" style={{ fontFamily: 'Nunito, sans-serif' }}>
               No one else in healthcare consulting brings both sides of the equation.
             </h2>
-            <p className="text-white/60 max-w-2xl mx-auto">Traditional consultants know culture. AI vendors know technology. Neither knows how to make them work together in a medical practice. PXC does — because Jennifer Radu has spent 20 years inside practices AND has built the AI systems herself.</p>
+            <p className="text-white/60 max-w-2xl mx-auto">Traditional consultants know culture. AI vendors know technology. Neither knows how to make them work together in a medical practice. PXC does — because Jennifer Radu has spent 21+ years inside practices AND has built the AI systems herself.</p>
           </div>
 
           <div className="overflow-x-auto">
@@ -1651,7 +1651,7 @@ export default function Services() {
           </div>
 
           <div className="text-center mt-8">
-            <p className="text-white/40 text-sm italic">PXC's moat: 20 years of human-centered healthcare expertise + custom AI builds + governance + contractual accountability — combined in a single engagement, with a single point of accountability.</p>
+            <p className="text-white/40 text-sm italic">PXC's moat: 21+ years of human-centered healthcare expertise + custom AI builds + governance + contractual accountability — combined in a single engagement, with a single point of accountability.</p>
           </div>
         </div>
       </section>

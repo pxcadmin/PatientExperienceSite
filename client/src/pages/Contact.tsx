@@ -454,7 +454,7 @@ export default function Contact() {
         {
           question: "How is PXC different from other healthcare consultants?",
           answer:
-            "Jennifer Radu built PXC from 20+ years of actually running medical practices — not studying them. We integrate AI-powered tools with human-centered frameworks, implement alongside your team, and back it with the Self-Funding Guarantee — Contractual.",
+            "Jennifer Radu built PXC from 21+ years of actually running medical practices — not studying them. We integrate AI-powered tools with human-centered frameworks, implement alongside your team, and back it with the Self-Funding Guarantee — Contractual.",
         },
         {
           question: "Do you work with practices outside Florida?",
@@ -562,7 +562,7 @@ export default function Contact() {
     {
       question: "How is PXC different from other healthcare consultants?",
       answer:
-        "Jennifer Radu built PXC from 20+ years of actually running medical practices — not studying them. We integrate AI-powered tools with human-centered frameworks, implement alongside your team, and back it with the Self-Funding Guarantee — Contractual.",
+        "Jennifer Radu built PXC from 21+ years of actually running medical practices — not studying them. We integrate AI-powered tools with human-centered frameworks, implement alongside your team, and back it with the Self-Funding Guarantee — Contractual.",
     },
     {
       question: "What if I've tried consultants before and it didn't work?",

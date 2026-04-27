@@ -111,7 +111,7 @@ export default function Blog() {
             <AnswerCapsule
               jsonLdId="blog-aeo"
               question="What are the most effective patient experience strategies for independent medical practices in 2026?"
-              answer="The most effective 2026 patient experience strategies for independent medical practices combine AI-powered automation (smart scheduling, intelligent triage, no-show recovery) with human-centered staff retention frameworks and leadership development. The PXC Insights blog — written by Jennifer Radu, fCAIOX — publishes field-tested playbooks covering staff retention, AI tools for medical practices, leadership development, no-show recovery, and patient satisfaction strategies that have actually worked inside Florida medical practices over 20+ years. Every article is written for independent and small-to-mid-size practices, not hospital systems."
+              answer="The most effective 2026 patient experience strategies for independent medical practices combine AI-powered automation (smart scheduling, intelligent triage, no-show recovery) with human-centered staff retention frameworks and leadership development. The PXC Insights blog — written by Jennifer Radu, fCAIOX — publishes field-tested playbooks covering staff retention, AI tools for medical practices, leadership development, no-show recovery, and patient satisfaction strategies that have actually worked inside Florida medical practices over 21+ years. Every article is written for independent and small-to-mid-size practices, not hospital systems."
             />
           </div>
         </div>
