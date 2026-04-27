@@ -377,7 +377,7 @@ export default function Home() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-14">
             {[
               { num: "326+", label: "Providers Transformed" },
-              { num: "200+", label: "Healthcare Professionals Trained" },
+              { num: "1,000+", label: "Healthcare Professionals Trained" },
               { num: "20+", label: "Years in Clinical Operations" },
               { num: "0", label: "Failed Implementations" },
             ].map(({ num, label }) => (
@@ -619,7 +619,7 @@ export default function Home() {
               { target: 31, suffix: "%", label: "Average reduction in staff turnover within 90 days", color: "#AEA1EA" },
               { target: 68, suffix: "%", label: "Improvement in long-term patient retention sustainability", color: "#47d8ff" },
               { target: 326, suffix: "+", label: "Providers transformed across Central & Southern Florida", color: "#FB0000" },
-              { target: 200, suffix: "+", label: "Healthcare professionals trained in the IMPACT Framework", color: "#AEA1EA" },
+              { target: 1000, suffix: "+", label: "Healthcare professionals trained in the IMPACT Framework", color: "#AEA1EA" },
               { target: 6, suffix: " Mo", label: "Self-Funding payback window — contractual ROI, in writing", color: "#FB0000" },
             ].map(({ target, suffix, label, color }, i) => (
               <motion.div
