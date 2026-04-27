@@ -16,35 +16,48 @@ export function StickyBookCTA() {
 
   useEffect(() => {
     if (typeof IntersectionObserver === "undefined") return;
-    let observer: IntersectionObserver | null = null;
-    let raf = 0;
+    setContactInView(false);
 
-    const attach = () => {
-      const target =
-        document.querySelector("#contact-form") ||
-        document.querySelector("[data-contact-form]") ||
-        document.querySelector("form");
-      if (!target) {
-        raf = window.requestAnimationFrame(attach);
-        return;
-      }
-      observer = new IntersectionObserver(
+    let intersectionObserver: IntersectionObserver | null = null;
+    let mutationObserver: MutationObserver | null = null;
+    let observedTarget: Element | null = null;
+
+    const findTarget = () =>
+      document.querySelector("#contact-form") ||
+      document.querySelector("[data-contact-form]") ||
+      document.querySelector("form");
+
+    const attach = (target: Element) => {
+      if (observedTarget === target) return;
+      intersectionObserver?.disconnect();
+      observedTarget = target;
+      intersectionObserver = new IntersectionObserver(
         (entries) => {
-          for (const entry of entries) {
-            setContactInView(entry.isIntersecting);
-          }
+          for (const entry of entries) setContactInView(entry.isIntersecting);
         },
         { rootMargin: "0px", threshold: 0.15 }
       );
-      observer.observe(target);
+      intersectionObserver.observe(target);
     };
 
-    setContactInView(false);
-    raf = window.requestAnimationFrame(attach);
+    const initial = findTarget();
+    if (initial) {
+      attach(initial);
+    } else {
+      mutationObserver = new MutationObserver(() => {
+        const t = findTarget();
+        if (t) {
+          attach(t);
+          mutationObserver?.disconnect();
+          mutationObserver = null;
+        }
+      });
+      mutationObserver.observe(document.body, { childList: true, subtree: true });
+    }
 
     return () => {
-      if (raf) window.cancelAnimationFrame(raf);
-      observer?.disconnect();
+      intersectionObserver?.disconnect();
+      mutationObserver?.disconnect();
     };
   }, [location]);
 

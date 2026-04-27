@@ -8,8 +8,11 @@ import {
   Activity, Cpu, TrendingDown, Frown, Phone, Mail, ChevronUp
 } from "lucide-react";
 import { Link } from "wouter";
-import { motion, useInView } from "framer-motion";
+import { motion } from "framer-motion";
 import { useState, useRef, useEffect, useCallback } from "react";
+import { AnimatedCounter } from "@/components/effects/AnimatedCounter";
+import { Tilt3D } from "@/components/effects/Tilt3D";
+import { SectionDivider } from "@/components/effects/SectionDivider";
 import { useSEO, breadcrumbJsonLd, faqJsonLd } from "@/lib/useSEO";
 import { AnswerCapsule } from "@/components/effects/AnswerCapsule";
 import { AuroraBackdrop } from "@/components/effects/AuroraBackdrop";
@@ -31,30 +34,6 @@ import trainingImage from "@assets/px_pres_in_caf_1775146204290.png";
 import speechImage from "@assets/speech_1775146204291.png";
 import pxAwardImage from "@assets/Patient_experience_professional_1775065477601.png";
 
-function AnimatedCounter({
-  target, suffix = "", prefix = "", decimals = 0
-}: { target: number; suffix?: string; prefix?: string; decimals?: number }) {
-  const [count, setCount] = useState(0);
-  const ref = useRef<HTMLSpanElement>(null);
-  const isInView = useInView(ref, { once: true, margin: "-80px" });
-
-  useEffect(() => {
-    if (!isInView) return;
-    let frame = 0;
-    const totalFrames = 55;
-    const timer = setInterval(() => {
-      frame++;
-      const progress = frame / totalFrames;
-      const eased = 1 - Math.pow(1 - progress, 3);
-      setCount(decimals > 0 ? parseFloat((target * eased).toFixed(decimals)) : Math.round(target * eased));
-      if (frame >= totalFrames) { setCount(target); clearInterval(timer); }
-    }, 2200 / totalFrames);
-    return () => clearInterval(timer);
-  }, [isInView, target, decimals]);
-
-  const display = decimals > 0 ? count.toFixed(decimals) : Math.round(count).toLocaleString();
-  return <span ref={ref}>{prefix}{display}{suffix}</span>;
-}
 
 const carouselImages = [
   { src: bookPresentationImage, label: "Published Author — Book Presentation" },
@@ -324,17 +303,19 @@ export default function Home() {
 
                 {/* Static image — centered, in front of rectangle */}
                 <div className="relative" style={{ zIndex: 20 }}>
-                  <div
-                    className="w-[250px] sm:w-[310px] h-[320px] sm:h-[400px] rounded-2xl overflow-hidden"
-                    style={{ border: "2px solid rgba(251,0,0,0.30)" }}
-                  >
-                    <img
-                      src={jenniferHeadshot}
-                      alt="Jennifer Radu — Founder, Patient eXperience Consulting"
-                      className="w-full h-full object-cover object-top"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent" />
-                  </div>
+                  <Tilt3D maxTilt={5}>
+                    <div
+                      className="w-[250px] sm:w-[310px] h-[320px] sm:h-[400px] rounded-2xl overflow-hidden relative"
+                      style={{ border: "2px solid rgba(251,0,0,0.30)" }}
+                    >
+                      <img
+                        src={jenniferHeadshot}
+                        alt="Jennifer Radu — Founder, Patient eXperience Consulting"
+                        className="w-full h-full object-cover object-top"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent" />
+                    </div>
+                  </Tilt3D>
 
                   {/* 326+ card — upper RIGHT, above Jennifer's head */}
                   <motion.div
@@ -650,6 +631,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <SectionDivider />
       {/* ===== SECTION 7: ANIMATED STATS ===== */}
       <section className="py-24 bg-black border-t border-white/5" aria-label="Proven Results" id="results">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">

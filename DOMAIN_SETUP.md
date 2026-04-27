@@ -10,9 +10,15 @@ This guide walks you through pointing the **patientexperienceconsulting.com** cu
 
 Before you start, confirm:
 
-1. The Replit project has been **published** at least once via the Publish button. After publishing, the app is live at a default `*.replit.app` URL — copy that URL, you'll need it for verification.
-2. You have access to the **DNS settings** for `patientexperienceconsulting.com` at whichever registrar holds it (GoDaddy, Cloudflare, Namecheap, etc.).
-3. You have the email and login for the Replit account that owns the deployment.
+1. The Replit project has been **published** at least once via the Publish button using the **Autoscale** deployment type. After publishing, the app is live at a default `*.replit.app` URL — copy that URL, you'll need it for verification.
+2. The deployment **build & run commands** are set to:
+   - Build: `npm run build`
+   - Run: `npm run start`
+   - **Internal port: `5000`** (Express + Vite middleware listen on 5000; Replit forwards public 80/443 to this port — do not change it).
+3. You have access to the **DNS settings** for `patientexperienceconsulting.com` at whichever registrar holds it (GoDaddy, Cloudflare, Namecheap, etc.).
+4. You have the email and login for the Replit account that owns the deployment.
+
+> **Why Autoscale?** This site is a marketing-only Express + Vite app with no long-running websockets or background workers, so Autoscale is the cheapest and fastest deployment type and scales to zero between visitors. Reserved VM is unnecessary.
 
 ---
 
@@ -47,6 +53,63 @@ Log in to the registrar that holds `patientexperienceconsulting.com`. The exact 
    - Value: the verification string from Replit (paste exactly, no quotes)
    - TTL: `3600`
 5. **Save** the changes.
+
+### 3a — Registrar-specific walkthroughs
+
+Pick the registrar that holds your domain.
+
+#### GoDaddy
+
+1. Sign in at `https://dcc.godaddy.com/` and open **My Products → Domains**.
+2. Click **DNS** next to `patientexperienceconsulting.com`.
+3. Under **DNS Records** click **Add New Record**.
+4. Add the A record:
+   - Type: `A`
+   - Name: `@`
+   - Value: the IP from Replit
+   - TTL: `1 Hour`
+5. Add the TXT record:
+   - Type: `TXT`
+   - Name: `@` (or whatever Replit specified)
+   - Value: the verification string (no surrounding quotes)
+   - TTL: `1 Hour`
+6. Delete any **Parked** A record GoDaddy created automatically — it will conflict.
+7. Click **Save** at the top of the page.
+
+#### Namecheap
+
+1. Sign in at `https://ap.www.namecheap.com/` and open **Domain List → Manage** next to `patientexperienceconsulting.com`.
+2. Open the **Advanced DNS** tab.
+3. Click **Add New Record**.
+4. Add the A record:
+   - Type: `A Record`
+   - Host: `@`
+   - Value: the IP from Replit
+   - TTL: `Automatic`
+5. Add the TXT record:
+   - Type: `TXT Record`
+   - Host: `@` (or as Replit specifies)
+   - Value: the verification string
+   - TTL: `Automatic`
+6. Delete the default **URL Redirect** and **CNAME** entries on `@` and `www` if Namecheap created them.
+7. Click the green check next to each new row to save.
+
+#### Cloudflare
+
+1. Sign in at `https://dash.cloudflare.com/` and open the zone for `patientexperienceconsulting.com`.
+2. Open **DNS → Records**.
+3. Click **Add record** and add the A record:
+   - Type: `A`
+   - Name: `@`
+   - IPv4 address: the IP from Replit
+   - **Proxy status: DNS only (grey cloud)** — important: do NOT enable the orange proxy cloud, because Replit's certificate provisioning needs direct DNS resolution.
+   - TTL: `Auto`
+4. Click **Add record** again and add the TXT record:
+   - Type: `TXT`
+   - Name: `@` (or the value Replit specified)
+   - Content: the verification string
+   - TTL: `Auto`
+5. After Replit confirms the certificate is live, you may switch the A record's proxy back to **Proxied (orange cloud)** if you want Cloudflare's CDN/firewall in front. Set SSL/TLS mode to **Full (Strict)** if you do.
 
 ---
 
