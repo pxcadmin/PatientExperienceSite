@@ -550,8 +550,8 @@ export default function Home() {
                 className="group"
               >
                 <CursorGlow className="h-full block">
-                <BeamCard cyan className="h-full">
-                <Card className="card-glow-lilac hover-elevate bg-black border border-white/10 h-full transition-all duration-300 hover:border-[#AEA1EA]/40">
+                <BeamCard accent={color} className="h-full">
+                <Card className="bg-black border-0 h-full">
                   <CardHeader className="pb-3">
                     <div className="flex items-center gap-3 mb-3">
                       <div className="w-11 h-11 rounded-xl flex items-center justify-center border"

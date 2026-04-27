@@ -607,15 +607,19 @@
     pointer-events: none;
   }
 
-  /* Cursor-proximity glow (CSS variables driven by JS) */
+  /* Cursor-proximity glow (CSS variables driven by JS).
+     No overflow:hidden on the wrapper — would clip a child card's
+     hover lift / glow. The radial is rendered on a child ::after with
+     inset:0 + border-radius:inherit so it's already self-bounded. */
   .pxc-cursor-glow {
     position: relative;
-    overflow: hidden;
+    border-radius: 0.85rem;
   }
   .pxc-cursor-glow::after {
     content: "";
     position: absolute;
     inset: 0;
+    border-radius: inherit;
     pointer-events: none;
     background: radial-gradient(
       280px circle at var(--mx, 50%) var(--my, 50%),
