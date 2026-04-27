@@ -351,7 +351,7 @@ export default function Home() {
                     style={{ zIndex: 30 }}
                     data-testid="text-jennifer-intro"
                   >
-                    <p className="text-white text-base sm:text-lg leading-snug" style={{ fontFamily: '"La Belle Aurore", cursive' }}>
+                    <p className="text-white text-[20px] leading-snug" style={{ fontFamily: '"La Belle Aurore", cursive' }}>
                       I'm Jennifer Radu — and for 20+ years I've been inside the walls of independent medical practices, building systems, training teams, and turning operational chaos into thriving, scalable, patient-centered practices.
                     </p>
                   </div>
