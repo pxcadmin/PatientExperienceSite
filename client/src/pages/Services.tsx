@@ -1536,7 +1536,7 @@ export default function Services() {
             {[
               { val: "20 Years", label: "Healthcare Practice Expertise" },
               { val: "6", label: "Personal Surgeries + Patient Perspective" },
-              { val: "8+", label: "Florida Practices Transformed" },
+              { val: "326+", label: "Florida Practitioners Transformed" },
               { val: "5", label: "Topic Areas Available" },
               { val: "FL + National", label: "Speaking Availability" },
             ].map(({ val, label }) => (
