@@ -18,7 +18,6 @@ import { AnswerCapsule } from "@/components/effects/AnswerCapsule";
 import { AuroraBackdrop } from "@/components/effects/AuroraBackdrop";
 import { BeamCard } from "@/components/effects/BeamCard";
 import { CursorGlow } from "@/components/effects/CursorGlow";
-import { DrawInSVG } from "@/components/effects/DrawInSVG";
 import { MarqueeStrip } from "@/components/effects/MarqueeStrip";
 import { LatestArticles } from "@/components/sections/LatestArticles";
 
@@ -598,19 +597,8 @@ export default function Home() {
           </div>
 
           <div className="flex justify-center mb-12">
-            <div className="relative max-w-2xl w-full rounded-2xl overflow-hidden border border-[#AEA1EA]/20 card-glow-lilac">
+            <div className="max-w-2xl w-full rounded-2xl overflow-hidden border border-[#AEA1EA]/20 card-glow-lilac">
               <img src={unifiedPxcSystem} alt="The Unified PXC System — Patient eXperience Consulting" className="w-full h-auto" />
-              <DrawInSVG
-                d="M40,170 C150,40 350,40 460,170"
-                stroke="#47d8ff"
-                strokeWidth={2.5}
-                length={900}
-                width={500}
-                height={200}
-                viewBox="0 0 500 200"
-                className="pointer-events-none absolute inset-x-0 bottom-2 mx-auto opacity-70"
-                style={{ filter: "drop-shadow(0 0 8px rgba(71,216,255,0.45))" }}
-              />
             </div>
           </div>
 

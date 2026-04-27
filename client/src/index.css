@@ -463,44 +463,36 @@
     initial-value: 0deg;
     inherits: false;
   }
-  @keyframes beamSpin {
-    to { --beam-angle: 360deg; }
+  /* Full-border glow + lift on hover. Color = accent (red default, cyan w/ .pxc-beam-cyan) */
+  @keyframes beamGlowPulse {
+    0%, 100% {
+      box-shadow:
+        0 0 0 1.5px var(--beam-accent, #FB0000),
+        0 0 18px -2px color-mix(in srgb, var(--beam-accent, #FB0000) 65%, transparent),
+        0 18px 32px -12px color-mix(in srgb, var(--beam-accent, #FB0000) 55%, transparent);
+    }
+    50% {
+      box-shadow:
+        0 0 0 1.5px var(--beam-accent, #FB0000),
+        0 0 32px -2px color-mix(in srgb, var(--beam-accent, #FB0000) 90%, transparent),
+        0 22px 40px -12px color-mix(in srgb, var(--beam-accent, #FB0000) 75%, transparent);
+    }
   }
   .pxc-beam-card {
+    --beam-accent: #FB0000;
     position: relative;
-    border-radius: 0.75rem;
-    isolation: isolate;
+    border-radius: 0.85rem;
+    box-shadow:
+      0 0 0 1.5px color-mix(in srgb, var(--beam-accent) 55%, transparent),
+      0 0 0 0 transparent;
+    transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1),
+                box-shadow 0.35s ease;
+    will-change: transform, box-shadow;
   }
-  .pxc-beam-card::before {
-    content: "";
-    position: absolute;
-    inset: -2px;
-    border-radius: inherit;
-    padding: 2px;
-    background: conic-gradient(
-      from var(--beam-angle, 0deg),
-      transparent 0deg,
-      #FB0000 60deg,
-      #47d8ff 180deg,
-      #AEA1EA 300deg,
-      transparent 360deg
-    );
-    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-    -webkit-mask-composite: xor;
-    mask-composite: exclude;
-    animation: beamSpin 7s linear infinite;
-    pointer-events: none;
-    z-index: -1;
-  }
-  .pxc-beam-card.pxc-beam-cyan::before {
-    background: conic-gradient(
-      from var(--beam-angle, 0deg),
-      transparent 0deg,
-      #47d8ff 90deg,
-      #AEA1EA 180deg,
-      #47d8ff 270deg,
-      transparent 360deg
-    );
+  .pxc-beam-card.pxc-beam-cyan { --beam-accent: #47d8ff; }
+  .pxc-beam-card:hover {
+    transform: translateY(-6px);
+    animation: beamGlowPulse 2.4s ease-in-out infinite;
   }
 
   /* AuroraBackdrop — slow drifting blurred orbs */
@@ -637,7 +629,7 @@
 
   /* Reduced-motion guard — kill all decorative motion */
   @media (prefers-reduced-motion: reduce) {
-    .pxc-beam-card::before,
+    .pxc-beam-card,
     .pxc-aurora-orb-1,
     .pxc-aurora-orb-2,
     .pxc-aurora-orb-3,
