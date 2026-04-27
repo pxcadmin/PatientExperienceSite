@@ -62,7 +62,8 @@ export default function NotFound() {
           <Button
             size="lg"
             variant="outline"
-            className="border-[#AEA1EA] text-[#AEA1EA] hover:bg-[#AEA1EA]/10"
+            className="cta-bounce-lilac border-white bg-[#AEA1EA]/20 text-white font-black px-8 py-5"
+            style={{ fontFamily: 'Nunito, sans-serif' }}
             asChild
             data-testid="button-browse-services"
           >

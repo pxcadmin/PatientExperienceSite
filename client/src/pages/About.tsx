@@ -8,7 +8,6 @@ import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 
 import jenniferBlue from "@assets/lower_size_blue_pretty_1765984670933.png";
 import jenniferSpeaking from "@assets/speech_1765984670936.png";
-import jenniferStage from "@assets/on_stage_with_logo_lrgr_qlty_1765984670934.png";
 import podcastInterview from "@assets/podcast_interview_-_Edited_1765984670935.png";
 import awardImage from "@assets/Patient_experience_professional_square_winner_1765984964784.png";
 import medStaffTable from "@assets/MED_STAFF_TALKING_AT_TABLE_1765985324650.jpg";
@@ -86,6 +85,13 @@ export default function About() {
     { icon: Target, title: "Results", desc: "Focused on measurable outcomes that drive sustainable practice growth" },
   ];
 
+  const edgeCards = [
+    { title: "People-First, AI-Powered", body: "We use AI not to replace human connection, but to free it—eliminating bottlenecks and giving staff more time to care." },
+    { title: "Hands-On Transformation", body: "We don't hand you binders and disappear. We roll up our sleeves and implement alongside your team." },
+    { title: "Rooted in Lived Experience", body: "Founded by Jennifer Radu, with over 20 years of hands-on medical practice management experience. We've lived the chaos firsthand—and we've built systems to replace it with clarity and growth." },
+    { title: "Sustainable Excellence", body: "Our frameworks are designed to evolve with your practice, so improvements last. We build systems that run without you constantly managing them." },
+  ];
+
   return (
     <div className="flex flex-col">
       {/* Hero Section - BLACK background */}
@@ -115,6 +121,7 @@ export default function About() {
           </div>
         </div>
       </section>
+
       {/* Origin Story - WHITE background with image */}
       <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -123,8 +130,8 @@ export default function About() {
               <h2 className="text-3xl sm:text-4xl font-bold mb-6 text-black">
                 Origin Story: From Front Lines to <span className="text-[#FB0000]">Future-Forward</span>
               </h2>
-              
-              <div className="prose prose-lg max-w-none text-gray-700 space-y-4">
+
+              <div className="prose prose-lg max-w-none text-black/70 space-y-4">
                 <p className="text-lg leading-relaxed">
                   <strong className="text-black">Patient eXperience Consulting (PXC)</strong> was born from two decades of direct experience within the demanding world of healthcare. Our founder, <strong className="text-black">Jennifer Radu</strong>, didn't just study the challenges; she lived them.
                 </p>
@@ -139,14 +146,14 @@ export default function About() {
 
             {/* Jennifer Speaking Image */}
             <div className="relative">
-              <div className="rounded-xl overflow-hidden shadow-2xl border-4 border-[#FB0000]/30">
-                <img 
-                  src={jenniferSpeaking} 
-                  alt="Jennifer Radu speaking at a healthcare conference" 
+              <div className="rounded-xl overflow-hidden border border-[#FB0000]/30 glow-red">
+                <img
+                  src={jenniferSpeaking}
+                  alt="Jennifer Radu speaking at a healthcare conference"
                   className="w-full h-auto"
                 />
               </div>
-              <div className="absolute -bottom-6 -left-6 bg-black text-white p-4 rounded-lg shadow-xl">
+              <div className="absolute -bottom-6 -left-6 bg-black border border-[#47d8ff]/40 text-white p-4 rounded-lg glow-cyan">
                 <p className="font-bold text-[#47d8ff]">20+ Years</p>
                 <p className="text-sm text-[#AEA1EA]">Healthcare Experience</p>
               </div>
@@ -154,6 +161,7 @@ export default function About() {
           </div>
         </div>
       </section>
+
       {/* Core Purpose - BLACK background with background image */}
       <section className="py-20 bg-black relative overflow-hidden">
         <div className="absolute inset-0 opacity-10">
@@ -178,15 +186,15 @@ export default function About() {
                 </p>
               </div>
             </div>
-            <Card className="border-[#FB0000]/30 bg-[#fb000021]">
+            <Card className="bg-black border border-[#FB0000]/30 card-glow-lilac hover-elevate transition-all duration-300">
               <CardHeader>
-                <CardTitle className="text-2xl text-[#ff0000]">Our Mission</CardTitle>
+                <CardTitle className="text-2xl text-[#FB0000]">Our Mission</CardTitle>
               </CardHeader>
               <CardContent className="space-y-4 text-[#AEA1EA]">
                 <p>
                   To empower healthcare practices to elevate their patient experience by delivering expert consulting services, focusing on analyzing and implementing best practices in patient care, ensuring a compassionate and seamless healthcare journey for every individual.
                 </p>
-                <p className="text-[#ff0000]">
+                <p className="text-white">
                   We are dedicated to transforming overwhelmed and retention-challenged practices into <strong className="text-[#47d8ff]">thriving, patient and staff-centric powerhouses.</strong>
                 </p>
               </CardContent>
@@ -194,6 +202,7 @@ export default function About() {
           </div>
         </div>
       </section>
+
       {/* Jennifer Radu - WHITE background */}
       <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -201,33 +210,33 @@ export default function About() {
             <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-black">
               Meet <span className="text-[#FB0000]">Jennifer Radu</span>
             </h2>
-            <p className="text-lg text-gray-600">
+            <p className="text-lg text-black/60">
               Visionary Founder with 20+ Years of Healthcare Experience
             </p>
           </div>
-          
+
           <div className="grid lg:grid-cols-2 gap-12 items-start">
             {/* Left Column - Images */}
             <div className="space-y-6">
-              <div className="rounded-xl overflow-hidden shadow-2xl border-4 border-[#0075C4]/30">
-                <img 
-                  src={jenniferBlue} 
-                  alt="Jennifer Radu - CEO & Founder" 
+              <div className="rounded-xl overflow-hidden border border-[#47d8ff]/30 glow-cyan">
+                <img
+                  src={jenniferBlue}
+                  alt="Jennifer Radu - CEO & Founder"
                   className="w-full h-auto"
                 />
               </div>
               <div className="grid grid-cols-2 gap-4">
-                <div className="rounded-lg overflow-hidden shadow-lg">
-                  <img 
-                    src={px_pres_in_caf} 
-                    alt="Jennifer Radu on stage" 
+                <div className="rounded-lg overflow-hidden border border-[#AEA1EA]/30 card-glow-lilac">
+                  <img
+                    src={px_pres_in_caf}
+                    alt="Jennifer Radu on stage"
                     className="w-full h-32 object-contain rounded-lg"
                   />
                 </div>
-                <div className="rounded-lg overflow-hidden shadow-lg">
-                  <img 
-                    src={podcastInterview} 
-                    alt="Jennifer Radu podcast interview" 
+                <div className="rounded-lg overflow-hidden border border-[#AEA1EA]/30 card-glow-lilac">
+                  <img
+                    src={podcastInterview}
+                    alt="Jennifer Radu podcast interview"
                     className="w-full h-32 object-contain rounded-lg"
                   />
                 </div>
@@ -236,18 +245,18 @@ export default function About() {
 
             {/* Right Column - Content */}
             <div>
-              <Card className="border-gray-200 mb-6">
-                <CardContent className="p-6 pt-6 font-medium text-[#ffffff]">
+              <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300 mb-6">
+                <CardContent className="p-6 pt-6">
                   <div className="space-y-6">
-                    <p className="text-lg text-[#d985ff] bg-[#ff0000bf]">
-                      Jennifer Radu is a healthcare insider turned AI-integration strategist with over <strong className="text-black">two decades of hands-on medical practice management experience.</strong>
+                    <p className="text-lg text-white">
+                      Jennifer Radu is a healthcare insider turned AI-integration strategist with over <strong className="text-[#FB0000]">two decades of hands-on medical practice management experience.</strong>
                     </p>
-                    <div className="border-l-4 border-[#47d8ff] p-6 rounded-r-lg text-[#ce70ff] bg-[#47d8ff33]">
-                      <p className="text-lg italic text-black mb-4">
+                    <div className="border border-[#47d8ff]/40 bg-[#47d8ff]/10 p-6 rounded-lg">
+                      <p className="text-lg italic text-white mb-4">
                         "I started PXC after watching brilliant doctors burn out, talented staff walk out, and clinics lose heart."
                       </p>
-                      <p className="text-gray-700">"With my 20+ years in medicine—the last decade spent rebuilding practices as a C.P.P.M. and turnaround strategist—I've made it my mission to give practice owners the real roadmap they never got in medical school. You deserve more than tools. You deserve a partner, a proven system, and a transformation that lasts."</p>
-                      <p className="text-sm mt-4 text-[#bf73ff] font-semibold">
+                      <p className="text-white/70">"With my 20+ years in medicine—the last decade spent rebuilding practices as a C.P.P.M. and turnaround strategist—I've made it my mission to give practice owners the real roadmap they never got in medical school. You deserve more than tools. You deserve a partner, a proven system, and a transformation that lasts."</p>
+                      <p className="text-sm mt-4 text-[#FB0000] font-semibold">
                         — Jennifer Radu, Founder & CEO
                       </p>
                     </div>
@@ -256,33 +265,34 @@ export default function About() {
               </Card>
 
               <div className="grid grid-cols-3 gap-4">
-                <div className="text-center p-4 rounded-lg border border-gray-200 bg-black">
-                  <div className="text-3xl font-bold text-[#FB0000] mb-2">20+</div>
-                  <div className="text-sm text-[#AEA1EA]">Years Experience</div>
-                </div>
-                <div className="text-center p-4 rounded-lg border border-gray-200 bg-black">
-                  <div className="text-3xl font-bold text-[#FB0000] mb-2">200+</div>
-                  <div className="text-sm text-[#AEA1EA]">Professionals Trained</div>
-                </div>
-                <div className="text-center p-4 rounded-lg border border-gray-200 bg-black">
-                  <div className="text-3xl font-bold text-[#FB0000] mb-2">30+</div>
-                  <div className="text-sm text-[#AEA1EA]">Practices Transformed</div>
-                </div>
+                {[
+                  { stat: "20+", label: "Years Experience" },
+                  { stat: "200+", label: "Professionals Trained" },
+                  { stat: "30+", label: "Practices Transformed" },
+                ].map(({ stat, label }) => (
+                  <div key={label} className="text-center p-4 rounded-lg border border-[#AEA1EA]/30 bg-black card-glow-lilac">
+                    <div className="text-3xl font-bold text-[#FB0000] mb-2 stat-glow">{stat}</div>
+                    <div className="text-sm text-[#AEA1EA]">{label}</div>
+                  </div>
+                ))}
               </div>
 
               {/* Award */}
               <div className="mt-6 flex justify-center">
-                <img 
-                  src={awardImage} 
-                  alt="Patient Experience Professional Workshop Winner 2020" 
-                  className="w-48 h-48 object-cover rounded-lg shadow-lg"
-                />
+                <div className="rounded-lg overflow-hidden border border-[#AEA1EA]/30 card-glow-lilac">
+                  <img
+                    src={awardImage}
+                    alt="Patient Experience Professional Workshop Winner 2020"
+                    className="w-48 h-48 object-cover"
+                  />
+                </div>
               </div>
             </div>
           </div>
         </div>
       </section>
-      {/* Brand Values - BLACK background - 8 values for symmetry (2 rows of 4, or 3-3-2) */}
+
+      {/* Brand Values - BLACK background */}
       <section className="py-20 bg-black">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
@@ -296,7 +306,7 @@ export default function About() {
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {brandValues.map((value, i) => (
-              <Card key={i} className="hover-elevate bg-white/5 border-white/10">
+              <Card key={i} className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
                 <CardHeader>
                   <value.icon className="h-12 w-12 text-[#FB0000] mb-4" />
                   <CardTitle className="text-white">{value.title}</CardTitle>
@@ -309,52 +319,29 @@ export default function About() {
           </div>
         </div>
       </section>
+
       {/* What Makes Us Different - WHITE background */}
       <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl sm:text-4xl font-bold text-center mb-12 text-black">
             The <span className="text-[#FB0000]">PXC Edge</span>: AI-Fueled, People-Powered, Proven
           </h2>
-          
+
           <div className="space-y-6">
-            <Card className="border-gray-200">
-              <CardHeader>
-                <CardTitle className="text-[#ff0000]">People-First, AI-Powered</CardTitle>
-              </CardHeader>
-              <CardContent className="text-[#47d8ff]">
-                We use AI not to replace human connection, but to free it—eliminating bottlenecks and giving staff more time to care.
-              </CardContent>
-            </Card>
-
-            <Card className="border-gray-200">
-              <CardHeader>
-                <CardTitle className="text-[#fc0808]">Hands-On Transformation</CardTitle>
-              </CardHeader>
-              <CardContent className="text-[#47d8ff]">
-                We don't hand you binders and disappear. We roll up our sleeves and implement alongside your team.
-              </CardContent>
-            </Card>
-
-            <Card className="border-gray-200">
-              <CardHeader>
-                <CardTitle className="text-[#fc0808]">Rooted in Lived Experience</CardTitle>
-              </CardHeader>
-              <CardContent className="text-[#47d8ff]">
-                Founded by Jennifer Radu, with over 20 years of hands-on medical practice management experience. We've lived the chaos firsthand—and we've built systems to replace it with clarity and growth.
-              </CardContent>
-            </Card>
-
-            <Card className="border-gray-200">
-              <CardHeader>
-                <CardTitle className="text-[#fc0808]">Sustainable Excellence</CardTitle>
-              </CardHeader>
-              <CardContent className="text-[#47d8ff]">
-                Our frameworks are designed to evolve with your practice, so improvements last. We build systems that run without you constantly managing them.
-              </CardContent>
-            </Card>
+            {edgeCards.map((card, i) => (
+              <Card key={i} className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
+                <CardHeader>
+                  <CardTitle className="text-[#FB0000]">{card.title}</CardTitle>
+                </CardHeader>
+                <CardContent className="text-white/70">
+                  {card.body}
+                </CardContent>
+              </Card>
+            ))}
           </div>
         </div>
       </section>
+
       {/* CTA Section - BLACK background */}
       <section className="py-20 bg-black">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -365,10 +352,11 @@ export default function About() {
             Join the growing community of medical practices that have discovered the power of The Unified PXC System.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button 
-              size="lg" 
-              className="bg-[#FB0000] hover:bg-[#FB0000] text-white transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]"
-              asChild 
+            <Button
+              size="lg"
+              className="cta-bounce bg-[#FB0000] text-white font-black text-base px-8 py-5"
+              style={{ fontFamily: 'Nunito, sans-serif' }}
+              asChild
               data-testid="button-book-session-about"
             >
               <Link href="/contact">
@@ -376,11 +364,12 @@ export default function About() {
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Link>
             </Button>
-            <Button 
-              size="lg" 
-              variant="outline" 
-              className="border-[#47d8ff] text-[#47d8ff] hover:bg-[#47d8ff]/10"
-              asChild 
+            <Button
+              size="lg"
+              variant="outline"
+              className="cta-bounce-lilac border-white bg-[#AEA1EA]/20 text-white font-black text-base px-8 py-5"
+              style={{ fontFamily: 'Nunito, sans-serif' }}
+              asChild
               data-testid="button-learn-services"
             >
               <Link href="/services">

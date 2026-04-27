@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { Card, CardContent } from "@/components/ui/card";
 import { useSEO, breadcrumbJsonLd, SITE_URL } from "@/lib/useSEO";
 import { AnswerCapsule } from "@/components/effects/AnswerCapsule";
 import { BeamCard } from "@/components/effects/BeamCard";
@@ -69,6 +70,39 @@ const faqData = [
   },
 ];
 
+type TierAccent = "cyan" | "red";
+
+function TierToggle({
+  active,
+  accent,
+  onClick,
+  testId,
+  children,
+}: {
+  active: boolean;
+  accent: TierAccent;
+  onClick: () => void;
+  testId: string;
+  children: React.ReactNode;
+}) {
+  const activeClass =
+    accent === "cyan"
+      ? "bg-[#47d8ff] text-black border-[#47d8ff]"
+      : "bg-[#FB0000] text-white border-[#FB0000]";
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      data-testid={testId}
+      className={`flex-1 py-2 rounded-lg text-sm font-bold border transition-all toggle-elevate ${
+        active ? `${activeClass} toggle-elevated` : "bg-white/5 text-white/70 border-white/10"
+      }`}
+    >
+      {children}
+    </button>
+  );
+}
+
 function ImpactCalculator() {
   const [monthlyRate, setMonthlyRate] = useState(8500);
   const [duration, setDuration] = useState(3);
@@ -82,7 +116,8 @@ function ImpactCalculator() {
   const discountedTotal = option === "B" ? Math.round(total * 0.85) : total;
 
   return (
-    <div className="bg-black border border-[#47d8ff]/20 rounded-2xl p-6 shadow-[0_0_40px_rgba(71,216,255,0.08)]">
+    <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
+      <CardContent className="p-6">
       <p className="text-[#47d8ff] text-xs font-bold uppercase tracking-widest mb-5">Payment Calculator — IMPACT Blueprint™</p>
 
       <div className="space-y-4 mb-6">
@@ -90,14 +125,15 @@ function ImpactCalculator() {
           <label className="text-white/70 text-xs font-semibold mb-2 block">Monthly Rate</label>
           <div className="flex gap-3">
             {[8500, 10500, 12500].map(rate => (
-              <button
+              <TierToggle
                 key={rate}
+                active={monthlyRate === rate}
+                accent="cyan"
                 onClick={() => setMonthlyRate(rate)}
-                className={`flex-1 py-2 rounded-lg text-sm font-bold border transition-all ${monthlyRate === rate ? "bg-[#47d8ff] text-black border-[#47d8ff]" : "bg-white/5 text-white/70 border-white/10 hover:border-[#47d8ff]/40"}`}
-                data-testid={`calc-rate-${rate}`}
+                testId={`calc-rate-${rate}`}
               >
                 ${rate.toLocaleString()}
-              </button>
+              </TierToggle>
             ))}
           </div>
         </div>
@@ -106,14 +142,15 @@ function ImpactCalculator() {
           <label className="text-white/70 text-xs font-semibold mb-2 block">Duration</label>
           <div className="flex gap-3">
             {[3, 4].map(d => (
-              <button
+              <TierToggle
                 key={d}
+                active={duration === d}
+                accent="cyan"
                 onClick={() => setDuration(d)}
-                className={`flex-1 py-2 rounded-lg text-sm font-bold border transition-all ${duration === d ? "bg-[#47d8ff] text-black border-[#47d8ff]" : "bg-white/5 text-white/70 border-white/10 hover:border-[#47d8ff]/40"}`}
-                data-testid={`calc-duration-${d}`}
+                testId={`calc-duration-${d}`}
               >
                 {d} months
-              </button>
+              </TierToggle>
             ))}
           </div>
         </div>
@@ -121,20 +158,22 @@ function ImpactCalculator() {
         <div>
           <label className="text-white/70 text-xs font-semibold mb-2 block">Payment Option</label>
           <div className="flex gap-3">
-            <button
+            <TierToggle
+              active={option === "A"}
+              accent="cyan"
               onClick={() => setOption("A")}
-              className={`flex-1 py-2 rounded-lg text-sm font-bold border transition-all ${option === "A" ? "bg-[#47d8ff] text-black border-[#47d8ff]" : "bg-white/5 text-white/70 border-white/10 hover:border-[#47d8ff]/40"}`}
-              data-testid="calc-option-a"
+              testId="calc-option-a"
             >
               Option A — Monthly
-            </button>
-            <button
+            </TierToggle>
+            <TierToggle
+              active={option === "B"}
+              accent="cyan"
               onClick={() => setOption("B")}
-              className={`flex-1 py-2 rounded-lg text-sm font-bold border transition-all ${option === "B" ? "bg-[#47d8ff] text-black border-[#47d8ff]" : "bg-white/5 text-white/70 border-white/10 hover:border-[#47d8ff]/40"}`}
-              data-testid="calc-option-b"
+              testId="calc-option-b"
             >
               Option B — Full Pay
-            </button>
+            </TierToggle>
           </div>
         </div>
       </div>
@@ -173,7 +212,8 @@ function ImpactCalculator() {
         </div>
       </div>
       <p className="text-white/30 text-xs mt-3 text-center">Extension months available at 30% off original rate.</p>
-    </div>
+      </CardContent>
+    </Card>
   );
 }
 
@@ -191,7 +231,8 @@ function ExcelCalculator() {
   const discountedTotal = option === "B" ? Math.round(total * (1 - discountPct)) : total;
 
   return (
-    <div className="bg-black border border-[#FB0000]/20 rounded-2xl p-6 shadow-[0_0_40px_rgba(251,0,0,0.08)]">
+    <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
+      <CardContent className="p-6">
       <p className="text-[#FB0000] text-xs font-bold uppercase tracking-widest mb-5">Payment Calculator — EXCEL Partnership™</p>
 
       <div className="space-y-4 mb-6">
@@ -199,14 +240,15 @@ function ExcelCalculator() {
           <label className="text-white/70 text-xs font-semibold mb-2 block">Monthly Rate</label>
           <div className="flex gap-3">
             {[13500, 15500, 17500].map(rate => (
-              <button
+              <TierToggle
                 key={rate}
+                active={monthlyRate === rate}
+                accent="red"
                 onClick={() => setMonthlyRate(rate)}
-                className={`flex-1 py-2 rounded-lg text-sm font-bold border transition-all ${monthlyRate === rate ? "bg-[#FB0000] text-white border-[#FB0000]" : "bg-white/5 text-white/70 border-white/10 hover:border-[#FB0000]/40"}`}
-                data-testid={`excel-rate-${rate}`}
+                testId={`excel-rate-${rate}`}
               >
                 ${rate.toLocaleString()}
-              </button>
+              </TierToggle>
             ))}
           </div>
         </div>
@@ -214,29 +256,36 @@ function ExcelCalculator() {
         <div>
           <label className="text-white/70 text-xs font-semibold mb-2 block">Duration</label>
           <div className="flex gap-3">
-            <div className="flex-1 py-2 rounded-lg text-sm font-bold border bg-[#FB0000]/10 text-[#FB0000] border-[#FB0000]/30 text-center">
+            <TierToggle
+              active
+              accent="red"
+              onClick={() => {}}
+              testId="excel-duration-12mo"
+            >
               12 months
-            </div>
+            </TierToggle>
           </div>
         </div>
 
         <div>
           <label className="text-white/70 text-xs font-semibold mb-2 block">Payment Option</label>
           <div className="flex gap-3">
-            <button
+            <TierToggle
+              active={option === "A"}
+              accent="red"
               onClick={() => setOption("A")}
-              className={`flex-1 py-2 rounded-lg text-sm font-bold border transition-all ${option === "A" ? "bg-[#FB0000] text-white border-[#FB0000]" : "bg-white/5 text-white/70 border-white/10 hover:border-[#FB0000]/40"}`}
-              data-testid="excel-option-a"
+              testId="excel-option-a"
             >
               Option A — Monthly
-            </button>
-            <button
+            </TierToggle>
+            <TierToggle
+              active={option === "B"}
+              accent="red"
               onClick={() => setOption("B")}
-              className={`flex-1 py-2 rounded-lg text-sm font-bold border transition-all ${option === "B" ? "bg-[#FB0000] text-white border-[#FB0000]" : "bg-white/5 text-white/70 border-white/10 hover:border-[#FB0000]/40"}`}
-              data-testid="excel-option-b"
+              testId="excel-option-b"
             >
               Option B — Full Pay
-            </button>
+            </TierToggle>
           </div>
         </div>
       </div>
@@ -273,7 +322,8 @@ function ExcelCalculator() {
         </div>
       </div>
       <p className="text-white/30 text-xs mt-3 text-center">Extension months available at 30% off. Most practices renew.</p>
-    </div>
+      </CardContent>
+    </Card>
   );
 }
 
@@ -375,7 +425,7 @@ export default function Services() {
 
             <div className="flex flex-wrap gap-4">
               <Button
-                className="bg-[#FB0000] hover:bg-[#FB0000] text-white font-black text-base px-8 py-6 cta-bounce"
+                className="cta-bounce bg-[#FB0000] text-white font-black text-base px-8 py-6"
                 style={{ fontFamily: 'Nunito, sans-serif' }}
                 asChild
                 data-testid="hero-cta-assessment"
@@ -387,7 +437,9 @@ export default function Services() {
               </Button>
               <Button
                 variant="outline"
-                className="border-[#47d8ff]/40 text-[#47d8ff] bg-[#47d8ff]/5 font-bold text-base px-8 py-6"
+                size="lg"
+                className="cta-bounce-lilac border-white bg-[#AEA1EA]/20 text-white font-black text-base px-8 py-6"
+                style={{ fontFamily: 'Nunito, sans-serif' }}
                 onClick={() => scrollTo("overview")}
                 data-testid="hero-cta-overview"
               >
@@ -476,8 +528,10 @@ export default function Services() {
           <motion.div
             initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }} transition={{ duration: 0.7 }}
-            className="bg-[#47d8ff]/6 rounded-2xl p-8 pxc-halo-pulse"
+            className="pxc-halo-pulse"
           >
+            <Card className="bg-black border border-[#AEA1EA]/30 card-glow-lilac hover-elevate transition-all duration-300">
+              <CardContent className="p-8">
             <div className="flex items-start gap-4">
               <div className="w-12 h-12 bg-[#47d8ff]/15 rounded-xl flex items-center justify-center flex-shrink-0 border border-[#47d8ff]/25">
                 <Shield className="h-6 w-6 text-[#47d8ff]" />
@@ -495,6 +549,8 @@ export default function Services() {
                 </p>
               </div>
             </div>
+              </CardContent>
+            </Card>
           </motion.div>
           </BeamCard>
         </div>
@@ -567,8 +623,9 @@ export default function Services() {
             <motion.div
               initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }} transition={{ duration: 0.6 }}
-              className="bg-black border border-[#47d8ff]/20 rounded-2xl p-7"
             >
+              <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300 h-full">
+                <CardContent className="p-7">
               <div className="flex items-center gap-3 mb-4">
                 <div className="w-10 h-10 bg-[#47d8ff]/10 rounded-lg flex items-center justify-center border border-[#47d8ff]/20">
                   <BarChart3 className="h-5 w-5 text-[#47d8ff]" />
@@ -593,14 +650,17 @@ export default function Services() {
                   </div>
                 ))}
               </div>
+                </CardContent>
+              </Card>
             </motion.div>
 
             {/* Lost Revenue Report */}
             <motion.div
               initial={{ opacity: 0, x: 20 }} whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }} transition={{ duration: 0.6 }}
-              className="bg-black border border-[#AEA1EA]/20 rounded-2xl p-7"
             >
+              <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300 h-full">
+                <CardContent className="p-7">
               <div className="flex items-center gap-3 mb-4">
                 <div className="w-10 h-10 bg-[#AEA1EA]/10 rounded-lg flex items-center justify-center border border-[#AEA1EA]/20">
                   <TrendingUp className="h-5 w-5 text-[#AEA1EA]" />
@@ -623,14 +683,17 @@ export default function Services() {
                   <span className="text-white/70 text-sm">{item}</span>
                 </div>
               ))}
+                </CardContent>
+              </Card>
             </motion.div>
 
             {/* AI Integration Opportunity Map */}
             <motion.div
               initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }} transition={{ duration: 0.6, delay: 0.1 }}
-              className="bg-black border border-[#47d8ff]/15 rounded-2xl p-7"
             >
+              <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300 h-full">
+                <CardContent className="p-7">
               <div className="flex items-center gap-3 mb-4">
                 <div className="w-10 h-10 bg-[#47d8ff]/10 rounded-lg flex items-center justify-center border border-[#47d8ff]/20">
                   <Lightbulb className="h-5 w-5 text-[#47d8ff]" />
@@ -654,14 +717,17 @@ export default function Services() {
                   <span className="text-white/70 text-sm">{item}</span>
                 </div>
               ))}
+                </CardContent>
+              </Card>
             </motion.div>
 
             {/* AI Governance Starter Kit */}
             <motion.div
               initial={{ opacity: 0, x: 20 }} whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }} transition={{ duration: 0.6, delay: 0.1 }}
-              className="bg-black border border-[#AEA1EA]/15 rounded-2xl p-7"
             >
+              <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300 h-full">
+                <CardContent className="p-7">
               <div className="flex items-center gap-3 mb-4">
                 <div className="w-10 h-10 bg-[#AEA1EA]/10 rounded-lg flex items-center justify-center border border-[#AEA1EA]/20">
                   <Shield className="h-5 w-5 text-[#AEA1EA]" />
@@ -682,6 +748,8 @@ export default function Services() {
                   <span className="text-white/70 text-sm">{item}</span>
                 </div>
               ))}
+                </CardContent>
+              </Card>
             </motion.div>
           </div>
 
@@ -689,8 +757,10 @@ export default function Services() {
           <motion.div
             initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }} transition={{ duration: 0.6 }}
-            className="bg-white/3 border border-white/8 rounded-2xl p-8 mb-10"
+            className="mb-10"
           >
+            <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
+              <CardContent className="p-8">
             <h3 className="text-lg font-black text-white mb-6" style={{ fontFamily: 'Nunito, sans-serif' }}>How the Assessment Works</h3>
             <div className="grid md:grid-cols-3 gap-8">
               {[
@@ -739,6 +809,8 @@ export default function Services() {
                 </div>
               ))}
             </div>
+              </CardContent>
+            </Card>
           </motion.div>
 
           {/* Clarity Guarantee */}
@@ -760,7 +832,7 @@ export default function Services() {
 
           <div className="flex flex-wrap gap-4">
             <Button
-              className="bg-[#47d8ff] hover:bg-[#47d8ff] text-black font-black px-8 py-6 text-base"
+              className="cta-bounce bg-[#FB0000] text-white font-black px-8 py-6 text-base"
               style={{ fontFamily: 'Nunito, sans-serif' }}
               asChild
               data-testid="assessment-cta"
@@ -772,7 +844,8 @@ export default function Services() {
             </Button>
             <Button
               variant="outline"
-              className="border-[#47d8ff]/30 text-[#47d8ff] bg-transparent font-bold px-8 py-6"
+              className="cta-bounce-lilac border-white bg-[#AEA1EA]/20 text-white font-black px-8 py-6 text-base"
+              style={{ fontFamily: 'Nunito, sans-serif' }}
               asChild
               data-testid="assessment-cta-call"
             >
@@ -883,8 +956,9 @@ export default function Services() {
                   key={title}
                   initial={{ opacity: 0, y: 15 }} whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }} transition={{ duration: 0.5 }}
-                  className="bg-black border border-white/10 rounded-2xl p-6"
                 >
+                  <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300 h-full">
+                    <CardContent className="p-6">
                   <div className="flex items-center gap-3 mb-3">
                     <div className="w-9 h-9 rounded-lg flex items-center justify-center flex-shrink-0" style={{ backgroundColor: `${color}15`, border: `1px solid ${color}30` }}>
                       <Icon className="h-4 w-4" style={{ color }} />
@@ -900,6 +974,8 @@ export default function Services() {
                       </div>
                     ))}
                   </div>
+                    </CardContent>
+                  </Card>
                 </motion.div>
               ))}
             </div>
@@ -909,8 +985,10 @@ export default function Services() {
           <motion.div
             initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }} transition={{ duration: 0.6 }}
-            className="bg-white/3 border border-white/8 rounded-2xl p-8 mb-10"
+            className="mb-10"
           >
+            <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
+              <CardContent className="p-8">
             <p className="text-white/50 text-xs font-bold uppercase tracking-widest mb-6">Core Transformation Deliverables — Also Included</p>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {[
@@ -933,13 +1011,16 @@ export default function Services() {
                 </div>
               ))}
             </div>
+              </CardContent>
+            </Card>
           </motion.div>
 
           {/* Payment Calculator + CTA */}
           <div className="grid lg:grid-cols-2 gap-8 items-start">
             <ImpactCalculator />
             <div className="flex flex-col gap-6">
-              <div className="bg-white/3 border border-white/8 rounded-xl p-6">
+              <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
+                <CardContent className="p-6">
                 <h4 className="text-white font-black text-base mb-3" style={{ fontFamily: 'Nunito, sans-serif' }}>Payment Structure</h4>
                 <div className="space-y-3">
                   <div>
@@ -955,9 +1036,11 @@ export default function Services() {
                     <p className="text-white/50 text-xs">Additional months available at 30% off original monthly rate. An amended Treatment Plan is provided at the start of each extension period.</p>
                   </div>
                 </div>
-              </div>
+                </CardContent>
+              </Card>
               <Button
-                className="bg-[#AEA1EA] hover:bg-[#AEA1EA] text-black font-black px-8 py-6 text-base w-full cta-bounce-lilac"
+                variant="outline"
+                className="cta-bounce-lilac border-white bg-[#AEA1EA]/20 text-white font-black px-8 py-6 text-base w-full"
                 style={{ fontFamily: 'Nunito, sans-serif' }}
                 asChild
                 data-testid="impact-cta"
@@ -1044,8 +1127,10 @@ export default function Services() {
               <motion.div
                 initial={{ opacity: 0, x: -15 }} whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }} transition={{ duration: 0.5 }}
-                className="bg-black border border-[#FB0000]/20 rounded-2xl p-6 col-span-full"
+                className="col-span-full"
               >
+                <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
+                  <CardContent className="p-6">
                 <div className="flex items-center gap-3 mb-3">
                   <div className="w-9 h-9 bg-[#FB0000]/10 rounded-lg flex items-center justify-center flex-shrink-0 border border-[#FB0000]/20">
                     <Cpu className="h-4 w-4 text-[#FB0000]" />
@@ -1061,6 +1146,8 @@ export default function Services() {
                     </div>
                   ))}
                 </div>
+                  </CardContent>
+                </Card>
               </motion.div>
 
               {[
@@ -1097,8 +1184,9 @@ export default function Services() {
                   key={title}
                   initial={{ opacity: 0, y: 15 }} whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }} transition={{ duration: 0.5 }}
-                  className="bg-black border border-white/10 rounded-2xl p-6"
                 >
+                  <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300 h-full">
+                    <CardContent className="p-6">
                   <div className="flex items-center gap-3 mb-3">
                     <div className="w-9 h-9 rounded-lg flex items-center justify-center flex-shrink-0" style={{ backgroundColor: `${color}15`, border: `1px solid ${color}30` }}>
                       <Icon className="h-4 w-4" style={{ color }} />
@@ -1114,6 +1202,8 @@ export default function Services() {
                       </div>
                     ))}
                   </div>
+                    </CardContent>
+                  </Card>
                 </motion.div>
               ))}
             </div>
@@ -1123,7 +1213,8 @@ export default function Services() {
           <div className="grid lg:grid-cols-2 gap-8 items-start mb-10">
             <ExcelCalculator />
             <div className="flex flex-col gap-5">
-              <div className="bg-white/3 border border-white/8 rounded-xl p-6">
+              <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
+                <CardContent className="p-6">
                 <p className="text-white/50 text-xs font-bold uppercase tracking-widest mb-4">Core Transformation Deliverables Also Included</p>
                 <div className="space-y-4">
                   {[
@@ -1145,9 +1236,10 @@ export default function Services() {
                     </div>
                   ))}
                 </div>
-              </div>
+                </CardContent>
+              </Card>
               <Button
-                className="bg-[#FB0000] hover:bg-[#FB0000] text-white font-black px-8 py-6 text-base w-full cta-bounce"
+                className="cta-bounce bg-[#FB0000] text-white font-black px-8 py-6 text-base w-full"
                 style={{ fontFamily: 'Nunito, sans-serif' }}
                 asChild
                 data-testid="excel-cta"
@@ -1220,20 +1312,24 @@ export default function Services() {
                 key={title}
                 initial={{ opacity: 0, y: 15 }} whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }} transition={{ duration: 0.5 }}
-                className="bg-black border border-white/10 rounded-2xl p-6 card-glow-lilac"
               >
+                <Card className="bg-black border border-white/10 card-glow-lilac hover-elevate transition-all duration-300 h-full">
+                  <CardContent className="p-6">
                 <div className="w-10 h-10 rounded-lg flex items-center justify-center mb-4" style={{ backgroundColor: `${color}15`, border: `1px solid ${color}30` }}>
                   <Icon className="h-5 w-5" style={{ color }} />
                 </div>
                 <h4 className="text-white font-black text-base mb-2" style={{ fontFamily: 'Nunito, sans-serif' }}>{title}</h4>
                 <p className="text-white/60 text-sm leading-relaxed">{desc}</p>
+                  </CardContent>
+                </Card>
               </motion.div>
             ))}
           </div>
 
           {/* Who it's for + What you walk away with */}
           <div className="grid md:grid-cols-2 gap-8 mb-10">
-            <div className="bg-white/3 border border-white/8 rounded-xl p-6">
+            <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
+              <CardContent className="p-6">
               <p className="text-[#AEA1EA] text-xs font-bold uppercase tracking-widest mb-4">Who the Playground Is For</p>
               {["Practice managers and administrators", "Physician owners and partners", "Office managers at single and multi-location practices", "Healthcare team leads building new skills", "Anyone who wants to learn AI before their competitors do"].map(item => (
                 <div key={item} className="flex items-start gap-3 mb-3">
@@ -1241,8 +1337,10 @@ export default function Services() {
                   <span className="text-white/70 text-sm">{item}</span>
                 </div>
               ))}
-            </div>
-            <div className="bg-white/3 border border-white/8 rounded-xl p-6">
+              </CardContent>
+            </Card>
+            <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
+              <CardContent className="p-6">
               <p className="text-[#47d8ff] text-xs font-bold uppercase tracking-widest mb-4">What You'll Walk Away With Each Month</p>
               {["1 new AI tool or workflow tested and ready to implement", "1 live training (recordings included)", "Answers to your specific AI questions", "A community of people solving the same problems", "Early access to everything PXC builds"].map(item => (
                 <div key={item} className="flex items-start gap-3 mb-3">
@@ -1250,14 +1348,16 @@ export default function Services() {
                   <span className="text-white/70 text-sm">{item}</span>
                 </div>
               ))}
-            </div>
+              </CardContent>
+            </Card>
           </div>
 
           <div className="text-center">
             <div className="text-5xl font-black text-white mb-1" style={{ fontFamily: 'Nunito, sans-serif' }}>$197 <span className="text-2xl text-white/50 font-normal">/month</span></div>
             <p className="text-white/45 text-sm mb-6">Cancel anytime. No long-term commitment. · Founding member rate: $99/month</p>
             <Button
-              className="bg-[#AEA1EA] hover:bg-[#AEA1EA] text-black font-black px-10 py-6 text-base cta-bounce-lilac"
+              variant="outline"
+              className="cta-bounce-lilac border-white bg-[#AEA1EA]/20 text-white font-black px-10 py-6 text-base"
               style={{ fontFamily: 'Nunito, sans-serif' }}
               asChild
               data-testid="playground-cta"
@@ -1331,13 +1431,16 @@ export default function Services() {
                   key={num}
                   initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true }} transition={{ duration: 0.5, delay: i * 0.08 }}
-                  className="bg-black border border-white/10 rounded-xl p-6 flex gap-4"
                 >
+                  <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
+                    <CardContent className="p-6 flex gap-4">
                   <div className="text-[#47d8ff] text-xs font-black uppercase tracking-widest w-16 flex-shrink-0 pt-0.5">{num}</div>
                   <div>
                     <h4 className="text-white font-black text-base mb-2" style={{ fontFamily: 'Nunito, sans-serif' }}>{title}</h4>
                     <p className="text-white/55 text-sm italic leading-relaxed font-quote">{desc}</p>
                   </div>
+                    </CardContent>
+                  </Card>
                 </motion.div>
               ))}
             </div>
@@ -1381,8 +1484,10 @@ export default function Services() {
           <motion.div
             initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }} transition={{ duration: 0.6 }}
-            className="bg-white/3 border border-white/8 rounded-xl p-7 mb-10"
+            className="mb-10"
           >
+            <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
+              <CardContent className="p-7">
             <p className="text-white/50 text-xs font-bold uppercase tracking-widest mb-5">What's Included — Core Deliverables Across All Formats</p>
             <div className="grid sm:grid-cols-2 gap-3">
               {[
@@ -1401,6 +1506,8 @@ export default function Services() {
                 </div>
               ))}
             </div>
+              </CardContent>
+            </Card>
           </motion.div>
 
           {/* Natural pathway quote */}
@@ -1436,7 +1543,7 @@ export default function Services() {
             <p className="text-white/60 text-sm mb-6">Jennifer speaks and trains on AI, leadership, culture, and patient experience — for medical practices, associations, conferences, and healthcare organizations.</p>
             <div className="flex flex-wrap gap-4 justify-center">
               <Button
-                className="bg-[#47d8ff] hover:bg-[#47d8ff] text-black font-black px-10 py-6 text-base"
+                className="cta-bounce bg-[#FB0000] text-white font-black px-10 py-6 text-base"
                 style={{ fontFamily: 'Nunito, sans-serif' }}
                 asChild
                 data-testid="blueprint-cta-book"
@@ -1448,7 +1555,8 @@ export default function Services() {
               </Button>
               <Button
                 variant="outline"
-                className="border-white/20 text-white/70 font-bold px-8 py-6"
+                className="cta-bounce-lilac border-white bg-[#AEA1EA]/20 text-white font-black px-8 py-6"
+                style={{ fontFamily: 'Nunito, sans-serif' }}
                 asChild
                 data-testid="blueprint-cta-phone"
               >
@@ -1521,7 +1629,7 @@ export default function Services() {
                   <td colSpan={3}></td>
                   <td className="px-4 py-4 bg-[#FB0000]/10 rounded-b-xl border-x border-b border-[#FB0000]/25">
                     <Button
-                      className="bg-[#FB0000] hover:bg-[#FB0000] text-white font-black w-full text-xs cta-bounce"
+                      className="cta-bounce bg-[#FB0000] text-white font-black w-full px-8 py-5"
                       asChild
                       data-testid="compare-cta"
                     >
@@ -1554,25 +1662,28 @@ export default function Services() {
                 key={i}
                 initial={{ opacity: 0, y: 10 }} whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }} transition={{ duration: 0.4, delay: i * 0.05 }}
-                className="border border-white/10 rounded-xl overflow-hidden bg-white/2"
               >
-                <button
-                  className="w-full flex items-start justify-between gap-4 px-6 py-5 text-left"
-                  onClick={() => setOpenFaq(openFaq === i ? null : i)}
-                  data-testid={`faq-${i}`}
-                  aria-expanded={openFaq === i}
-                >
-                  <span className="text-white font-semibold text-sm leading-relaxed">{faq.q}</span>
-                  {openFaq === i
-                    ? <ChevronUp className="h-4 w-4 text-[#47d8ff] flex-shrink-0 mt-0.5" />
-                    : <ChevronDown className="h-4 w-4 text-white/40 flex-shrink-0 mt-0.5" />
-                  }
-                </button>
-                {openFaq === i && (
-                  <div className="px-6 pb-5">
-                    <p className="text-white/65 text-sm leading-relaxed">{faq.a}</p>
-                  </div>
-                )}
+                <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
+                  <CardContent className="p-0">
+                    <button
+                      className="w-full flex items-start justify-between gap-4 px-6 py-5 text-left"
+                      onClick={() => setOpenFaq(openFaq === i ? null : i)}
+                      data-testid={`faq-${i}`}
+                      aria-expanded={openFaq === i}
+                    >
+                      <span className="text-white font-semibold text-sm leading-relaxed">{faq.q}</span>
+                      {openFaq === i
+                        ? <ChevronUp className="h-4 w-4 text-[#47d8ff] flex-shrink-0 mt-0.5" />
+                        : <ChevronDown className="h-4 w-4 text-white/40 flex-shrink-0 mt-0.5" />
+                      }
+                    </button>
+                    {openFaq === i && (
+                      <div className="px-6 pb-5">
+                        <p className="text-white/65 text-sm leading-relaxed">{faq.a}</p>
+                      </div>
+                    )}
+                  </CardContent>
+                </Card>
               </motion.div>
             ))}
           </div>
@@ -1586,7 +1697,7 @@ export default function Services() {
             <p className="text-white/55 mb-8">The Assessment is the fastest path to clarity — and clarity is the first step to transformation.</p>
             <div className="flex flex-wrap gap-4 justify-center">
               <Button
-                className="bg-[#FB0000] hover:bg-[#FB0000] text-white font-black px-10 py-6 text-base cta-bounce"
+                className="cta-bounce bg-[#FB0000] text-white font-black px-10 py-6 text-base"
                 style={{ fontFamily: 'Nunito, sans-serif' }}
                 asChild
                 data-testid="final-cta-assessment"
@@ -1598,7 +1709,8 @@ export default function Services() {
               </Button>
               <Button
                 variant="outline"
-                className="border-white/20 text-white/70 font-bold px-8 py-6"
+                className="cta-bounce-lilac border-white bg-[#AEA1EA]/20 text-white font-black px-8 py-6"
+                style={{ fontFamily: 'Nunito, sans-serif' }}
                 asChild
                 data-testid="final-cta-phone"
               >

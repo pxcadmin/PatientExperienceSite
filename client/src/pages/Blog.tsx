@@ -118,7 +118,7 @@ export default function Blog() {
       </section>
 
       {/* Category Filter - WHITE background */}
-      <section className="py-8 bg-white border-b border-gray-200">
+      <section className="py-8 bg-white border-b border-[#AEA1EA]/30">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-wrap gap-2 justify-center">
             {categories.map((category) => (
@@ -126,9 +126,9 @@ export default function Blog() {
                 key={category}
                 variant={category === "All" ? "default" : "outline"}
                 size="sm"
-                className={category === "All" 
-                  ? "bg-[#FB0000] hover:bg-[#FB0000] text-white" 
-                  : "border-gray-300 text-gray-700 hover:border-[#FB0000] hover:text-[#FB0000]"
+                className={category === "All"
+                  ? "cta-bounce bg-[#FB0000] text-white font-black"
+                  : "border-[#AEA1EA]/40 text-black font-semibold"
                 }
                 data-testid={`button-category-${category.toLowerCase().replace(/\s+/g, '-')}`}
               >
@@ -146,28 +146,32 @@ export default function Blog() {
             <div className="mb-4">
               <Badge className="mb-2 bg-[#FB0000] text-white">Featured Article</Badge>
             </div>
-            <Card className="hover-elevate border-gray-200">
+            <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
               <div className="grid md:grid-cols-2 gap-6">
-                <div className="bg-gray-100 rounded-l-lg flex items-center justify-center p-12">
-                  <div className="text-6xl">📊</div>
+                <div className="bg-[#AEA1EA]/10 rounded-l-lg flex items-center justify-center p-12">
+                  <div className="w-20 h-20 rounded-2xl bg-[#FB0000]/15 border border-[#FB0000]/30 flex items-center justify-center">
+                    <User className="h-10 w-10 text-[#FB0000]" />
+                  </div>
                 </div>
                 <div className="p-6 flex flex-col justify-center">
                   <Badge className="w-fit mb-2 bg-[#47d8ff] text-black">{samplePosts[0].category}</Badge>
-                  <h2 className="text-3xl font-bold mb-4 text-black">{samplePosts[0].title}</h2>
-                  <p className="text-gray-600 mb-6">{samplePosts[0].excerpt}</p>
-                  <div className="flex items-center space-x-4 text-sm text-gray-500 mb-6">
-                    <div className="flex items-center space-x-1">
+                  <h2 className="text-3xl font-bold mb-4 text-white">{samplePosts[0].title}</h2>
+                  <p className="text-white/70 mb-6">{samplePosts[0].excerpt}</p>
+                  <div className="flex items-center gap-4 text-sm text-white/60 mb-6 flex-wrap">
+                    <div className="flex items-center gap-1">
                       <User className="h-4 w-4" />
                       <span>{samplePosts[0].author}</span>
                     </div>
-                    <div className="flex items-center space-x-1">
+                    <div className="flex items-center gap-1">
                       <Calendar className="h-4 w-4" />
                       <span>{samplePosts[0].publishedDate.toLocaleDateString()}</span>
                     </div>
                   </div>
-                  <Button 
-                    className="w-fit bg-[#FB0000] hover:bg-[#FB0000] text-white transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]"
-                    asChild 
+                  <Button
+                    size="lg"
+                    className="w-fit cta-bounce bg-[#FB0000] text-white font-black"
+                    style={{ fontFamily: 'Nunito, sans-serif' }}
+                    asChild
                     data-testid="button-read-featured"
                   >
                     <Link href={`/blog/${samplePosts[0].slug}`}>
@@ -188,15 +192,14 @@ export default function Blog() {
           <h2 className="text-3xl font-bold mb-8 text-white">Latest Articles</h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {samplePosts.filter(p => !p.featured).map((post) => (
-              <Card key={post.id} className="hover-elevate flex flex-col bg-white/5 border-white/10" data-testid={`card-post-${post.id}`}>
-                <div className="bg-white/10 h-48 rounded-t-lg flex items-center justify-center">
-                  <div className="text-5xl">
-                    {post.category === "Technology" && "💻"}
-                    {post.category === "Patient Experience" && "😊"}
-                    {post.category === "Leadership" && "👔"}
-                    {post.category === "Operations" && "⚙️"}
-                    {post.category === "PXC Insights" && "🧩"}
-                    {post.category === "Staff Management" && "👥"}
+              <Card
+                key={post.id}
+                className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300 flex flex-col"
+                data-testid={`card-post-${post.id}`}
+              >
+                <div className="bg-[#AEA1EA]/10 border-b border-[#AEA1EA]/20 h-48 rounded-t-lg flex items-center justify-center">
+                  <div className="w-16 h-16 rounded-2xl bg-[#FB0000]/15 border border-[#FB0000]/30 flex items-center justify-center">
+                    <Calendar className="h-8 w-8 text-[#FB0000]" />
                   </div>
                 </div>
                 <CardHeader>
@@ -205,22 +208,23 @@ export default function Blog() {
                   <CardDescription className="line-clamp-3 text-[#AEA1EA]">{post.excerpt}</CardDescription>
                 </CardHeader>
                 <CardContent className="mt-auto">
-                  <div className="flex items-center space-x-4 text-sm text-[#AEA1EA]">
-                    <div className="flex items-center space-x-1">
+                  <div className="flex items-center gap-4 text-sm text-[#AEA1EA] flex-wrap">
+                    <div className="flex items-center gap-1">
                       <User className="h-4 w-4" />
                       <span>{post.author}</span>
                     </div>
-                    <div className="flex items-center space-x-1">
+                    <div className="flex items-center gap-1">
                       <Calendar className="h-4 w-4" />
                       <span>{post.publishedDate.toLocaleDateString()}</span>
                     </div>
                   </div>
                 </CardContent>
                 <CardFooter>
-                  <Button 
-                    variant="outline" 
-                    className="w-full border-[#47d8ff] text-[#47d8ff] hover:bg-[#47d8ff]/10" 
-                    asChild 
+                  <Button
+                    variant="outline"
+                    className="w-full cta-bounce-lilac border-white bg-[#AEA1EA]/20 text-white font-black"
+                    style={{ fontFamily: 'Nunito, sans-serif' }}
+                    asChild
                     data-testid={`button-read-${post.id}`}
                   >
                     <Link href={`/blog/${post.slug}`}>
@@ -241,18 +245,20 @@ export default function Blog() {
           <h2 className="text-3xl sm:text-4xl font-bold mb-6 text-black">
             Stay <span className="text-[#FB0000]">Informed</span>
           </h2>
-          <p className="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">
+          <p className="text-lg text-black/70 mb-8 max-w-2xl mx-auto">
             Get the latest insights on patient experience and practice transformation delivered to your inbox.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center max-w-md mx-auto">
             <input
               type="email"
               placeholder="Your email address"
-              className="flex h-10 w-full rounded-md border border-gray-300 bg-white px-3 py-2 text-sm text-black placeholder:text-gray-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FB0000] focus-visible:ring-offset-2"
+              className="flex h-10 w-full rounded-md border border-[#AEA1EA]/40 bg-white px-3 py-2 text-sm text-black placeholder:text-black/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FB0000] focus-visible:ring-offset-2"
               data-testid="input-newsletter-email"
             />
-            <Button 
-              className="whitespace-nowrap bg-[#FB0000] hover:bg-[#FB0000] text-white transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]" 
+            <Button
+              size="lg"
+              className="whitespace-nowrap cta-bounce bg-[#FB0000] text-white font-black"
+              style={{ fontFamily: 'Nunito, sans-serif' }}
               data-testid="button-subscribe"
             >
               Subscribe

@@ -241,7 +241,7 @@ function ScorecardQuiz() {
                 data-testid={`scorecard-option-${currentQ}-${value}`}
                 className={`w-full text-left flex items-start gap-4 p-4 rounded-xl border-2 transition-all hover-elevate ${
                   isSelected
-                    ? "border-[#47d8ff] bg-[#47d8ff]/5 shadow-[0_0_20px_rgba(71,216,255,0.15)]"
+                    ? "border-[#47d8ff] bg-[#47d8ff]/5"
                     : "border-white/10 bg-white/[0.02]"
                 }`}
               >
@@ -268,7 +268,8 @@ function ScorecardQuiz() {
               variant="outline"
               size="lg"
               onClick={handleBack}
-              className="border-white/20 text-[#AEA1EA] bg-transparent"
+              className="cta-bounce-lilac border-white bg-[#AEA1EA]/20 text-white font-black"
+              style={{ fontFamily: 'Nunito, sans-serif' }}
               data-testid="button-scorecard-back"
             >
               <ArrowLeft className="mr-2 h-4 w-4" />
@@ -277,7 +278,7 @@ function ScorecardQuiz() {
           )}
           <Button
             size="lg"
-            className="flex-1 bg-[#FB0000] text-white font-black"
+            className="flex-1 cta-bounce bg-[#FB0000] text-white font-black"
             style={{ fontFamily: 'Nunito, sans-serif' }}
             onClick={handleNext}
             disabled={!selected}
@@ -368,7 +369,7 @@ function ScorecardQuiz() {
         </Badge>
       </div>
 
-      <Card className="bg-white/[0.03] border-white/10">
+      <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
         <CardContent className="p-6 text-left space-y-4">
           <p className="text-[#AEA1EA] leading-relaxed">{result.description}</p>
           {topDomain && (
@@ -408,7 +409,8 @@ function ScorecardQuiz() {
         <Button
           variant="outline"
           size="lg"
-          className="border-white/20 text-[#AEA1EA] bg-transparent"
+          className="cta-bounce-lilac border-white bg-[#AEA1EA]/20 text-white font-black px-8"
+          style={{ fontFamily: 'Nunito, sans-serif' }}
           onClick={() => {
             setStage("intro");
             setCurrentQ(0);
@@ -702,8 +704,7 @@ export default function Contact() {
               return (
                 <Card
                   key={i}
-                  className="bg-white/[0.03] border-white/10 hover-elevate flex flex-col h-full transition-all hover:-translate-y-1"
-                  style={{ boxShadow: `0 0 0 0 ${path.color}00` }}
+                  className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate flex flex-col h-full transition-all duration-300"
                   data-testid={`path-card-${i}`}
                 >
                   <CardContent className="p-6 flex flex-col gap-4 h-full">
@@ -739,12 +740,8 @@ export default function Contact() {
                       ))}
                     </ul>
                     <Button
-                      className="w-full font-black mt-2"
-                      style={{
-                        fontFamily: 'Nunito, sans-serif',
-                        background: path.color,
-                        color: path.color === "#FB0000" ? "#fff" : "#000",
-                      }}
+                      className="w-full cta-bounce bg-[#FB0000] text-white font-black mt-2"
+                      style={{ fontFamily: 'Nunito, sans-serif' }}
                       asChild
                       data-testid={`path-cta-${i}`}
                     >
@@ -791,7 +788,7 @@ export default function Contact() {
             <p className="text-[#AEA1EA]">5 questions · 2 minutes · Instant results</p>
           </div>
 
-          <Card className="bg-white/[0.03] border-white/10 shadow-[0_0_60px_rgba(71,216,255,0.05)]">
+          <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
             <CardContent className="p-8 sm:p-10">
               <ScorecardQuiz />
             </CardContent>
@@ -834,7 +831,7 @@ export default function Contact() {
                 color: "#AEA1EA",
               },
             ].map((s, i) => (
-              <Card key={i} className="bg-white/[0.03] border-white/10 hover-elevate">
+              <Card key={i} className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
                 <CardContent className="p-6 space-y-4">
                   <div
                     className="text-5xl font-black"
@@ -907,7 +904,7 @@ export default function Contact() {
                     className="block"
                     data-testid={`contact-info-${info.label.toLowerCase()}`}
                   >
-                    <Card className="bg-white/[0.03] border-white/10 hover-elevate">
+                    <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
                       <CardContent className="p-5 flex items-start gap-4">
                         <div className="w-12 h-12 rounded-xl bg-[#FB0000]/10 border border-[#FB0000]/30 flex items-center justify-center flex-shrink-0">
                           <Icon className="h-6 w-6 text-[#FB0000]" />
@@ -923,7 +920,7 @@ export default function Contact() {
                   </a>
                 );
               })}
-              <Card className="bg-white/[0.03] border-white/10">
+              <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
                 <CardContent className="p-5 flex items-start gap-4">
                   <div className="w-12 h-12 rounded-xl bg-[#47d8ff]/10 border border-[#47d8ff]/30 flex items-center justify-center flex-shrink-0">
                     <Clock className="h-6 w-6 text-[#47d8ff]" />
@@ -939,7 +936,7 @@ export default function Contact() {
 
             {/* Form */}
             <div className="lg:col-span-3">
-              <Card className="bg-white/[0.03] border-white/10 shadow-[0_0_60px_rgba(251,0,0,0.05)]">
+              <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
                 <CardContent className="p-6 sm:p-8">
                   <Form {...form}>
                     <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-5">
@@ -1139,7 +1136,7 @@ export default function Contact() {
               <AccordionItem
                 key={i}
                 value={`item-${i}`}
-                className="border border-white/10 rounded-xl px-6 bg-white/[0.03] data-[state=open]:bg-white/[0.05]"
+                className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300 rounded-xl px-6"
               >
                 <AccordionTrigger
                   className="text-left hover:no-underline text-white py-5"

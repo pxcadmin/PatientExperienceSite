@@ -257,48 +257,32 @@ export default function Home() {
 
                 {/* Outer orbiting ellipse — VISIBLY rotates because width ≠ height */}
                 <motion.div
-                  className="absolute w-[450px] h-[375px] sm:w-[510px] sm:h-[430px] rounded-full pointer-events-none"
-                  style={{
-                    border: "3px solid rgba(71,216,255,0.55)",
-                    boxShadow: "0 0 28px rgba(71,216,255,0.45), 0 0 60px rgba(71,216,255,0.2), inset 0 0 28px rgba(71,216,255,0.15)",
-                    zIndex: 0,
-                  }}
+                  className="absolute w-[450px] h-[375px] sm:w-[510px] sm:h-[430px] rounded-full pointer-events-none hero-orbit-cyan-lg"
+                  style={{ zIndex: 0 }}
                   animate={{ rotate: 360 }}
                   transition={{ duration: 18, repeat: Infinity, ease: "linear" }}
                 />
 
                 {/* Middle orbiting ellipse — reverse rotation */}
                 <motion.div
-                  className="absolute w-[345px] h-[280px] sm:w-[395px] sm:h-[325px] rounded-full pointer-events-none"
-                  style={{
-                    border: "3px solid rgba(71,216,255,0.40)",
-                    boxShadow: "0 0 22px rgba(71,216,255,0.35), 0 0 45px rgba(71,216,255,0.15), inset 0 0 22px rgba(71,216,255,0.10)",
-                    zIndex: 0,
-                  }}
+                  className="absolute w-[345px] h-[280px] sm:w-[395px] sm:h-[325px] rounded-full pointer-events-none hero-orbit-cyan-md"
+                  style={{ zIndex: 0 }}
                   animate={{ rotate: -360 }}
                   transition={{ duration: 24, repeat: Infinity, ease: "linear" }}
                 />
 
                 {/* Inner orbiting ellipse */}
                 <motion.div
-                  className="absolute w-[245px] h-[195px] sm:w-[285px] sm:h-[235px] rounded-full pointer-events-none"
-                  style={{
-                    border: "3px solid rgba(71,216,255,0.25)",
-                    boxShadow: "0 0 16px rgba(71,216,255,0.25), inset 0 0 16px rgba(71,216,255,0.08)",
-                    zIndex: 0,
-                  }}
+                  className="absolute w-[245px] h-[195px] sm:w-[285px] sm:h-[235px] rounded-full pointer-events-none hero-orbit-cyan-sm"
+                  style={{ zIndex: 0 }}
                   animate={{ rotate: 360 }}
                   transition={{ duration: 32, repeat: Infinity, ease: "linear" }}
                 />
 
                 {/* Red glowing rectangle — ~1/2 inch wider, ~1 inch taller than image, square-path motion */}
                 <motion.div
-                  className="absolute w-[322px] sm:w-[386px] h-[444px] sm:h-[524px] rounded-2xl pointer-events-none"
-                  style={{
-                    border: "3px solid #FB0000",
-                    boxShadow: "0 0 55px rgba(251,0,0,0.70), 0 0 110px rgba(251,0,0,0.32), inset 0 0 18px rgba(251,0,0,0.12)",
-                    zIndex: 10,
-                  }}
+                  className="absolute w-[322px] sm:w-[386px] h-[444px] sm:h-[524px] rounded-2xl pointer-events-none hero-orbit-red"
+                  style={{ zIndex: 10 }}
                   animate={{ x: [0, 10, 10, -10, -10, 0], y: [-10, -10, 10, 10, -10, -10] }}
                   transition={{ duration: 9, repeat: Infinity, ease: "linear" }}
                 />
@@ -321,8 +305,8 @@ export default function Home() {
 
                   {/* 326+ card — upper RIGHT, above Jennifer's head */}
                   <motion.div
-                    className="absolute -right-10 -top-10 bg-black border border-[#47d8ff]/50 rounded-xl p-3 text-center"
-                    style={{ boxShadow: "0 0 20px rgba(71,216,255,0.25)", zIndex: 30 }}
+                    className="absolute -right-10 -top-10 bg-black border border-[#47d8ff]/50 rounded-xl p-3 text-center glow-stat-cyan"
+                    style={{ zIndex: 30 }}
                     animate={{ y: [0, -8, 0] }}
                     transition={{ duration: 3.5, repeat: Infinity, ease: "easeInOut" }}
                     data-testid="stat-card-326"
@@ -333,8 +317,8 @@ export default function Home() {
 
                   {/* 20+ Years card — LEFT, vertically centered on image */}
                   <motion.div
-                    className="absolute -left-12 top-1/2 -translate-y-1/2 bg-black border border-[#FB0000]/50 rounded-xl p-3 text-center"
-                    style={{ boxShadow: "0 0 20px rgba(251,0,0,0.25)", zIndex: 30 }}
+                    className="absolute -left-12 top-1/2 -translate-y-1/2 bg-black border border-[#FB0000]/50 rounded-xl p-3 text-center glow-stat-red"
+                    style={{ zIndex: 30 }}
                     animate={{ y: [0, -7, 0] }}
                     transition={{ duration: 4.2, repeat: Infinity, ease: "easeInOut", delay: 1.2 }}
                     data-testid="stat-card-20years"
@@ -345,8 +329,8 @@ export default function Home() {
 
                   {/* Name card — CENTER BOTTOM of image, overlapping the bottom edge */}
                   <motion.div
-                    className="absolute bottom-4 left-1/2 -translate-x-1/2 bg-black/90 border border-[#AEA1EA]/50 rounded-xl px-5 py-2.5 text-center whitespace-nowrap"
-                    style={{ boxShadow: "0 0 20px rgba(174,161,234,0.25)", zIndex: 30 }}
+                    className="absolute bottom-4 left-1/2 -translate-x-1/2 bg-black/90 border border-[#AEA1EA]/50 rounded-xl px-5 py-2.5 text-center whitespace-nowrap glow-stat-lilac"
+                    style={{ zIndex: 30 }}
                     animate={{ y: [0, -6, 0] }}
                     transition={{ duration: 4.8, repeat: Infinity, ease: "easeInOut", delay: 0.6 }}
                     data-testid="stat-card-name"
@@ -586,7 +570,7 @@ export default function Home() {
               >
                 <CursorGlow className="h-full block">
                 <BeamCard cyan className="h-full">
-                <Card className="card-glow-lilac bg-black border border-white/10 h-full transition-all duration-300 hover:border-[#AEA1EA]/40">
+                <Card className="card-glow-lilac hover-elevate bg-black border border-white/10 h-full transition-all duration-300 hover:border-[#AEA1EA]/40">
                   <CardHeader className="pb-3">
                     <div className="flex items-center gap-3 mb-3">
                       <div className="w-11 h-11 rounded-xl flex items-center justify-center border"
@@ -614,7 +598,7 @@ export default function Home() {
           </div>
 
           <div className="flex justify-center mb-12">
-            <div className="relative max-w-2xl w-full rounded-2xl overflow-hidden border border-[#AEA1EA]/20 shadow-[0_0_60px_rgba(174,161,234,0.15)]">
+            <div className="relative max-w-2xl w-full rounded-2xl overflow-hidden border border-[#AEA1EA]/20 card-glow-lilac">
               <img src={unifiedPxcSystem} alt="The Unified PXC System — Patient eXperience Consulting" className="w-full h-auto" />
               <DrawInSVG
                 d="M40,170 C150,40 350,40 460,170"
@@ -704,7 +688,7 @@ export default function Home() {
             </h2>
           </div>
 
-          <div className="overflow-x-auto rounded-2xl border border-white/15 shadow-[0_0_50px_rgba(71,216,255,0.08)]">
+          <div className="overflow-x-auto rounded-2xl border border-white/15 glow-cyan">
             <table className="w-full min-w-[700px] text-sm" data-testid="before-after-table">
               <thead>
                 <tr className="bg-black border-b border-white/10">
@@ -928,7 +912,7 @@ export default function Home() {
             </h2>
           </div>
 
-          <div className="overflow-x-auto rounded-2xl border border-white/15 shadow-[0_0_50px_rgba(174,161,234,0.08)]">
+          <div className="overflow-x-auto rounded-2xl border border-white/15 card-glow-lilac">
             <table className="w-full min-w-[750px] text-sm" data-testid="comparison-table">
               <thead>
                 <tr className="bg-black border-b border-white/10">
@@ -1007,7 +991,7 @@ export default function Home() {
             {/* LEFT: Carousel */}
             <div className="space-y-4">
               <div
-                className="relative rounded-2xl overflow-hidden border border-[#AEA1EA]/30 shadow-[0_0_50px_rgba(174,161,234,0.2)] aspect-[4/3] cursor-pointer"
+                className="relative rounded-2xl overflow-hidden border border-[#AEA1EA]/30 card-glow-lilac aspect-[4/3] cursor-pointer"
                 onTouchStart={(e) => { touchStartX.current = e.touches[0].clientX; }}
                 onTouchEnd={(e) => {
                   const diff = touchStartX.current - e.changedTouches[0].clientX;
@@ -1158,7 +1142,7 @@ export default function Home() {
                 initial={{ opacity: 0, y: 25 }} whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-40px" }} transition={{ duration: 0.5, delay: i * 0.1 }}
               >
-                <Card className="card-glow-lilac bg-black h-full flex flex-col transition-all duration-300"
+                <Card className="card-glow-lilac hover-elevate bg-black h-full flex flex-col transition-all duration-300"
                   style={{ border: `1px solid ${color}30` }}
                   data-testid={`pricing-card-${i}`}
                 >
@@ -1187,7 +1171,7 @@ export default function Home() {
           </div>
 
           <div className="max-w-3xl mx-auto mb-10">
-            <Card className="card-glow-lilac bg-black border border-[#AEA1EA]/30">
+            <Card className="card-glow-lilac hover-elevate transition-all duration-300 bg-black border border-[#AEA1EA]/30">
               <CardContent className="pt-6">
                 <div className="flex flex-col sm:flex-row gap-5 items-start sm:items-center">
                   <div className="flex-shrink-0 w-14 h-14 rounded-2xl bg-[#AEA1EA]/10 flex items-center justify-center border border-[#AEA1EA]/30">
@@ -1255,7 +1239,7 @@ export default function Home() {
                 viewport={{ once: true, margin: "-40px" }} transition={{ duration: 0.5, delay: i * 0.12 }}
                 className="relative z-10"
               >
-                <Card className="card-glow-lilac bg-black border border-white/10 h-full text-center hover:border-white/20 transition-all duration-300">
+                <Card className="card-glow-lilac hover-elevate bg-black border border-white/10 h-full text-center transition-all duration-300">
                   <CardHeader className="pb-4">
                     <div className="w-14 h-14 rounded-full flex items-center justify-center mx-auto mb-4 border-2"
                       style={{ backgroundColor: `${color}15`, borderColor: color }}>
@@ -1304,11 +1288,11 @@ export default function Home() {
 
           {/* YouTube Video Placeholder */}
           <div className="mb-14 max-w-3xl mx-auto">
-            <div className="relative w-full aspect-video bg-black rounded-2xl border border-[#47d8ff]/25 overflow-hidden group shadow-[0_0_50px_rgba(71,216,255,0.12)] cursor-pointer">
+            <div className="relative w-full aspect-video bg-black rounded-2xl border border-[#47d8ff]/25 overflow-hidden group glow-cyan cursor-pointer">
               <img src={jenniferHeadshot} alt="Watch: Your Free Strategy Session with Jennifer Explained" className="w-full h-full object-cover object-top opacity-40" />
               <div className="absolute inset-0 bg-gradient-to-br from-black/60 via-black/40 to-black/70" />
               <div className="absolute inset-0 flex items-center justify-center">
-                <div className="w-20 h-20 bg-[#FB0000] rounded-full flex items-center justify-center shadow-[0_0_50px_rgba(251,0,0,0.7)] group-hover:scale-110 transition-transform duration-300">
+                <div className="w-20 h-20 bg-[#FB0000] rounded-full flex items-center justify-center glow-red-intense group-hover:scale-110 transition-transform duration-300">
                   <Play className="h-8 w-8 text-white ml-1" />
                 </div>
               </div>
@@ -1528,7 +1512,7 @@ export default function Home() {
         <AuroraBackdrop opacity={0.1} />
         <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <BeamCard className="rounded-3xl">
-          <div className="relative rounded-3xl overflow-hidden border border-[#AEA1EA]/30 shadow-[0_0_80px_rgba(174,161,234,0.15)]">
+          <div className="relative rounded-3xl overflow-hidden border border-[#AEA1EA]/30 card-glow-lilac">
             <div className="absolute inset-0 bg-gradient-to-br from-[#AEA1EA]/10 via-black to-[#47d8ff]/8" />
             <div className="absolute -right-20 -top-20 w-64 h-64 rounded-full border border-[#47d8ff]/15 animate-pulse" />
             <div className="absolute -left-16 -bottom-16 w-48 h-48 rounded-full border border-[#AEA1EA]/10 animate-pulse" style={{ animationDelay: '1s' }} />

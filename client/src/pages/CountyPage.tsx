@@ -171,8 +171,10 @@ export default function CountyPage() {
       <div className="flex flex-col items-center justify-center min-h-[60vh] px-4 bg-black">
         <h1 className="text-4xl font-bold mb-4 text-white">County Not Found</h1>
         <p className="text-[#AEA1EA] mb-8">The county you're looking for doesn't exist.</p>
-        <Button 
-          className="bg-[#FB0000] hover:bg-[#FB0000] text-white transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]"
+        <Button
+          size="lg"
+          className="cta-bounce bg-[#FB0000] text-white font-black"
+          style={{ fontFamily: 'Nunito, sans-serif' }}
           asChild
         >
           <Link href="/services">
@@ -196,7 +198,7 @@ export default function CountyPage() {
             ]}
           />
           <div className="text-center">
-            <div className="flex items-center justify-center space-x-2 mb-4">
+            <div className="flex items-center justify-center gap-2 mb-4 flex-wrap">
               <MapPin className="h-6 w-6 text-[#FB0000]" />
               <span className="text-lg text-[#AEA1EA]">{county.region}</span>
             </div>
@@ -208,7 +210,8 @@ export default function CountyPage() {
             </p>
             <Button
               size="lg"
-              className="text-lg px-8 py-6 h-auto bg-[#FB0000] hover:bg-[#FB0000] text-white transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]"
+              className="cta-bounce bg-[#FB0000] text-white font-black text-lg px-8 py-6 h-auto"
+              style={{ fontFamily: 'Nunito, sans-serif' }}
               asChild
               data-testid="button-book-county"
             >
@@ -235,36 +238,36 @@ export default function CountyPage() {
             <h2 className="text-2xl font-bold mb-2 text-black">
               {county.name} Healthcare Market
             </h2>
-            <p className="text-gray-600">
+            <p className="text-black/60">
               Serving the growing healthcare needs of {county.region}
             </p>
           </div>
           <div className="grid sm:grid-cols-3 gap-6">
-            <Card className="text-center hover-elevate border-gray-200">
+            <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300 text-center">
               <CardHeader>
                 <Users className="h-12 w-12 mx-auto mb-2 text-[#FB0000]" />
-                <CardTitle className="text-3xl text-black">{county.population}</CardTitle>
+                <CardTitle className="text-3xl text-white stat-glow">{county.population}</CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-sm text-gray-600">Population Served</p>
+                <p className="text-sm text-white/60">Population Served</p>
               </CardContent>
             </Card>
-            <Card className="text-center hover-elevate border-gray-200">
+            <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300 text-center">
               <CardHeader>
                 <TrendingUp className="h-12 w-12 mx-auto mb-2 text-[#FB0000]" />
-                <CardTitle className="text-3xl text-black">{county.medicalPractices}</CardTitle>
+                <CardTitle className="text-3xl text-white stat-glow">{county.medicalPractices}</CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-sm text-gray-600">Medical Practices</p>
+                <p className="text-sm text-white/60">Medical Practices</p>
               </CardContent>
             </Card>
-            <Card className="text-center hover-elevate border-gray-200">
+            <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300 text-center">
               <CardHeader>
                 <MapPin className="h-12 w-12 mx-auto mb-2 text-[#FB0000]" />
-                <CardTitle className="text-3xl text-black">Local</CardTitle>
+                <CardTitle className="text-3xl text-white stat-glow">Local</CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-sm text-gray-600">Expert Support</p>
+                <p className="text-sm text-white/60">Expert Support</p>
               </CardContent>
             </Card>
           </div>
@@ -306,7 +309,7 @@ export default function CountyPage() {
                 features: ["Monthly coaching calls", "Practice Professionals Playground", "24/7 resource access"],
               },
             ].map((service, i) => (
-              <Card key={i} className="hover-elevate bg-white/5 border-white/10">
+              <Card key={i} className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
                 <CardHeader>
                   <CardTitle className="text-xl text-[#47d8ff]">{service.title}</CardTitle>
                   <p className="text-sm text-[#AEA1EA]">
@@ -316,7 +319,7 @@ export default function CountyPage() {
                 <CardContent>
                   <ul className="space-y-2">
                     {service.features.map((feature, j) => (
-                      <li key={j} className="flex items-start space-x-2 text-sm">
+                      <li key={j} className="flex items-start gap-2 text-sm">
                         <span className="text-[#FB0000] mt-1">•</span>
                         <span className="text-white">{feature}</span>
                       </li>
@@ -339,10 +342,11 @@ export default function CountyPage() {
             Join other successful practices in {county.region} that have discovered the power of The Unified PX System.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button 
-              size="lg" 
-              className="bg-[#FB0000] hover:bg-[#FB0000] text-white transition-all duration-200 hover:-translate-y-1 hover:scale-105 hover:shadow-[0_8px_25px_rgba(251,0,0,0.5)]"
-              asChild 
+            <Button
+              size="lg"
+              className="cta-bounce bg-[#FB0000] text-white font-black px-8 py-5"
+              style={{ fontFamily: 'Nunito, sans-serif' }}
+              asChild
               data-testid="button-contact-county"
             >
               <Link href="/contact">
@@ -350,14 +354,15 @@ export default function CountyPage() {
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Link>
             </Button>
-            <Button 
-              size="lg" 
-              variant="outline" 
-              className="border-[#47d8ff] text-[#47d8ff] hover:bg-[#47d8ff]/10" 
-              asChild 
+            <Button
+              size="lg"
+              variant="outline"
+              className="cta-bounce-lilac border-white bg-[#AEA1EA]/20 text-white font-black px-8 py-5"
+              style={{ fontFamily: 'Nunito, sans-serif' }}
+              asChild
               data-testid="button-call-county"
             >
-              <a href="tel:+1234567890">
+              <a href="tel:+19412392309">
                 <Phone className="mr-2 h-5 w-5" />
                 Call Us Now
               </a>

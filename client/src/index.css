@@ -409,6 +409,29 @@
     box-shadow: 0 0 22px rgba(71,216,255,0.35);
   }
 
+  /* Hero orbital ring glows (Home hero rotating ellipses) */
+  .hero-orbit-cyan-lg {
+    border: 3px solid rgba(71,216,255,0.55);
+    box-shadow: 0 0 28px rgba(71,216,255,0.45), 0 0 60px rgba(71,216,255,0.2), inset 0 0 28px rgba(71,216,255,0.15);
+  }
+  .hero-orbit-cyan-md {
+    border: 3px solid rgba(71,216,255,0.40);
+    box-shadow: 0 0 22px rgba(71,216,255,0.35), 0 0 45px rgba(71,216,255,0.15), inset 0 0 22px rgba(71,216,255,0.10);
+  }
+  .hero-orbit-cyan-sm {
+    border: 3px solid rgba(71,216,255,0.25);
+    box-shadow: 0 0 16px rgba(71,216,255,0.25), inset 0 0 16px rgba(71,216,255,0.08);
+  }
+  .hero-orbit-red {
+    border: 3px solid #FB0000;
+    box-shadow: 0 0 55px rgba(251,0,0,0.70), 0 0 110px rgba(251,0,0,0.32), inset 0 0 18px rgba(251,0,0,0.12);
+  }
+
+  /* Soft stat-card glows used by floating overlay cards */
+  .glow-stat-cyan { box-shadow: 0 0 20px rgba(71,216,255,0.25); }
+  .glow-stat-red { box-shadow: 0 0 20px rgba(251,0,0,0.25); }
+  .glow-stat-lilac { box-shadow: 0 0 20px rgba(174,161,234,0.25); }
+
   /* Floating parallax element animation */
   @keyframes floatY {
     0%, 100% { transform: translateY(0px); }

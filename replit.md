@@ -26,7 +26,7 @@ Preferred communication style: Simple, everyday language.
 - **shadcn/ui** component library (Radix UI primitives + Tailwind CSS)
 - **Tailwind CSS** for utility-first styling
 - Design system configured in `components.json` with New York style variant
-- Custom color palette based on PXC brand colors (#FB0000 red, #B2EBF9 cyan, #AEA1EA violet, black/white)
+- Custom color palette based on PXC brand colors (#FB0000 red, #47d8ff cyan, #AEA1EA lilac, black/white). Banned: #B2EBF9, #FF2020, border-gray-200, text-gray-*, shadow-2xl/xl/lg on cards.
 
 **Design Principles:**
 - Mobile-first responsive approach
