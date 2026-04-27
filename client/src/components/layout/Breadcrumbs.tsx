@@ -11,11 +11,6 @@ interface BreadcrumbsProps {
   className?: string;
 }
 
-/**
- * Breadcrumbs — visual trail with cyan accents. Pair with the
- * BreadcrumbList JSON-LD already emitted by `useSEO` for a complete
- * rich-snippet treatment.
- */
 export function Breadcrumbs({ items, className }: BreadcrumbsProps) {
   return (
     <nav

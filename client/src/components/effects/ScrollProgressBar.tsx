@@ -1,9 +1,5 @@
 import { useEffect, useState } from "react";
 
-/**
- * ScrollProgressBar — fixed 3px top bar that fills as the user
- * scrolls down the document. Pure scaleX transform for cheap repaints.
- */
 export function ScrollProgressBar() {
   const [progress, setProgress] = useState(0);
 

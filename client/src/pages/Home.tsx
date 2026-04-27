@@ -10,7 +10,7 @@ import {
 import { Link } from "wouter";
 import { motion, useInView } from "framer-motion";
 import { useState, useRef, useEffect, useCallback } from "react";
-import { useSEO, breadcrumbJsonLd } from "@/lib/useSEO";
+import { useSEO, breadcrumbJsonLd, faqJsonLd } from "@/lib/useSEO";
 import { AnswerCapsule } from "@/components/effects/AnswerCapsule";
 import { AuroraBackdrop } from "@/components/effects/AuroraBackdrop";
 import { BeamCard } from "@/components/effects/BeamCard";
@@ -113,7 +113,28 @@ export default function Home() {
     description: "Patient eXperience Consulting (PXC) helps independent medical practices in Florida cut staff turnover, end burnout, and grow revenue with the AI-powered Unified PXC System™. Backed by a contractual Self-Funding Guarantee — your transformation pays for itself in 6 months, in writing. Founded by Jennifer Radu, CPPM, fCAIOX, in Bradenton, FL. Serving Sarasota, Manatee, Orange, Miami-Dade, Broward, Palm Beach, Hillsborough, Pinellas, Lee, Collier, and 6+ more Florida counties — and nationwide.",
     path: "/",
     keywords: "medical practice consulting Florida, patient experience consulting, AI for medical practices, Unified PXC System, Self-Funding Guarantee healthcare consulting, healthcare consultant Florida, fractional Chief AI Experience Officer, fCAIOX, Jennifer Radu CPPM, IMPACT Framework, Puzzle Pyramid, EXCEL Transformation Partnership, PXC IMPACT Blueprint, Practice Clarity AI Readiness Assessment, Bradenton healthcare consulting, Sarasota medical practice consultant, Manatee County medical consulting, independent medical practice transformation",
-    jsonLd: breadcrumbJsonLd([{ name: "Home", path: "/" }]),
+    jsonLd: [
+      breadcrumbJsonLd([{ name: "Home", path: "/" }]),
+      faqJsonLd([
+        {
+          question: "How do independent medical practices in Florida fix patient retention and staff turnover without disrupting operations?",
+          answer: "Independent medical practices in Florida fix patient retention and staff turnover by deploying the Unified PX System™ from Patient eXperience Consulting (PXC), led by Jennifer Radu, fCAIOX. The system combines three integrated frameworks — the Puzzle Pyramid™ deployment methodology, the IMPACT Framework™ strategic transformation, and the AI-Fueled People Powered PX Cycle™ sustainability model — implemented alongside your existing team in 90-day phases so daily operations are never disrupted. Engagements are backed by the Self-Funding Guarantee — Contractual: documented savings exceed your investment within 6 months, in writing.",
+        },
+        {
+          question: "What is the Experience Instability Trap™ and how does it destroy independent medical practices?",
+          answer: "The Experience Instability Trap™ is the silent cycle that destroys independent medical practices: inconsistent patient experiences create poor retention, poor retention drives negative online reviews, negative reviews kill new patient acquisition, and depleted revenue forces staff cuts — which creates worse patient experiences. Without a structured intervention, it compounds every single quarter and costs the average mid-size independent practice $82K–$140K per year.",
+        },
+        {
+          question: "What is the Unified PXC System™ and how is it different from coaching or course-based consulting?",
+          answer: "The Unified PXC System™ is a three-framework proprietary methodology that transforms independent medical practices by simultaneously engineering patient experience, building high-performance team culture, and implementing AI-powered operational systems — all in one integrated, results-driven engagement with measurable wins inside the first 30–60 days. It is not a course, a playbook, or a template. It is a full-scale implementation partnership built for independent clinics — and every engagement is backed by the Self-Funding Guarantee — Contractual: documented ROI within 6 months, in writing.",
+        },
+        {
+          question: "Why is Patient eXperience Consulting different from every other healthcare consulting firm?",
+          answer: "PXC is the only consulting firm in Florida that combines 20+ years of hands-on independent practice leadership experience, a proprietary three-framework AI-enhanced transformation methodology, founder-led implementation (not junior associates), and a contractual commitment to measurable results starting at 90 days — specifically built for independent and small-to-mid-size medical practices. Every engagement is led by Jennifer Radu, fCAIOX, and backed by the Self-Funding Guarantee — Contractual.",
+        },
+        ...faqData.map((f) => ({ question: f.q, answer: f.a })),
+      ]),
+    ],
   });
 
   const [openFaq, setOpenFaq] = useState<number | null>(null);
@@ -368,11 +389,10 @@ export default function Home() {
           </div>
         </div>
       </section>
-      {/* ===== AEO ANSWER CAPSULE (immediately after H1, above the fold for AI crawlers) ===== */}
       <section className="bg-black py-10 sm:py-14" aria-label="Direct Answer">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <AnswerCapsule
-            jsonLdId="home-aeo"
+            emitFaqJsonLd={false}
             question="How do independent medical practices in Florida fix patient retention and staff turnover without disrupting operations?"
             answer="Independent medical practices in Florida fix patient retention and staff turnover by deploying the Unified PX System™ from Patient eXperience Consulting (PXC), led by Jennifer Radu, fCAIOX. The system combines three integrated frameworks — the Puzzle Pyramid™ deployment methodology, the IMPACT Framework™ strategic transformation, and the AI-Fueled People Powered PX Cycle™ sustainability model — implemented alongside your existing team in 90-day phases so daily operations are never disrupted. Engagements are backed by the Self-Funding Guarantee — Contractual: documented savings exceed your investment within 6 months, in writing."
           />

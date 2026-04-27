@@ -3,16 +3,10 @@ import { useReducedMotion } from "@/lib/useReducedMotion";
 
 interface Tilt3DProps {
   children: ReactNode;
-  /** Maximum tilt in degrees. Capped at 6 for subtlety. */
   maxTilt?: number;
   className?: string;
 }
 
-/**
- * Tilt3D — perspective-based mouse tilt wrapper. Inner element rotates
- * up to `maxTilt` degrees on each axis based on cursor position.
- * Disabled under prefers-reduced-motion. Max 6° intentionally.
- */
 export function Tilt3D({
   children,
   maxTilt = 6,

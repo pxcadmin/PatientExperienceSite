@@ -3,16 +3,11 @@ import { useReducedMotion } from "@/lib/useReducedMotion";
 
 interface MagneticButtonProps {
   children: ReactNode;
-  /** Maximum offset in px in any direction. Default 6. Cap kept low intentionally. */
+
   strength?: number;
   className?: string;
 }
 
-/**
- * MagneticButton — wraps a button (or any child) and pulls the inner
- * content slightly toward the cursor on hover. Capped at 6px by default
- * so the effect stays subtle. Disabled under prefers-reduced-motion.
- */
 export function MagneticButton({
   children,
   strength = 6,

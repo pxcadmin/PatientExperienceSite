@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { useSEO, breadcrumbJsonLd, SITE_URL } from "@/lib/useSEO";
 import { AnswerCapsule } from "@/components/effects/AnswerCapsule";
+import { BeamCard } from "@/components/effects/BeamCard";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import {
   CheckCircle2, ArrowRight, Star, Check, X, ChevronDown, ChevronUp,
@@ -446,18 +447,20 @@ export default function Services() {
               { step: "05", label: "AI Blueprint Day", sub: "Entry / Event", color: "#AEA1EA", icon: Mic, anchor: "blueprint-day" },
             ].map(({ step, label, sub, color, icon: Icon, anchor }, i) => (
               <div key={step} className="relative">
-                <button
-                  onClick={() => scrollTo(anchor)}
-                  className="w-full flex flex-col items-center p-5 rounded-xl border border-white/10 bg-white/3 hover-elevate transition-all text-center"
-                  data-testid={`journey-step-${step}`}
-                >
-                  <div className="w-12 h-12 rounded-full flex items-center justify-center mb-3" style={{ backgroundColor: `${color}20`, border: `1.5px solid ${color}50` }}>
-                    <Icon className="h-5 w-5" style={{ color }} />
-                  </div>
-                  <div className="text-white/30 text-xs font-bold mb-0.5">STEP {step}</div>
-                  <div className="font-black text-white text-sm mb-0.5" style={{ fontFamily: 'Nunito, sans-serif' }}>{label}</div>
-                  <div className="text-xs" style={{ color }}>{sub}</div>
-                </button>
+                <BeamCard cyan={color !== "#FB0000"} className="h-full">
+                  <button
+                    onClick={() => scrollTo(anchor)}
+                    className="w-full h-full flex flex-col items-center p-5 rounded-xl bg-black/85 hover-elevate transition-all text-center"
+                    data-testid={`journey-step-${step}`}
+                  >
+                    <div className="w-12 h-12 rounded-full flex items-center justify-center mb-3" style={{ backgroundColor: `${color}20`, border: `1.5px solid ${color}50` }}>
+                      <Icon className="h-5 w-5" style={{ color }} />
+                    </div>
+                    <div className="text-white/40 text-xs font-bold mb-0.5">STEP {step}</div>
+                    <div className="font-black text-white text-sm mb-0.5" style={{ fontFamily: 'Nunito, sans-serif' }}>{label}</div>
+                    <div className="text-xs" style={{ color }}>{sub}</div>
+                  </button>
+                </BeamCard>
                 {i < 4 && (
                   <div className="hidden sm:flex absolute -right-2 top-1/2 -translate-y-1/2 z-10 text-white/25 text-xl font-bold">→</div>
                 )}
@@ -466,10 +469,11 @@ export default function Services() {
           </div>
 
           {/* Self-Funding Guarantee callout */}
+          <BeamCard cyan>
           <motion.div
             initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }} transition={{ duration: 0.7 }}
-            className="bg-[#47d8ff]/6 border border-[#47d8ff]/25 rounded-2xl p-8 shadow-[0_0_50px_rgba(71,216,255,0.08)]"
+            className="bg-[#47d8ff]/6 rounded-2xl p-8 pxc-halo-pulse"
           >
             <div className="flex items-start gap-4">
               <div className="w-12 h-12 bg-[#47d8ff]/15 rounded-xl flex items-center justify-center flex-shrink-0 border border-[#47d8ff]/25">
@@ -489,6 +493,7 @@ export default function Services() {
               </div>
             </div>
           </motion.div>
+          </BeamCard>
         </div>
       </section>
 

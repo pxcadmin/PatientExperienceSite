@@ -20,12 +20,16 @@ export default function NotFound() {
 
       <div className="relative z-10 text-center space-y-8 max-w-3xl w-full">
         <div className="space-y-3">
-          <p className="text-xs uppercase tracking-[0.3em] text-[#47d8ff] font-bold">
+          <p className="text-xs uppercase tracking-[0.3em] text-[#FB0000] font-bold">
             Lost in the system
           </p>
           <div
-            className="text-[8rem] sm:text-[11rem] font-black leading-none bg-clip-text text-transparent bg-gradient-to-br from-[#FB0000] via-[#AEA1EA] to-[#47d8ff]"
-            style={{ fontFamily: "Nunito, sans-serif" }}
+            className="text-[8rem] sm:text-[11rem] font-black leading-none text-[#47d8ff]"
+            style={{
+              fontFamily: "Nunito, sans-serif",
+              textShadow:
+                "0 0 24px rgba(71,216,255,0.45), 0 0 60px rgba(251,0,0,0.55), 0 0 110px rgba(251,0,0,0.35)",
+            }}
             data-testid="text-404"
           >
             404
@@ -49,7 +53,7 @@ export default function NotFound() {
         <div className="flex flex-col sm:flex-row gap-4 justify-center pt-2">
           <Button
             size="lg"
-            className="bg-[#FB0000] hover:bg-[#FB0000] text-white font-extrabold pxc-cta-bounce shadow-[0_0_18px_rgba(251,0,0,0.55)] hover:shadow-[0_8px_30px_rgba(251,0,0,0.85)] transition-shadow"
+            className="bg-[#FB0000] hover:bg-[#FB0000] text-white font-extrabold cta-bounce shadow-[0_0_18px_rgba(251,0,0,0.55)] hover:shadow-[0_8px_30px_rgba(251,0,0,0.85)] transition-shadow"
             asChild
             data-testid="button-book-strategy-session"
           >

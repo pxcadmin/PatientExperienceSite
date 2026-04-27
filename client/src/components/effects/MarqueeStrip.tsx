@@ -6,10 +6,6 @@ interface MarqueeStripProps {
   itemClassName?: string;
 }
 
-/**
- * MarqueeStrip — duplicates `items` and slides them horizontally so the
- * row appears to scroll forever. Pauses on hover. Disabled by reduced motion.
- */
 export function MarqueeStrip({
   items,
   className,

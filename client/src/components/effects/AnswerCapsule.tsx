@@ -10,13 +10,6 @@ interface AnswerCapsuleProps {
   className?: string;
 }
 
-/**
- * AEO Answer Capsule — long-tail Q+A in a cyan-bordered card wrapped in
- * a rotating border-beam (BeamCard) with a pulsing halo and (optionally)
- * FAQPage structured data. Designed to be placed immediately after the
- * H1 / above-the-fold so AI assistants and search engines extract the
- * direct answer first.
- */
 export function AnswerCapsule({
   question,
   answer,

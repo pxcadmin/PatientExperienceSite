@@ -1,16 +1,11 @@
 interface AuroraBackdropProps {
-  /** Color triplet override; defaults to PXC red/cyan/lilac. */
+
   colors?: [string, string, string];
-  /** Opacity 0–1; default 0.18. */
+
   opacity?: number;
   className?: string;
 }
 
-/**
- * AuroraBackdrop — three slowly drifting blurred orbs positioned absolutely.
- * Place inside a `relative` parent; children of the parent should sit above.
- * Pure decoration — pointer-events: none, hidden from assistive tech.
- */
 export function AuroraBackdrop({
   colors = ["#FB0000", "#47d8ff", "#AEA1EA"],
   opacity = 0.18,

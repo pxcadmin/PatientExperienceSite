@@ -2,11 +2,6 @@ import { useEffect, useState } from "react";
 import { Link, useLocation } from "wouter";
 import { ArrowRight } from "lucide-react";
 
-/**
- * StickyBookCTA — bottom-right pill that fades in after the user has
- * scrolled ~600px. Auto-hides whenever the contact form is in view (the
- * user is already at the next step) or when the user is on /contact.
- */
 export function StickyBookCTA() {
   const [scrolled, setScrolled] = useState(false);
   const [contactInView, setContactInView] = useState(false);

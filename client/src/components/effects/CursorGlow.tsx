@@ -5,11 +5,6 @@ interface CursorGlowProps {
   className?: string;
 }
 
-/**
- * CursorGlow — wraps content with a soft cyan radial glow that follows
- * the mouse. The glow opacity is purely CSS-driven (see .pxc-cursor-glow);
- * we only update CSS variables on mousemove.
- */
 export function CursorGlow({ children, className }: CursorGlowProps) {
   const ref = useRef<HTMLDivElement>(null);
 

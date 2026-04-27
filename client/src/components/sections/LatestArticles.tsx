@@ -8,12 +8,6 @@ import { useQuery } from "@tanstack/react-query";
 import type { BlogPost } from "@shared/schema";
 import { format } from "date-fns";
 
-/**
- * LatestArticles — three-card "from the blog" block. Pulls live posts
- * from /api/blog-posts (TanStack Query) so it stays in sync with the
- * blog index. Place near the bottom of long marketing pages to surface
- * fresh content + boost internal-linking signal for SEO.
- */
 export function LatestArticles() {
   const { data: posts, isLoading } = useQuery<BlogPost[]>({
     queryKey: ["/api/blog-posts"],

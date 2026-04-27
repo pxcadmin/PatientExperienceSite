@@ -1,13 +1,9 @@
 interface SectionDividerProps {
-  /** Stroke color; default cyan. */
+
   color?: string;
   className?: string;
 }
 
-/**
- * SectionDivider — slim animated SVG line that bridges two sections.
- * Renders 32px tall; place between background-color transitions.
- */
 export function SectionDivider({
   color = "#47d8ff",
   className,
