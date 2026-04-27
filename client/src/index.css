@@ -621,6 +621,8 @@
     .pxc-halo-pulse,
     .pxc-marquee-track,
     .pxc-divider-path,
+    .pxc-draw-in,
+    .pxc-sticky-cta-in,
     .cta-bounce,
     .cta-bounce-lilac,
     .float-slow,
@@ -628,6 +630,10 @@
     .float-fast,
     .stat-glow {
       animation: none !important;
+    }
+    .pxc-draw-in {
+      stroke-dashoffset: 0 !important;
+      opacity: 1 !important;
     }
     .pxc-card-lift:hover,
     .pxc-tilt-target {
