@@ -17,6 +17,8 @@ import { useSEO, breadcrumbJsonLd, faqJsonLd } from "@/lib/useSEO";
 import { AnswerCapsule } from "@/components/effects/AnswerCapsule";
 import { AuroraBackdrop } from "@/components/effects/AuroraBackdrop";
 import { BeamCard } from "@/components/effects/BeamCard";
+import { CursorGlow } from "@/components/effects/CursorGlow";
+import { DrawInSVG } from "@/components/effects/DrawInSVG";
 import { MarqueeStrip } from "@/components/effects/MarqueeStrip";
 import { LatestArticles } from "@/components/sections/LatestArticles";
 
@@ -582,6 +584,7 @@ export default function Home() {
                 viewport={{ once: true, margin: "-40px" }} transition={{ duration: 0.5, delay: i * 0.1 }}
                 className="group"
               >
+                <CursorGlow className="h-full block">
                 <BeamCard cyan className="h-full">
                 <Card className="card-glow-lilac bg-black border border-white/10 h-full transition-all duration-300 hover:border-[#AEA1EA]/40">
                   <CardHeader className="pb-3">
@@ -605,13 +608,25 @@ export default function Home() {
                   </CardContent>
                 </Card>
                 </BeamCard>
+                </CursorGlow>
               </motion.div>
             ))}
           </div>
 
           <div className="flex justify-center mb-12">
-            <div className="max-w-2xl w-full rounded-2xl overflow-hidden border border-[#AEA1EA]/20 shadow-[0_0_60px_rgba(174,161,234,0.15)]">
+            <div className="relative max-w-2xl w-full rounded-2xl overflow-hidden border border-[#AEA1EA]/20 shadow-[0_0_60px_rgba(174,161,234,0.15)]">
               <img src={unifiedPxcSystem} alt="The Unified PXC System — Patient eXperience Consulting" className="w-full h-auto" />
+              <DrawInSVG
+                d="M40,170 C150,40 350,40 460,170"
+                stroke="#47d8ff"
+                strokeWidth={2.5}
+                length={900}
+                width={500}
+                height={200}
+                viewBox="0 0 500 200"
+                className="pointer-events-none absolute inset-x-0 bottom-2 mx-auto opacity-70"
+                style={{ filter: "drop-shadow(0 0 8px rgba(71,216,255,0.45))" }}
+              />
             </div>
           </div>
 

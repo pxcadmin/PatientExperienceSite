@@ -3,6 +3,7 @@ import { Badge } from "@/components/ui/badge";
 import { useSEO, breadcrumbJsonLd, SITE_URL } from "@/lib/useSEO";
 import { AnswerCapsule } from "@/components/effects/AnswerCapsule";
 import { BeamCard } from "@/components/effects/BeamCard";
+import { CursorGlow } from "@/components/effects/CursorGlow";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import {
   CheckCircle2, ArrowRight, Star, Check, X, ChevronDown, ChevronUp,
@@ -447,6 +448,7 @@ export default function Services() {
               { step: "05", label: "AI Blueprint Day", sub: "Entry / Event", color: "#AEA1EA", icon: Mic, anchor: "blueprint-day" },
             ].map(({ step, label, sub, color, icon: Icon, anchor }, i) => (
               <div key={step} className="relative">
+                <CursorGlow className="h-full block">
                 <BeamCard cyan={color !== "#FB0000"} className="h-full">
                   <button
                     onClick={() => scrollTo(anchor)}
@@ -461,6 +463,7 @@ export default function Services() {
                     <div className="text-xs" style={{ color }}>{sub}</div>
                   </button>
                 </BeamCard>
+                </CursorGlow>
                 {i < 4 && (
                   <div className="hidden sm:flex absolute -right-2 top-1/2 -translate-y-1/2 z-10 text-white/25 text-xl font-bold">→</div>
                 )}
