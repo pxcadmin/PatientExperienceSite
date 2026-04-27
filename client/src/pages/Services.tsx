@@ -329,10 +329,10 @@ function ExcelCalculator() {
 
 export default function Services() {
   useSEO({
-    title: "Services & Offer Stack | Patient eXperience Consulting (PXC) — AI-Powered Medical Practice Solutions",
-    description: "Explore PXC's full offer stack: Practice Clarity & AI Readiness Assessment™, PXC IMPACT Blueprint™, EXCEL Transformation Partnership™, Practice Professionals Playground™, and AI Blueprint Day™. AI-powered medical practice consulting backed by the Self-Funding Guarantee — Contractual. Serving Florida and nationwide.",
+    title: "Services & Offer Stack | Patient eXperience Consulting (PXC) — AI-Powered Medical Practice Solutions in Bradenton, FL",
+    description: "Explore PXC's full offer stack: Practice Clarity & AI Readiness Assessment™, PXC IMPACT Blueprint™, EXCEL Transformation Partnership™, Practice Professionals Playground™, and AI Blueprint Day™. AI-powered medical practice consulting backed by the Self-Funding Guarantee — Contractual: documented savings exceed your investment within 6 months, in writing. Founded by Jennifer Radu, fCAIOX, in Bradenton, FL. Serving Sarasota, Manatee County, all 16 Central + Southern Florida counties — and nationwide.",
     path: "/services",
-    keywords: "medical practice consulting services, PXC IMPACT Blueprint, EXCEL Transformation Partnership, Practice Clarity AI Readiness Assessment, AI Blueprint Day, Practice Professionals Playground, healthcare AI integration, medical practice management Florida, patient experience services, Self-Funding Guarantee",
+    keywords: "medical practice consulting services, Practice Clarity & AI Readiness Assessment, PXC IMPACT Blueprint, EXCEL Transformation Partnership, Practice Professionals Playground, AI Blueprint Day, Self-Funding Guarantee Contractual, healthcare AI integration, medical practice management Florida, patient experience services, Bradenton FL medical practice consulting, Sarasota healthcare consultant, Manatee County medical practice AI, Central Florida medical consulting, Southern Florida healthcare consulting, Jennifer Radu fCAIOX",
     jsonLd: [
       breadcrumbJsonLd([
         { name: "Home", path: "/" },
@@ -408,9 +408,18 @@ export default function Services() {
             <p className="text-xl text-[#AEA1EA] leading-relaxed mb-4 max-w-2xl font-semibold" style={{ fontFamily: 'Nunito, sans-serif' }}>
               Leadership development meets governance frameworks.
             </p>
-            <p className="text-base text-white/70 leading-relaxed mb-8 max-w-2xl">
-              This is the only complete solution for medical practices that want to transform culture, operations, and patient experience — and compound those gains with AI.
+            <p className="text-base text-white/70 leading-relaxed mb-6 max-w-2xl">
+              This is the only complete solution for independent medical practices in Bradenton, Sarasota, Manatee County, and across Central + Southern Florida — and nationwide — that want to transform culture, operations, and patient experience while compounding those gains with AI.
             </p>
+
+            {/* Direct Answer capsule (above the fold) */}
+            <div className="border-l-4 border-[#47d8ff] bg-[#47d8ff]/10 rounded-r-xl p-5 mb-6 max-w-2xl">
+              <p className="text-[#47d8ff] font-extrabold uppercase tracking-widest mb-2 text-xs">Direct Answer</p>
+              <p className="text-white/85 text-sm leading-relaxed">
+                <strong className="text-white">What's included in PXC's complete medical practice transformation system?</strong>{" "}
+                Five integrated offerings led by Jennifer Radu, fCAIOX: the <strong className="text-[#47d8ff]">Practice Clarity &amp; AI Readiness Assessment™</strong> (diagnostic + 10-domain AI Readiness Score™), the <strong className="text-[#47d8ff]">PXC IMPACT Blueprint™</strong> (3–4 month fractional Chief AI Experience Officer engagement), the <strong className="text-[#47d8ff]">EXCEL Transformation Partnership™</strong> (12 months, backed by the Self-Funding Guarantee — Contractual), the <strong className="text-[#47d8ff]">Practice Professionals Playground™</strong> ($99/mo founding-member community), and the <strong className="text-[#47d8ff]">AI Blueprint Day™</strong> workshop. Built for independent practices in Bradenton, Sarasota, Manatee County, and the 16 Central + Southern Florida counties PXC serves — plus nationwide.
+              </p>
+            </div>
 
             {/* Self-Funding Guarantee banner */}
             <div className="bg-[#47d8ff]/8 border border-[#47d8ff]/25 rounded-xl p-5 mb-8 max-w-2xl">

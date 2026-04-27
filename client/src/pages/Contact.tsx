@@ -431,10 +431,10 @@ export default function Contact() {
   const [isSubmitted, setIsSubmitted] = useState(false);
 
   useSEO({
-    title: "Book Your Strategy Session | Patient eXperience Consulting (PXC) — Jennifer Radu, fCAIOX",
-    description: "Book your free 45-minute Strategy Session with Jennifer Radu, fCAIOX. Take the 2-minute Practice Stability Scorecard, complete the Discovery Questionnaire, or book the AI Blueprint Day™ workshop. Serving medical practices in Florida and nationwide.",
+    title: "Book Your Strategy Session | Patient eXperience Consulting (PXC) — Jennifer Radu, fCAIOX, Bradenton, FL",
+    description: "Book your free 45-minute Strategy Session with Jennifer Radu, fCAIOX. Take the 2-minute Practice Stability Scorecard, complete the Discovery Questionnaire, or step into the Practice Clarity & AI Readiness Assessment™, PXC IMPACT Blueprint™, EXCEL Transformation Partnership™ (Self-Funding Guarantee — Contractual), Practice Professionals Playground™, or AI Blueprint Day™ workshop. Headquartered in Bradenton, FL — serving Sarasota, Manatee County, all 16 Central + Southern Florida counties, and nationwide.",
     path: "/contact",
-    keywords: "book strategy session, medical practice consultation Florida, Jennifer Radu strategy call, AI Blueprint Day workshop, practice stability scorecard, healthcare consultant booking, PXC contact",
+    keywords: "book strategy session, medical practice consultation Florida, Jennifer Radu strategy call, Practice Clarity & AI Readiness Assessment, PXC IMPACT Blueprint, EXCEL Transformation Partnership, Practice Professionals Playground, AI Blueprint Day workshop, Self-Funding Guarantee Contractual, practice stability scorecard, healthcare consultant booking, PXC contact, Bradenton FL medical practice consulting, Sarasota healthcare consultant, Manatee County medical consulting",
     jsonLd: [
       breadcrumbJsonLd([
         { name: "Home", path: "/" },
@@ -682,14 +682,24 @@ export default function Contact() {
               Let's <span className="text-[#FB0000]">Restore</span> Your Practice.
             </h1>
             <p className="text-lg sm:text-xl text-[#AEA1EA] max-w-2xl mx-auto leading-relaxed">
-              Choose the path that fits where you are right now. Every journey to a thriving practice starts with one step.
+              Choose the path that fits where you are right now — whether you're an independent medical practice in Bradenton, Sarasota, Manatee County, anywhere across Central + Southern Florida, or beyond. Every journey to a thriving practice starts with one step.
             </p>
           </div>
-          <div className="mt-10 max-w-3xl mx-auto">
+
+          {/* Direct Answer capsule (above the fold) */}
+          <div className="mt-10 max-w-3xl mx-auto border-l-4 border-[#47d8ff] bg-[#47d8ff]/10 rounded-r-xl p-6">
+            <p className="text-[#47d8ff] font-extrabold uppercase tracking-widest mb-3 text-xs">Direct Answer</p>
+            <p className="text-white/85 text-sm sm:text-base leading-relaxed">
+              <strong className="text-white">What's the fastest way to start working with PXC?</strong>{" "}
+              Pick one of three on-ramps: take the free 2-minute <strong className="text-[#47d8ff]">Practice Stability Scorecard</strong>, complete the <strong className="text-[#47d8ff]">Discovery Questionnaire</strong> below, or call <a href="tel:+19412392309" className="text-[#47d8ff] font-bold underline">(941) 239-2309</a> / email <a href="mailto:impact@patientexperienceconsulting.com" className="text-[#47d8ff] font-bold underline">impact@patientexperienceconsulting.com</a> to book your complimentary 45-minute Strategy Session with Jennifer Radu, fCAIOX. From there you can step into the <strong className="text-[#47d8ff]">Practice Clarity &amp; AI Readiness Assessment™</strong>, <strong className="text-[#47d8ff]">PXC IMPACT Blueprint™</strong>, <strong className="text-[#47d8ff]">EXCEL Transformation Partnership™</strong> (<strong className="text-white">Self-Funding Guarantee — Contractual</strong>), <strong className="text-[#47d8ff]">Practice Professionals Playground™</strong>, or an <strong className="text-[#47d8ff]">AI Blueprint Day™</strong> workshop. Available virtually anywhere — and in person across <strong className="text-white">Bradenton, Sarasota, Manatee County</strong>, and the 16 Central + Southern Florida counties PXC serves.
+            </p>
+          </div>
+
+          <div className="mt-6 max-w-3xl mx-auto">
             <AnswerCapsule
               jsonLdId="contact-aeo"
               question="How do I book a free patient experience strategy session for my medical practice?"
-              answer="Submit the contact form on this page (name, email, phone, practice name, inquiry type, and a short message), or call (941) 239-2309, or email impact@patientexperienceconsulting.com. Within one business day Jennifer Radu's team will reach out to schedule a 30-minute complimentary patient experience strategy session — no credit card, no pitch deck. On the call you'll get clarity on exactly what's costing your practice the most in patient retention and staff turnover and the precise next step. Sessions are available virtually or in person across Central and Southern Florida and nationwide."
+              answer="Submit the contact form on this page (name, email, phone, practice name, inquiry type, and a short message), or call (941) 239-2309, or email impact@patientexperienceconsulting.com. Within one business day Jennifer Radu's team will reach out to schedule a 45-minute complimentary patient experience strategy session — no credit card, no pitch deck. On the call you'll get clarity on exactly what's costing your practice the most in patient retention and staff turnover and the precise next step. Sessions are available virtually or in person across Bradenton, Sarasota, Manatee County, and all 16 Central + Southern Florida counties PXC serves — plus nationwide. Every engagement is backed by the Self-Funding Guarantee — Contractual."
             />
           </div>
         </div>

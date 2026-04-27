@@ -37,14 +37,14 @@ export default function CountyPage() {
 
   useSEO({
     title: county
-      ? `Medical Practice Consulting in ${county.name}, Florida | PXC — AI-Powered Transformation`
+      ? `Medical Practice Consulting in ${county.name}, Florida | PXC — AI-Powered Transformation, Self-Funding Guarantee — Contractual`
       : "County Not Found | Patient eXperience Consulting",
     description: county
-      ? `Patient eXperience Consulting (PXC) serves ${county.medicalPractices} medical practices in ${county.name}, ${county.region}. Reduce staff turnover, eliminate burnout, and grow revenue with the AI-powered Unified PX System™. Founded by Jennifer Radu, fCAIOX.`
+      ? `Patient eXperience Consulting (PXC) serves ${county.medicalPractices} medical practices in ${county.name}, ${county.region}. Reduce staff turnover, eliminate burnout, and grow revenue with the AI-powered Unified PXC System™ — including the Practice Clarity & AI Readiness Assessment™, PXC IMPACT Blueprint™, EXCEL Transformation Partnership™, Practice Professionals Playground™, and AI Blueprint Day™. Backed by the Self-Funding Guarantee — Contractual: documented savings exceed your investment within 6 months, in writing. Founded by Jennifer Radu, fCAIOX, in Bradenton, FL.`
       : "The county page you're looking for doesn't exist.",
     path: county ? `/services/${countySlug}` : `/services/${countySlug}`,
     keywords: county
-      ? `medical practice consulting ${county.name}, healthcare consultant ${county.name} Florida, patient experience ${county.name}, AI medical practice ${county.name}, ${county.region} medical consulting, Jennifer Radu ${county.name}, PXC ${county.name}`
+      ? `medical practice consulting ${county.name}, healthcare consultant ${county.name} Florida, patient experience ${county.name}, AI medical practice ${county.name}, ${county.region} medical consulting, Jennifer Radu ${county.name}, PXC ${county.name}, Self-Funding Guarantee Contractual, Practice Clarity & AI Readiness Assessment, PXC IMPACT Blueprint, EXCEL Transformation Partnership, Practice Professionals Playground, AI Blueprint Day, Bradenton FL medical consulting, Sarasota healthcare consultant, Manatee County medical practice AI`
       : undefined,
     noindex: !county,
     jsonLd: county
@@ -206,7 +206,7 @@ export default function CountyPage() {
               Transform Your <span className="text-[#47d8ff]">{county.name}</span> Practice
             </h1>
             <p className="text-xl text-[#AEA1EA] mb-8 max-w-3xl mx-auto">
-              Serving medical practices in {county.name} with AI-powered patient experience solutions, proven leadership development, and sustainable growth frameworks.
+              Serving independent medical practices in {county.name}, {county.region}, and across Bradenton, Sarasota, Manatee County, and the 16 Florida counties PXC supports — with the AI-powered Unified PXC System™, the Self-Funding Guarantee — Contractual, leadership development, and sustainable growth frameworks led by Jennifer Radu, fCAIOX.
             </p>
             <Button
               size="lg"
@@ -221,11 +221,21 @@ export default function CountyPage() {
               </a>
             </Button>
           </div>
-          <div className="mt-12 max-w-3xl mx-auto">
+
+          {/* Direct Answer capsule (above the fold) */}
+          <div className="mt-12 max-w-3xl mx-auto border-l-4 border-[#47d8ff] bg-[#47d8ff]/10 rounded-r-xl p-6 text-left">
+            <p className="text-[#47d8ff] font-extrabold uppercase tracking-widest mb-3 text-xs">Direct Answer</p>
+            <p className="text-white/85 text-sm sm:text-base leading-relaxed">
+              <strong className="text-white">Why should a {county.name} medical practice choose PXC over other healthcare consultants?</strong>{" "}
+              Because PXC is the only firm that combines 20+ years of hands-on medical practice management with custom AI builds, deployed through five integrated offerings — <strong className="text-[#47d8ff]">Practice Clarity &amp; AI Readiness Assessment™</strong>, <strong className="text-[#47d8ff]">PXC IMPACT Blueprint™</strong>, <strong className="text-[#47d8ff]">EXCEL Transformation Partnership™</strong>, <strong className="text-[#47d8ff]">Practice Professionals Playground™</strong>, and <strong className="text-[#47d8ff]">AI Blueprint Day™</strong> — and backed by the <strong className="text-white">Self-Funding Guarantee — Contractual</strong>: documented savings exceed your investment within 6 months, in writing. Jennifer Radu, fCAIOX, leads every engagement from <strong className="text-white">Bradenton, FL</strong>, and serves the {county.medicalPractices} medical practices and {county.population} residents of {county.name}, plus all 16 Central + Southern Florida counties — Sarasota, Manatee, Orange, Seminole, Lake, Polk, Volusia, Osceola, Miami-Dade, Broward, Palm Beach, Lee, Collier, Hillsborough, Pinellas, and Charlotte — and practices nationwide.
+            </p>
+          </div>
+
+          <div className="mt-6 max-w-3xl mx-auto">
             <AnswerCapsule
               jsonLdId={`county-aeo-${countySlug}`}
               question={`How can a ${county.name} medical practice improve patient retention and staff stability?`}
-              answer={`Independent medical practices in ${county.name}, ${county.region} can improve patient retention and staff stability by deploying the AI-powered Unified PX System™ from Patient eXperience Consulting (PXC). Founded by Jennifer Radu, fCAIOX, PXC serves the ${county.medicalPractices} medical practices and ${county.population} residents of ${county.name} with three integrated frameworks — the Puzzle Pyramid™ deployment methodology, the IMPACT Framework™ strategic transformation, and the AI-Fueled People Powered PX Cycle™ sustainability model. Engagements are available virtually or in person and are backed by the Self-Funding Guarantee — Contractual: documented savings exceed your investment within 6 months, in writing.`}
+              answer={`Independent medical practices in ${county.name}, ${county.region} can improve patient retention and staff stability by deploying the AI-powered Unified PXC System™ from Patient eXperience Consulting (PXC). Founded by Jennifer Radu, fCAIOX, in Bradenton, FL, PXC serves the ${county.medicalPractices} medical practices and ${county.population} residents of ${county.name} with three integrated frameworks — the Puzzle Pyramid™ deployment methodology, the IMPACT Framework™ strategic transformation, and the AI-Fueled People Powered PX Cycle™ sustainability model — delivered through the Practice Clarity & AI Readiness Assessment™, PXC IMPACT Blueprint™, EXCEL Transformation Partnership™, Practice Professionals Playground™, and AI Blueprint Day™. Engagements are available virtually or in person across all 16 Central + Southern Florida counties (Sarasota, Manatee, Orange, Seminole, Lake, Polk, Volusia, Osceola, Miami-Dade, Broward, Palm Beach, Lee, Collier, Hillsborough, Pinellas, Charlotte) and nationwide — backed by the Self-Funding Guarantee — Contractual: documented savings exceed your investment within 6 months, in writing.`}
             />
           </div>
         </div>
