@@ -131,7 +131,7 @@ export default function Home() {
   return (
     <div className="flex flex-col overflow-x-hidden">
       {/* ===== SECTION 1: HERO ===== */}
-      <section className="relative min-h-screen bg-black flex items-center overflow-hidden" aria-label="Hero">
+      <section className="pxc-grain relative min-h-screen bg-black flex items-center overflow-hidden" aria-label="Hero">
         <AuroraBackdrop opacity={0.12} />
         {/* Floating ambient dots */}
         <motion.div className="absolute left-[5%] top-[30%] w-3 h-3 rounded-full bg-[#47d8ff]/40 blur-sm pointer-events-none"
@@ -368,15 +368,15 @@ export default function Home() {
               </div>
             </motion.div>
           </div>
-        </div>
-      </section>
-      <section className="bg-black py-10 sm:py-14" aria-label="Direct Answer">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <AnswerCapsule
-            emitFaqJsonLd={false}
-            question="How do independent medical practices in Florida fix patient retention and staff turnover without disrupting operations?"
-            answer="Independent medical practices in Florida fix patient retention and staff turnover by deploying the Unified PX System™ from Patient eXperience Consulting (PXC), led by Jennifer Radu, fCAIOX. The system combines three integrated frameworks — the Puzzle Pyramid™ deployment methodology, the IMPACT Framework™ strategic transformation, and the AI-Fueled People Powered PX Cycle™ sustainability model — implemented alongside your existing team in 90-day phases so daily operations are never disrupted. Engagements are backed by the Self-Funding Guarantee — Contractual: documented savings exceed your investment within 6 months, in writing."
-          />
+
+          {/* Above-the-fold AEO Answer Capsule — sits inside hero, immediately after H1 column */}
+          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 mt-10 lg:mt-14">
+            <AnswerCapsule
+              emitFaqJsonLd={false}
+              question="How do independent medical practices in Florida fix patient retention and staff turnover without disrupting operations?"
+              answer="Independent medical practices in Florida fix patient retention and staff turnover by deploying the Unified PX System™ from Patient eXperience Consulting (PXC), led by Jennifer Radu, fCAIOX. The system combines three integrated frameworks — the Puzzle Pyramid™ deployment methodology, the IMPACT Framework™ strategic transformation, and the AI-Fueled People Powered PX Cycle™ sustainability model — implemented alongside your existing team in 90-day phases so daily operations are never disrupted. Engagements are backed by the Self-Funding Guarantee — Contractual: documented savings exceed your investment within 6 months, in writing."
+            />
+          </div>
         </div>
       </section>
       {/* ===== SECTION 2: SOCIAL PROOF STRIP ===== */}
@@ -488,6 +488,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <SectionDivider />
       {/* ===== SECTION 4: PAIN POINTS ===== */}
       <section className="py-24 bg-black" aria-label="Pain Points" id="pain-points">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -671,6 +672,7 @@ export default function Home() {
           </p>
         </div>
       </section>
+      <SectionDivider />
       {/* ===== SECTION 8: BEFORE / AFTER ===== */}
       <section className="relative py-24 overflow-hidden" aria-label="Before and After Transformation" id="before-after">
         <div className="absolute inset-0">
@@ -974,6 +976,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <SectionDivider />
       {/* ===== SECTION 13: MEET JENNIFER (CAROUSEL) ===== */}
       <section className="py-24 bg-black" aria-label="Meet Jennifer Radu" id="jennifer">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1206,6 +1209,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <SectionDivider />
       {/* ===== SECTION 15: 3-STEP PROCESS ===== */}
       <section className="relative py-24 overflow-hidden" aria-label="How It Works" id="process">
         <div className="absolute inset-0">
@@ -1456,6 +1460,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <SectionDivider />
       {/* ===== SECTION 18: EMOTIONAL CLOSE ===== */}
       <section className="py-24 bg-black border-t border-white/5" aria-label="Envision Your Transformed Practice" id="vision">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">

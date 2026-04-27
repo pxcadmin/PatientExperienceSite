@@ -2,6 +2,7 @@ import { Link, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Menu, X, ChevronDown } from "lucide-react";
 import { useEffect, useState } from "react";
+import { MagneticButton } from "@/components/effects/MagneticButton";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -154,16 +155,18 @@ export function Header() {
 
           {/* CTA Button - Right */}
           <div className="hidden md:flex items-center ml-8">
-            <Button
-              className="bg-[#FB0000] hover:bg-[#FB0000] text-xl font-extrabold transition-all duration-200 hover:-translate-y-1 hover:scale-105 shadow-[0_0_18px_rgba(251,0,0,0.55)] hover:shadow-[0_8px_30px_rgba(251,0,0,0.75)] text-[#ffffff]"
-              style={{ fontFamily: 'Nunito, sans-serif' }}
-              asChild
-              data-testid="button-book-session"
-            >
-              <a href="#book-session">
-                Book Strategy Session
-              </a>
-            </Button>
+            <MagneticButton>
+              <Button
+                className="bg-[#FB0000] hover:bg-[#FB0000] text-xl font-extrabold transition-all duration-200 hover:-translate-y-1 hover:scale-105 shadow-[0_0_18px_rgba(251,0,0,0.55)] hover:shadow-[0_8px_30px_rgba(251,0,0,0.75)] text-[#ffffff]"
+                style={{ fontFamily: 'Nunito, sans-serif' }}
+                asChild
+                data-testid="button-book-session"
+              >
+                <a href="#book-session">
+                  Book Strategy Session
+                </a>
+              </Button>
+            </MagneticButton>
           </div>
 
           {/* Mobile Menu Button */}
