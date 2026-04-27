@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
+import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import { useSEO, breadcrumbJsonLd, SITE_URL } from "@/lib/useSEO";
 import { AnswerCapsule } from "@/components/effects/AnswerCapsule";
 import { BeamCard } from "@/components/effects/BeamCard";
@@ -70,38 +71,14 @@ const faqData = [
   },
 ];
 
-type TierAccent = "cyan" | "red";
+const tierItemBase =
+  "flex-1 h-auto py-2 px-3 rounded-lg text-sm font-bold border bg-white/5 text-white/70 border-white/10 hover:bg-white/5 hover:text-white/70 toggle-elevate data-[state=on]:toggle-elevated";
 
-function TierToggle({
-  active,
-  accent,
-  onClick,
-  testId,
-  children,
-}: {
-  active: boolean;
-  accent: TierAccent;
-  onClick: () => void;
-  testId: string;
-  children: React.ReactNode;
-}) {
-  const activeClass =
-    accent === "cyan"
-      ? "bg-[#47d8ff] text-black border-[#47d8ff]"
-      : "bg-[#FB0000] text-white border-[#FB0000]";
-  return (
-    <button
-      type="button"
-      onClick={onClick}
-      data-testid={testId}
-      className={`flex-1 py-2 rounded-lg text-sm font-bold border transition-all toggle-elevate ${
-        active ? `${activeClass} toggle-elevated` : "bg-white/5 text-white/70 border-white/10"
-      }`}
-    >
-      {children}
-    </button>
-  );
-}
+const tierItemCyan = `${tierItemBase} data-[state=on]:bg-[#47d8ff] data-[state=on]:text-black data-[state=on]:border-[#47d8ff]`;
+
+const tierItemRed = `${tierItemBase} data-[state=on]:bg-[#FB0000] data-[state=on]:text-white data-[state=on]:border-[#FB0000]`;
+
+const tierGroupClass = "flex w-full justify-stretch gap-3";
 
 function ImpactCalculator() {
   const [monthlyRate, setMonthlyRate] = useState(8500);
@@ -123,58 +100,73 @@ function ImpactCalculator() {
       <div className="space-y-4 mb-6">
         <div>
           <label className="text-white/70 text-xs font-semibold mb-2 block">Monthly Rate</label>
-          <div className="flex gap-3">
+          <ToggleGroup
+            type="single"
+            value={String(monthlyRate)}
+            onValueChange={(v) => v && setMonthlyRate(Number(v))}
+            className={tierGroupClass}
+          >
             {[8500, 10500, 12500].map(rate => (
-              <TierToggle
+              <ToggleGroupItem
                 key={rate}
-                active={monthlyRate === rate}
-                accent="cyan"
-                onClick={() => setMonthlyRate(rate)}
-                testId={`calc-rate-${rate}`}
+                value={String(rate)}
+                aria-label={`Monthly rate $${rate.toLocaleString()}`}
+                className={tierItemCyan}
+                data-testid={`calc-rate-${rate}`}
               >
                 ${rate.toLocaleString()}
-              </TierToggle>
+              </ToggleGroupItem>
             ))}
-          </div>
+          </ToggleGroup>
         </div>
 
         <div>
           <label className="text-white/70 text-xs font-semibold mb-2 block">Duration</label>
-          <div className="flex gap-3">
+          <ToggleGroup
+            type="single"
+            value={String(duration)}
+            onValueChange={(v) => v && setDuration(Number(v))}
+            className={tierGroupClass}
+          >
             {[3, 4].map(d => (
-              <TierToggle
+              <ToggleGroupItem
                 key={d}
-                active={duration === d}
-                accent="cyan"
-                onClick={() => setDuration(d)}
-                testId={`calc-duration-${d}`}
+                value={String(d)}
+                aria-label={`${d} months`}
+                className={tierItemCyan}
+                data-testid={`calc-duration-${d}`}
               >
                 {d} months
-              </TierToggle>
+              </ToggleGroupItem>
             ))}
-          </div>
+          </ToggleGroup>
         </div>
 
         <div>
           <label className="text-white/70 text-xs font-semibold mb-2 block">Payment Option</label>
-          <div className="flex gap-3">
-            <TierToggle
-              active={option === "A"}
-              accent="cyan"
-              onClick={() => setOption("A")}
-              testId="calc-option-a"
+          <ToggleGroup
+            type="single"
+            value={option}
+            onValueChange={(v) => v && setOption(v as "A" | "B")}
+            className={tierGroupClass}
+          >
+            <ToggleGroupItem
+              value="A"
+              aria-label="Option A — Monthly"
+              className={tierItemCyan}
+              data-testid="calc-option-a"
             >
               Option A — Monthly
-            </TierToggle>
-            <TierToggle
-              active={option === "B"}
-              accent="cyan"
-              onClick={() => setOption("B")}
-              testId="calc-option-b"
+            </ToggleGroupItem>
+            <ToggleGroupItem
+              value="B"
+              aria-label="Option B — Full Pay"
+              className={tierItemCyan}
+              data-testid="calc-option-b"
             >
               Option B — Full Pay
-            </TierToggle>
-          </div>
+            </ToggleGroupItem>
+          </ToggleGroup>
         </div>
       </div>
 
@@ -238,55 +230,64 @@ function ExcelCalculator() {
       <div className="space-y-4 mb-6">
         <div>
           <label className="text-white/70 text-xs font-semibold mb-2 block">Monthly Rate</label>
-          <div className="flex gap-3">
+          <ToggleGroup
+            type="single"
+            value={String(monthlyRate)}
+            onValueChange={(v) => v && setMonthlyRate(Number(v))}
+            className={tierGroupClass}
+          >
             {[13500, 15500, 17500].map(rate => (
-              <TierToggle
+              <ToggleGroupItem
                 key={rate}
-                active={monthlyRate === rate}
-                accent="red"
-                onClick={() => setMonthlyRate(rate)}
-                testId={`excel-rate-${rate}`}
+                value={String(rate)}
+                aria-label={`Monthly rate $${rate.toLocaleString()}`}
+                className={tierItemRed}
+                data-testid={`excel-rate-${rate}`}
               >
                 ${rate.toLocaleString()}
-              </TierToggle>
+              </ToggleGroupItem>
             ))}
-          </div>
+          </ToggleGroup>
         </div>
 
         <div>
           <label className="text-white/70 text-xs font-semibold mb-2 block">Duration</label>
-          <div className="flex gap-3">
-            <TierToggle
-              active
-              accent="red"
-              onClick={() => {}}
-              testId="excel-duration-12mo"
+          <div className={tierGroupClass}>
+            <div
+              data-testid="excel-duration-12mo"
+              aria-label="Duration 12 months"
+              className="flex-1 py-2 px-3 rounded-lg text-sm font-bold border bg-[#FB0000] text-white border-[#FB0000] text-center toggle-elevate toggle-elevated"
             >
               12 months
-            </TierToggle>
+            </div>
           </div>
         </div>
 
         <div>
           <label className="text-white/70 text-xs font-semibold mb-2 block">Payment Option</label>
-          <div className="flex gap-3">
-            <TierToggle
-              active={option === "A"}
-              accent="red"
-              onClick={() => setOption("A")}
-              testId="excel-option-a"
+          <ToggleGroup
+            type="single"
+            value={option}
+            onValueChange={(v) => v && setOption(v as "A" | "B")}
+            className={tierGroupClass}
+          >
+            <ToggleGroupItem
+              value="A"
+              aria-label="Option A — Monthly"
+              className={tierItemRed}
+              data-testid="excel-option-a"
             >
               Option A — Monthly
-            </TierToggle>
-            <TierToggle
-              active={option === "B"}
-              accent="red"
-              onClick={() => setOption("B")}
-              testId="excel-option-b"
+            </ToggleGroupItem>
+            <ToggleGroupItem
+              value="B"
+              aria-label="Option B — Full Pay"
+              className={tierItemRed}
+              data-testid="excel-option-b"
             >
               Option B — Full Pay
-            </TierToggle>
-          </div>
+            </ToggleGroupItem>
+          </ToggleGroup>
         </div>
       </div>
 
