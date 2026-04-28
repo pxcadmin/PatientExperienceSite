@@ -27,6 +27,7 @@ Preferred communication style: Simple, everyday language.
 - **Tailwind CSS** for utility-first styling
 - Design system configured in `components.json` with New York style variant
 - Custom color palette based on PXC brand colors (#FB0000 red, #47d8ff cyan, #AEA1EA lilac, black/white). Banned: #B2EBF9, #FF2020, border-gray-200, text-gray-*, shadow-2xl/xl/lg on cards.
+- **Banned-pattern guard:** `bash scripts/check-banned-patterns.sh` scans `client/src/` for the banned literals above (excluding shadcn primitives in `components/ui/` and the `--shadow-*` variable defs in `index.css`). It exits non-zero with file:line for any hit, so it can be wired into a pre-commit hook or CI step.
 
 **Design Principles:**
 - Mobile-first responsive approach
