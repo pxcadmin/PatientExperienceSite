@@ -42,6 +42,9 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "
 import { Link } from "wouter";
 import { useSEO, breadcrumbJsonLd, faqJsonLd } from "@/lib/useSEO";
 import { AnswerCapsule } from "@/components/effects/AnswerCapsule";
+import { AuroraBackdrop } from "@/components/effects/AuroraBackdrop";
+import { MagneticButton } from "@/components/effects/MagneticButton";
+import { SectionDivider } from "@/components/effects/SectionDivider";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 
 const SCORECARD_QUESTIONS = [
@@ -185,16 +188,18 @@ function ScorecardQuiz() {
         <p className="text-[#AEA1EA] max-w-xl mx-auto leading-relaxed">
           5 questions. 2 minutes. You'll get your Experience Instability Score (5–25), your stage (Stability / Warning / Crisis), and your #1 bottleneck — instantly.
         </p>
-        <Button
-          size="lg"
-          className="cta-bounce bg-[#FB0000] text-white font-black text-base px-10 py-6"
-          style={{ fontFamily: 'Nunito, sans-serif' }}
-          onClick={() => setStage("questions")}
-          data-testid="button-start-scorecard"
-        >
-          Start the Scorecard
-          <ArrowRight className="ml-2 h-5 w-5" />
-        </Button>
+        <MagneticButton>
+          <Button
+            size="lg"
+            className="cta-bounce bg-[#FB0000] text-white font-black text-base px-10 py-6"
+            style={{ fontFamily: 'Nunito, sans-serif' }}
+            onClick={() => setStage("questions")}
+            data-testid="button-start-scorecard"
+          >
+            Start the Scorecard
+            <ArrowRight className="ml-2 h-5 w-5" />
+          </Button>
+        </MagneticButton>
       </div>
     );
   }
@@ -393,19 +398,21 @@ function ScorecardQuiz() {
       </div>
 
       <div className="flex flex-col sm:flex-row gap-3 justify-center">
-        <Button
-          size="lg"
-          className="cta-bounce bg-[#FB0000] text-white font-black px-8"
-          style={{ fontFamily: 'Nunito, sans-serif' }}
-          onClick={() => {
-            const el = document.getElementById("contact-form");
-            el?.scrollIntoView({ behavior: "smooth" });
-          }}
-          data-testid="button-scorecard-book-session"
-        >
-          Book My Free Strategy Session
-          <ArrowRight className="ml-2 h-5 w-5" />
-        </Button>
+        <MagneticButton>
+          <Button
+            size="lg"
+            className="cta-bounce bg-[#FB0000] text-white font-black px-8"
+            style={{ fontFamily: 'Nunito, sans-serif' }}
+            onClick={() => {
+              const el = document.getElementById("contact-form");
+              el?.scrollIntoView({ behavior: "smooth" });
+            }}
+            data-testid="button-scorecard-book-session"
+          >
+            Book My Free Strategy Session
+            <ArrowRight className="ml-2 h-5 w-5" />
+          </Button>
+        </MagneticButton>
         <Button
           variant="outline"
           size="lg"
@@ -666,6 +673,7 @@ export default function Contact() {
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[500px] rounded-full blur-3xl bg-[#47d8ff]/10" />
           <div className="absolute bottom-0 right-0 w-[500px] h-[400px] rounded-full blur-3xl bg-[#FB0000]/10" />
         </div>
+        <AuroraBackdrop opacity={0.1} />
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <Breadcrumbs
             className="mb-6 justify-center flex"
@@ -705,6 +713,7 @@ export default function Contact() {
         </div>
       </section>
 
+      <SectionDivider />
       {/* Path Cards */}
       <section className="py-20 bg-black">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -749,16 +758,18 @@ export default function Contact() {
                         </li>
                       ))}
                     </ul>
-                    <Button
-                      className="w-full cta-bounce bg-[#FB0000] text-white font-black mt-2"
-                      style={{ fontFamily: 'Nunito, sans-serif' }}
-                      asChild
-                      data-testid={`path-cta-${i}`}
-                    >
-                      <a href={path.anchor}>
-                        {path.cta} <ArrowRight className="ml-1 h-4 w-4" />
-                      </a>
-                    </Button>
+                    <MagneticButton className="w-full block mt-2">
+                      <Button
+                        className="w-full cta-bounce bg-[#FB0000] text-white font-black"
+                        style={{ fontFamily: 'Nunito, sans-serif' }}
+                        asChild
+                        data-testid={`path-cta-${i}`}
+                      >
+                        <a href={path.anchor}>
+                          {path.cta} <ArrowRight className="ml-1 h-4 w-4" />
+                        </a>
+                      </Button>
+                    </MagneticButton>
                     {path.secondary && (
                       <div className="pt-2 border-t border-white/10 text-xs text-[#AEA1EA] space-y-2">
                         <p>{path.secondary.text}</p>
@@ -806,6 +817,7 @@ export default function Contact() {
         </div>
       </section>
 
+      <SectionDivider color="#AEA1EA" />
       {/* What to Expect Process */}
       <section className="py-20 bg-black border-t border-white/5">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -864,6 +876,7 @@ export default function Contact() {
       </section>
 
       {/* Direct Contact Form */}
+      <SectionDivider color="#FB0000" />
       <section id="contact-form" className="py-20 bg-black border-t border-white/5">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
@@ -1105,17 +1118,19 @@ export default function Contact() {
                         </div>
                       )}
 
-                      <Button
-                        type="submit"
-                        size="lg"
-                        className="w-full cta-bounce bg-[#FB0000] text-white font-black text-base py-6"
-                        style={{ fontFamily: 'Nunito, sans-serif' }}
-                        disabled={form.formState.isSubmitting}
-                        data-testid="button-submit-contact"
-                      >
-                        <Send className="mr-2 h-5 w-5" />
-                        Send Message
-                      </Button>
+                      <MagneticButton className="w-full block">
+                        <Button
+                          type="submit"
+                          size="lg"
+                          className="w-full cta-bounce bg-[#FB0000] text-white font-black text-base py-6"
+                          style={{ fontFamily: 'Nunito, sans-serif' }}
+                          disabled={form.formState.isSubmitting}
+                          data-testid="button-submit-contact"
+                        >
+                          <Send className="mr-2 h-5 w-5" />
+                          Send Message
+                        </Button>
+                      </MagneticButton>
 
                       <p className="text-center text-xs text-[#AEA1EA]">
                         We respond within 1 business day. No spam. HIPAA-aware handling.

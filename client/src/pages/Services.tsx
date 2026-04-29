@@ -4,8 +4,11 @@ import { Card, CardContent } from "@/components/ui/card";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import { useSEO, breadcrumbJsonLd, SITE_URL } from "@/lib/useSEO";
 import { AnswerCapsule } from "@/components/effects/AnswerCapsule";
+import { AuroraBackdrop } from "@/components/effects/AuroraBackdrop";
 import { BeamCard } from "@/components/effects/BeamCard";
 import { CursorGlow } from "@/components/effects/CursorGlow";
+import { MagneticButton } from "@/components/effects/MagneticButton";
+import { SectionDivider } from "@/components/effects/SectionDivider";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import {
   CheckCircle2, ArrowRight, Star, Check, X, ChevronDown, ChevronUp,
@@ -389,6 +392,7 @@ export default function Services() {
           <img src={twoFemaleDocs} alt="" className="w-full h-full object-cover opacity-15" aria-hidden />
           <div className="absolute inset-0 bg-gradient-to-r from-black via-black/92 to-black/65" />
         </div>
+        <AuroraBackdrop opacity={0.1} />
 
         <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
           <motion.div
@@ -434,17 +438,19 @@ export default function Services() {
             </div>
 
             <div className="flex flex-wrap gap-4">
-              <Button
-                className="cta-bounce bg-[#FB0000] text-white font-black text-base px-8 py-6"
-                style={{ fontFamily: 'Nunito, sans-serif' }}
-                asChild
-                data-testid="hero-cta-assessment"
-              >
-                <Link href="/contact">
-                  Start With the Assessment
-                  <ArrowRight className="ml-2 h-5 w-5" />
-                </Link>
-              </Button>
+              <MagneticButton>
+                <Button
+                  className="cta-bounce bg-[#FB0000] text-white font-black text-base px-8 py-6"
+                  style={{ fontFamily: 'Nunito, sans-serif' }}
+                  asChild
+                  data-testid="hero-cta-assessment"
+                >
+                  <Link href="/contact">
+                    Start With the Assessment
+                    <ArrowRight className="ml-2 h-5 w-5" />
+                  </Link>
+                </Button>
+              </MagneticButton>
               <Button
                 variant="outline"
                 size="lg"
@@ -565,6 +571,7 @@ export default function Services() {
           </BeamCard>
         </div>
       </section>
+      <SectionDivider />
 
       {/* ===== ASSESSMENT SECTION ===== */}
       <section id="assessment" className="py-24 bg-black border-b border-white/5" aria-label="Practice Clarity and AI Readiness Assessment">
@@ -769,6 +776,7 @@ export default function Services() {
             viewport={{ once: true }} transition={{ duration: 0.6 }}
             className="mb-10"
           >
+            <BeamCard accent="#47d8ff" className="rounded-3xl">
             <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
               <CardContent className="p-8">
             <h3 className="text-lg font-black text-white mb-6" style={{ fontFamily: 'Nunito, sans-serif' }}>How the Assessment Works</h3>
@@ -821,6 +829,7 @@ export default function Services() {
             </div>
               </CardContent>
             </Card>
+            </BeamCard>
           </motion.div>
 
           {/* Clarity Guarantee */}
@@ -841,17 +850,19 @@ export default function Services() {
           </motion.div>
 
           <div className="flex flex-wrap gap-4">
-            <Button
-              className="cta-bounce bg-[#FB0000] text-white font-black px-8 py-6 text-base"
-              style={{ fontFamily: 'Nunito, sans-serif' }}
-              asChild
-              data-testid="assessment-cta"
-            >
-              <Link href="/contact">
-                Start My Assessment
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </Link>
-            </Button>
+            <MagneticButton>
+              <Button
+                className="cta-bounce bg-[#FB0000] text-white font-black px-8 py-6 text-base"
+                style={{ fontFamily: 'Nunito, sans-serif' }}
+                asChild
+                data-testid="assessment-cta"
+              >
+                <Link href="/contact">
+                  Start My Assessment
+                  <ArrowRight className="ml-2 h-5 w-5" />
+                </Link>
+              </Button>
+            </MagneticButton>
             <Button
               variant="outline"
               className="cta-bounce-lilac border-white bg-[#AEA1EA]/20 text-white font-black px-8 py-6 text-base"
@@ -1027,7 +1038,9 @@ export default function Services() {
 
           {/* Payment Calculator + CTA */}
           <div className="grid lg:grid-cols-2 gap-8 items-start">
-            <ImpactCalculator />
+            <BeamCard accent="#AEA1EA" className="rounded-3xl">
+              <ImpactCalculator />
+            </BeamCard>
             <div className="flex flex-col gap-6">
               <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
                 <CardContent className="p-6">
@@ -1221,7 +1234,9 @@ export default function Services() {
 
           {/* Core deliverables + payment calculator */}
           <div className="grid lg:grid-cols-2 gap-8 items-start mb-10">
-            <ExcelCalculator />
+            <BeamCard accent="#FB0000" className="rounded-3xl">
+              <ExcelCalculator />
+            </BeamCard>
             <div className="flex flex-col gap-5">
               <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
                 <CardContent className="p-6">
@@ -1248,22 +1263,25 @@ export default function Services() {
                 </div>
                 </CardContent>
               </Card>
-              <Button
-                className="cta-bounce bg-[#FB0000] text-white font-black px-8 py-6 text-base w-full"
-                style={{ fontFamily: 'Nunito, sans-serif' }}
-                asChild
-                data-testid="excel-cta"
-              >
-                <Link href="/contact">
-                  Apply for the EXCEL Partnership™
-                  <ArrowRight className="ml-2 h-5 w-5" />
-                </Link>
-              </Button>
+              <MagneticButton className="w-full block">
+                <Button
+                  className="cta-bounce bg-[#FB0000] text-white font-black px-8 py-6 text-base w-full"
+                  style={{ fontFamily: 'Nunito, sans-serif' }}
+                  asChild
+                  data-testid="excel-cta"
+                >
+                  <Link href="/contact">
+                    Apply for the EXCEL Partnership™
+                    <ArrowRight className="ml-2 h-5 w-5" />
+                  </Link>
+                </Button>
+              </MagneticButton>
               <p className="text-white/35 text-xs text-center">Assessment included · Quarterly on-site visits included · Most practices extend.</p>
             </div>
           </div>
         </div>
       </section>
+      <SectionDivider color="#FB0000" />
 
       {/* ===== PLAYGROUND SECTION ===== */}
       <section id="playground" className="py-24 bg-black border-b border-white/5" aria-label="Practice Professionals Playground">
@@ -1552,17 +1570,19 @@ export default function Services() {
           <div className="text-center">
             <p className="text-white/60 text-sm mb-6">Jennifer speaks and trains on AI, leadership, culture, and patient experience — for medical practices, associations, conferences, and healthcare organizations.</p>
             <div className="flex flex-wrap gap-4 justify-center">
-              <Button
-                className="cta-bounce bg-[#FB0000] text-white font-black px-10 py-6 text-base"
-                style={{ fontFamily: 'Nunito, sans-serif' }}
-                asChild
-                data-testid="blueprint-cta-book"
-              >
-                <Link href="/contact">
-                  Book Jennifer for Your Organization
-                  <ArrowRight className="ml-2 h-5 w-5" />
-                </Link>
-              </Button>
+              <MagneticButton>
+                <Button
+                  className="cta-bounce bg-[#FB0000] text-white font-black px-10 py-6 text-base"
+                  style={{ fontFamily: 'Nunito, sans-serif' }}
+                  asChild
+                  data-testid="blueprint-cta-book"
+                >
+                  <Link href="/contact">
+                    Book Jennifer for Your Organization
+                    <ArrowRight className="ml-2 h-5 w-5" />
+                  </Link>
+                </Button>
+              </MagneticButton>
               <Button
                 variant="outline"
                 className="cta-bounce-lilac border-white bg-[#AEA1EA]/20 text-white font-black px-8 py-6"
@@ -1638,13 +1658,15 @@ export default function Services() {
                 <tr>
                   <td colSpan={3}></td>
                   <td className="px-4 py-4 bg-[#FB0000]/10 rounded-b-xl border-x border-b border-[#FB0000]/25">
-                    <Button
-                      className="cta-bounce bg-[#FB0000] text-white font-black w-full px-8 py-5"
-                      asChild
-                      data-testid="compare-cta"
-                    >
-                      <Link href="/contact">Begin →</Link>
-                    </Button>
+                    <MagneticButton className="w-full block">
+                      <Button
+                        className="cta-bounce bg-[#FB0000] text-white font-black w-full px-8 py-5"
+                        asChild
+                        data-testid="compare-cta"
+                      >
+                        <Link href="/contact">Begin →</Link>
+                      </Button>
+                    </MagneticButton>
                   </td>
                 </tr>
               </tbody>
@@ -1657,6 +1679,7 @@ export default function Services() {
         </div>
       </section>
 
+      <SectionDivider />
       {/* ===== FAQ ===== */}
       <section className="py-20 bg-black" aria-label="FAQ">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1706,17 +1729,19 @@ export default function Services() {
             </h3>
             <p className="text-white/55 mb-8">The Assessment is the fastest path to clarity — and clarity is the first step to transformation.</p>
             <div className="flex flex-wrap gap-4 justify-center">
-              <Button
-                className="cta-bounce bg-[#FB0000] text-white font-black px-10 py-6 text-base"
-                style={{ fontFamily: 'Nunito, sans-serif' }}
-                asChild
-                data-testid="final-cta-assessment"
-              >
-                <Link href="/contact">
-                  Start My Assessment
-                  <ArrowRight className="ml-2 h-5 w-5" />
-                </Link>
-              </Button>
+              <MagneticButton>
+                <Button
+                  className="cta-bounce bg-[#FB0000] text-white font-black px-10 py-6 text-base"
+                  style={{ fontFamily: 'Nunito, sans-serif' }}
+                  asChild
+                  data-testid="final-cta-assessment"
+                >
+                  <Link href="/contact">
+                    Start My Assessment
+                    <ArrowRight className="ml-2 h-5 w-5" />
+                  </Link>
+                </Button>
+              </MagneticButton>
               <Button
                 variant="outline"
                 className="cta-bounce-lilac border-white bg-[#AEA1EA]/20 text-white font-black px-8 py-6"

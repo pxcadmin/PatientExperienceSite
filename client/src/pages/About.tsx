@@ -4,6 +4,9 @@ import { ArrowRight, Heart, Lightbulb, Shield, Users, Rocket, Award, HandHeart, 
 import { Link } from "wouter";
 import { useSEO, breadcrumbJsonLd, SITE_URL } from "@/lib/useSEO";
 import { AnswerCapsule } from "@/components/effects/AnswerCapsule";
+import { AuroraBackdrop } from "@/components/effects/AuroraBackdrop";
+import { MagneticButton } from "@/components/effects/MagneticButton";
+import { SectionDivider } from "@/components/effects/SectionDivider";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 
 import jenniferBlue from "@assets/lower_size_blue_pretty_1765984670933.png";
@@ -95,8 +98,9 @@ export default function About() {
   return (
     <div className="flex flex-col">
       {/* Hero Section - BLACK background */}
-      <section className="relative py-20 bg-black">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="relative py-20 bg-black overflow-hidden">
+        <AuroraBackdrop opacity={0.1} />
+        <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <Breadcrumbs
             className="mb-6 justify-center flex"
             items={[{ label: "About", href: "/about" }]}
@@ -132,6 +136,7 @@ export default function About() {
         </div>
       </section>
 
+      <SectionDivider />
       {/* Origin Story - WHITE background with image */}
       <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -330,6 +335,7 @@ export default function About() {
         </div>
       </section>
 
+      <SectionDivider color="#AEA1EA" />
       {/* What Makes Us Different - WHITE background */}
       <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -352,6 +358,7 @@ export default function About() {
         </div>
       </section>
 
+      <SectionDivider color="#FB0000" />
       {/* CTA Section - BLACK background */}
       <section className="py-20 bg-black">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -362,18 +369,20 @@ export default function About() {
             Join the growing community of medical practices that have discovered the power of The Unified PXC System.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button
-              size="lg"
-              className="cta-bounce bg-[#FB0000] text-white font-black text-base px-8 py-5"
-              style={{ fontFamily: 'Nunito, sans-serif' }}
-              asChild
-              data-testid="button-book-session-about"
-            >
-              <Link href="/contact">
-                Book Your Free Strategy Session
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </Link>
-            </Button>
+            <MagneticButton>
+              <Button
+                size="lg"
+                className="cta-bounce bg-[#FB0000] text-white font-black text-base px-8 py-5"
+                style={{ fontFamily: 'Nunito, sans-serif' }}
+                asChild
+                data-testid="button-book-session-about"
+              >
+                <Link href="/contact">
+                  Book Your Free Strategy Session
+                  <ArrowRight className="ml-2 h-5 w-5" />
+                </Link>
+              </Button>
+            </MagneticButton>
             <Button
               size="lg"
               variant="outline"
