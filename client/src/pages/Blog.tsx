@@ -5,6 +5,7 @@ import { Calendar, ArrowRight, User } from "lucide-react";
 import { Link } from "wouter";
 import { useSEO, breadcrumbJsonLd } from "@/lib/useSEO";
 import { AnswerCapsule } from "@/components/effects/AnswerCapsule";
+import { BeamCard } from "@/components/effects/BeamCard";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 
 const samplePosts = [
@@ -146,42 +147,44 @@ export default function Blog() {
             <div className="mb-4">
               <Badge className="mb-2 bg-[#FB0000] text-white">Featured Article</Badge>
             </div>
-            <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
-              <div className="grid md:grid-cols-2 gap-6">
-                <div className="bg-[#AEA1EA]/10 rounded-l-lg flex items-center justify-center p-12">
-                  <div className="w-20 h-20 rounded-2xl bg-[#FB0000]/15 border border-[#FB0000]/30 flex items-center justify-center">
-                    <User className="h-10 w-10 text-[#FB0000]" />
-                  </div>
-                </div>
-                <div className="p-6 flex flex-col justify-center">
-                  <Badge className="w-fit mb-2 bg-[#47d8ff] text-black">{samplePosts[0].category}</Badge>
-                  <h2 className="text-3xl font-bold mb-4 text-white">{samplePosts[0].title}</h2>
-                  <p className="text-white/70 mb-6">{samplePosts[0].excerpt}</p>
-                  <div className="flex items-center gap-4 text-sm text-white/60 mb-6 flex-wrap">
-                    <div className="flex items-center gap-1">
-                      <User className="h-4 w-4" />
-                      <span>{samplePosts[0].author}</span>
-                    </div>
-                    <div className="flex items-center gap-1">
-                      <Calendar className="h-4 w-4" />
-                      <span>{samplePosts[0].publishedDate.toLocaleDateString()}</span>
+            <BeamCard cyan>
+              <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
+                <div className="grid md:grid-cols-2 gap-6">
+                  <div className="bg-[#AEA1EA]/10 rounded-l-lg flex items-center justify-center p-12">
+                    <div className="w-20 h-20 rounded-2xl bg-[#FB0000]/15 border border-[#FB0000]/30 flex items-center justify-center">
+                      <User className="h-10 w-10 text-[#FB0000]" />
                     </div>
                   </div>
-                  <Button
-                    size="lg"
-                    className="w-fit cta-bounce bg-[#FB0000] text-white font-black"
-                    style={{ fontFamily: 'Nunito, sans-serif' }}
-                    asChild
-                    data-testid="button-read-featured"
-                  >
-                    <Link href={`/blog/${samplePosts[0].slug}`}>
-                      Read Article
-                      <ArrowRight className="ml-2 h-4 w-4" />
-                    </Link>
-                  </Button>
+                  <div className="p-6 flex flex-col justify-center">
+                    <Badge className="w-fit mb-2 bg-[#47d8ff] text-black">{samplePosts[0].category}</Badge>
+                    <h2 className="text-3xl font-bold mb-4 text-white">{samplePosts[0].title}</h2>
+                    <p className="text-white/70 mb-6">{samplePosts[0].excerpt}</p>
+                    <div className="flex items-center gap-4 text-sm text-white/60 mb-6 flex-wrap">
+                      <div className="flex items-center gap-1">
+                        <User className="h-4 w-4" />
+                        <span>{samplePosts[0].author}</span>
+                      </div>
+                      <div className="flex items-center gap-1">
+                        <Calendar className="h-4 w-4" />
+                        <span>{samplePosts[0].publishedDate.toLocaleDateString()}</span>
+                      </div>
+                    </div>
+                    <Button
+                      size="lg"
+                      className="w-fit cta-bounce bg-[#FB0000] text-white font-black"
+                      style={{ fontFamily: 'Nunito, sans-serif' }}
+                      asChild
+                      data-testid="button-read-featured"
+                    >
+                      <Link href={`/blog/${samplePosts[0].slug}`}>
+                        Read Article
+                        <ArrowRight className="ml-2 h-4 w-4" />
+                      </Link>
+                    </Button>
+                  </div>
                 </div>
-              </div>
-            </Card>
+              </Card>
+            </BeamCard>
           </div>
         </section>
       )}
@@ -192,48 +195,49 @@ export default function Blog() {
           <h2 className="text-3xl font-bold mb-8 text-white">Latest Articles</h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {samplePosts.filter(p => !p.featured).map((post) => (
-              <Card
-                key={post.id}
-                className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300 flex flex-col"
-                data-testid={`card-post-${post.id}`}
-              >
-                <div className="bg-[#AEA1EA]/10 border-b border-[#AEA1EA]/20 h-48 rounded-t-lg flex items-center justify-center">
-                  <div className="w-16 h-16 rounded-2xl bg-[#FB0000]/15 border border-[#FB0000]/30 flex items-center justify-center">
-                    <Calendar className="h-8 w-8 text-[#FB0000]" />
-                  </div>
-                </div>
-                <CardHeader>
-                  <Badge className="w-fit mb-2 bg-[#47d8ff] text-black">{post.category}</Badge>
-                  <CardTitle className="line-clamp-2 text-white">{post.title}</CardTitle>
-                  <CardDescription className="line-clamp-3 text-[#AEA1EA]">{post.excerpt}</CardDescription>
-                </CardHeader>
-                <CardContent className="mt-auto">
-                  <div className="flex items-center gap-4 text-sm text-[#AEA1EA] flex-wrap">
-                    <div className="flex items-center gap-1">
-                      <User className="h-4 w-4" />
-                      <span>{post.author}</span>
-                    </div>
-                    <div className="flex items-center gap-1">
-                      <Calendar className="h-4 w-4" />
-                      <span>{post.publishedDate.toLocaleDateString()}</span>
+              <BeamCard key={post.id} cyan className="h-full">
+                <Card
+                  className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300 flex flex-col h-full"
+                  data-testid={`card-post-${post.id}`}
+                >
+                  <div className="bg-[#AEA1EA]/10 border-b border-[#AEA1EA]/20 h-48 rounded-t-lg flex items-center justify-center">
+                    <div className="w-16 h-16 rounded-2xl bg-[#FB0000]/15 border border-[#FB0000]/30 flex items-center justify-center">
+                      <Calendar className="h-8 w-8 text-[#FB0000]" />
                     </div>
                   </div>
-                </CardContent>
-                <CardFooter>
-                  <Button
-                    variant="outline"
-                    className="w-full cta-bounce-lilac border-white bg-[#AEA1EA]/20 text-white font-black"
-                    style={{ fontFamily: 'Nunito, sans-serif' }}
-                    asChild
-                    data-testid={`button-read-${post.id}`}
-                  >
-                    <Link href={`/blog/${post.slug}`}>
-                      Read More
-                      <ArrowRight className="ml-2 h-4 w-4" />
-                    </Link>
-                  </Button>
-                </CardFooter>
-              </Card>
+                  <CardHeader>
+                    <Badge className="w-fit mb-2 bg-[#47d8ff] text-black">{post.category}</Badge>
+                    <CardTitle className="line-clamp-2 text-white">{post.title}</CardTitle>
+                    <CardDescription className="line-clamp-3 text-[#AEA1EA]">{post.excerpt}</CardDescription>
+                  </CardHeader>
+                  <CardContent className="mt-auto">
+                    <div className="flex items-center gap-4 text-sm text-[#AEA1EA] flex-wrap">
+                      <div className="flex items-center gap-1">
+                        <User className="h-4 w-4" />
+                        <span>{post.author}</span>
+                      </div>
+                      <div className="flex items-center gap-1">
+                        <Calendar className="h-4 w-4" />
+                        <span>{post.publishedDate.toLocaleDateString()}</span>
+                      </div>
+                    </div>
+                  </CardContent>
+                  <CardFooter>
+                    <Button
+                      variant="outline"
+                      className="w-full cta-bounce-lilac border-white bg-[#AEA1EA]/20 text-white font-black"
+                      style={{ fontFamily: 'Nunito, sans-serif' }}
+                      asChild
+                      data-testid={`button-read-${post.id}`}
+                    >
+                      <Link href={`/blog/${post.slug}`}>
+                        Read More
+                        <ArrowRight className="ml-2 h-4 w-4" />
+                      </Link>
+                    </Button>
+                  </CardFooter>
+                </Card>
+              </BeamCard>
             ))}
           </div>
         </div>

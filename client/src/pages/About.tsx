@@ -5,6 +5,7 @@ import { Link } from "wouter";
 import { useSEO, breadcrumbJsonLd, SITE_URL } from "@/lib/useSEO";
 import { AnswerCapsule } from "@/components/effects/AnswerCapsule";
 import { AuroraBackdrop } from "@/components/effects/AuroraBackdrop";
+import { BeamCard } from "@/components/effects/BeamCard";
 import { MagneticButton } from "@/components/effects/MagneticButton";
 import { SectionDivider } from "@/components/effects/SectionDivider";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
@@ -321,15 +322,17 @@ export default function About() {
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {brandValues.map((value, i) => (
-              <Card key={i} className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
-                <CardHeader>
-                  <value.icon className="h-12 w-12 text-[#FB0000] mb-4" />
-                  <CardTitle className="text-white">{value.title}</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-[#AEA1EA]">{value.desc}</p>
-                </CardContent>
-              </Card>
+              <BeamCard key={i} accent="#AEA1EA" className="h-full">
+                <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300 h-full">
+                  <CardHeader>
+                    <value.icon className="h-12 w-12 text-[#FB0000] mb-4" />
+                    <CardTitle className="text-white">{value.title}</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <p className="text-[#AEA1EA]">{value.desc}</p>
+                  </CardContent>
+                </Card>
+              </BeamCard>
             ))}
           </div>
         </div>
@@ -345,14 +348,16 @@ export default function About() {
 
           <div className="space-y-6">
             {edgeCards.map((card, i) => (
-              <Card key={i} className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
-                <CardHeader>
-                  <CardTitle className="text-[#FB0000]">{card.title}</CardTitle>
-                </CardHeader>
-                <CardContent className="text-white/70">
-                  {card.body}
-                </CardContent>
-              </Card>
+              <BeamCard key={i} accent="#AEA1EA">
+                <Card className="bg-black border border-[#AEA1EA]/20 card-glow-lilac hover-elevate transition-all duration-300">
+                  <CardHeader>
+                    <CardTitle className="text-[#FB0000]">{card.title}</CardTitle>
+                  </CardHeader>
+                  <CardContent className="text-white/70">
+                    {card.body}
+                  </CardContent>
+                </Card>
+              </BeamCard>
             ))}
           </div>
         </div>
