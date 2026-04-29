@@ -99,7 +99,15 @@ export default function Home() {
     ],
   });
 
-  const [openFaq, setOpenFaq] = useState<number | null>(null);
+  const [openFaqs, setOpenFaqs] = useState<Set<number>>(new Set());
+  const toggleFaq = useCallback((i: number) => {
+    setOpenFaqs(prev => {
+      const next = new Set(prev);
+      if (next.has(i)) next.delete(i);
+      else next.add(i);
+      return next;
+    });
+  }, []);
   const [carouselIndex, setCarouselIndex] = useState(0);
   const touchStartX = useRef<number>(0);
 
@@ -1386,33 +1394,44 @@ export default function Home() {
           </div>
 
           <div className="space-y-3">
-            {faqData.map(({ q, a }, i) => (
-              <div
-                key={i}
-                className="card-glow-lilac bg-black border border-white/10 rounded-xl overflow-hidden hover:border-[#AEA1EA]/30 transition-all duration-300"
-                data-testid={`faq-item-${i}`}
-              >
-                <button
-                  className="w-full flex items-start justify-between gap-4 p-5 text-left"
-                  onClick={() => setOpenFaq(openFaq === i ? null : i)}
-                  aria-expanded={openFaq === i}
-                  data-testid={`faq-toggle-${i}`}
+            {faqData.map(({ q, a }, i) => {
+              const isOpen = openFaqs.has(i);
+              return (
+                <div
+                  key={i}
+                  className="card-glow-lilac bg-black border border-white/10 rounded-xl overflow-hidden hover:border-[#AEA1EA]/30 transition-all duration-300"
+                  data-testid={`faq-item-${i}`}
                 >
-                  <span className="text-white font-bold text-sm leading-relaxed flex-grow">{q}</span>
-                  <div className="flex-shrink-0 mt-0.5">
-                    {openFaq === i
-                      ? <ChevronUp className="h-5 w-5 text-[#47d8ff]" />
-                      : <ChevronDown className="h-5 w-5 text-[#AEA1EA]" />
-                    }
+                  <button
+                    id={`faq-toggle-${i}`}
+                    className="w-full flex items-start justify-between gap-4 p-5 text-left"
+                    onClick={() => toggleFaq(i)}
+                    aria-expanded={isOpen}
+                    aria-controls={`faq-answer-${i}`}
+                    data-testid={`faq-toggle-${i}`}
+                  >
+                    <span className="text-white font-bold text-sm leading-relaxed flex-grow">{q}</span>
+                    <div className="flex-shrink-0 mt-0.5">
+                      {isOpen
+                        ? <ChevronUp className="h-5 w-5 text-[#47d8ff]" />
+                        : <ChevronDown className="h-5 w-5 text-[#AEA1EA]" />
+                      }
+                    </div>
+                  </button>
+                  <div
+                    id={`faq-answer-${i}`}
+                    role="region"
+                    aria-labelledby={`faq-toggle-${i}`}
+                    className={`grid transition-all duration-300 ease-in-out ${isOpen ? "grid-rows-[1fr] border-t border-white/5" : "grid-rows-[0fr]"}`}
+                    data-testid={`faq-answer-${i}`}
+                  >
+                    <div className="overflow-hidden">
+                      <p className={`text-white/75 text-sm leading-relaxed px-5 ${isOpen ? "pt-4 pb-5" : ""}`}>{a}</p>
+                    </div>
                   </div>
-                </button>
-                {openFaq === i && (
-                  <div className="px-5 pb-5 border-t border-white/5">
-                    <p className="text-white/75 text-sm leading-relaxed pt-4">{a}</p>
-                  </div>
-                )}
-              </div>
-            ))}
+                </div>
+              );
+            })}
           </div>
 
           <div className="text-center mt-12">
