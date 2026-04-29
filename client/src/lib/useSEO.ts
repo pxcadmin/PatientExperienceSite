@@ -128,3 +128,29 @@ export function faqJsonLd(faqs: { question: string; answer: string }[]) {
     })),
   };
 }
+
+export interface HowToStep {
+  name: string;
+  text: string;
+  url?: string;
+}
+
+export function howToJsonLd(
+  name: string,
+  description: string,
+  steps: HowToStep[]
+) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    name,
+    description,
+    step: steps.map((s, i) => ({
+      "@type": "HowToStep",
+      position: i + 1,
+      name: s.name,
+      text: s.text,
+      ...(s.url ? { url: s.url.startsWith("http") ? s.url : `${SITE_URL}${s.url}` } : {}),
+    })),
+  };
+}

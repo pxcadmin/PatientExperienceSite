@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
-import { useSEO, breadcrumbJsonLd, SITE_URL } from "@/lib/useSEO";
+import { useSEO, breadcrumbJsonLd, howToJsonLd, SITE_URL } from "@/lib/useSEO";
 import { AnswerCapsule } from "@/components/effects/AnswerCapsule";
 import { AuroraBackdrop } from "@/components/effects/AuroraBackdrop";
 import { BeamCard } from "@/components/effects/BeamCard";
@@ -342,6 +342,37 @@ export default function Services() {
         { name: "Home", path: "/" },
         { name: "Services", path: "/services" },
       ]),
+      howToJsonLd(
+        "How to Transform an Independent Medical Practice with the Unified PXC System™",
+        "The five-step PXC engagement journey — Diagnosis, IMPACT Blueprint™, EXCEL Partnership™, Practice Professionals Playground™, and AI Blueprint Day™ — that takes an independent medical practice from reactive operations to AI-powered, people-led excellence. Led by Jennifer Radu, fCAIOX, and backed by the Self-Funding Guarantee — Contractual.",
+        [
+          {
+            name: "Diagnosis — Practice Clarity & AI Readiness Assessment™",
+            text: "Begin with a dual-purpose diagnostic that evaluates your practice operations AND your AI readiness in one engagement. You receive a 10-domain AI Readiness Score™, a dollar-specific Lost Revenue & Wasted Time Report based on your actual numbers, a custom AI Integration Opportunity Map with 10–15 use cases for your practice, and a Medical Practice AI Governance Starter Kit. Available 1- or 2-day virtual or 1- to 3-day onsite, with a Clarity Guarantee — full refund if it does not deliver clarity.",
+            url: "/services#assessment",
+          },
+          {
+            name: "IMPACT Blueprint™ — 3–4 Month Fractional Chief AI Experience Officer Engagement",
+            text: "Engage Jennifer Radu as your Fractional Chief AI Experience Officer (fCAIOX) for 3–4 months at $8,500–$12,500/month. The engagement includes 2–3 custom AI tool / GPT / automation builds tailored to Diagnosis findings, an AI Champions Program, an AI Governance Framework setup, a Monthly AI Experience Scorecard, and core transformation deliverables across leadership, culture, and operations. Backed by the Self-Funding Guarantee — Contractual: documented savings exceed your investment within 6 months, in writing.",
+            url: "/services#impact",
+          },
+          {
+            name: "EXCEL Transformation Partnership™ — 12-Month Embedded Transformation",
+            text: "Continue with the full 12-month embedded engagement at $13,500–$17,500/month. Jennifer deploys the PXC AI Experience OS into your practice's existing tools (EHR, Slack/Teams, scheduling), builds the AI orchestration layer for your specific workflows, and serves as your accountable C-suite partner for the full year. Includes quarterly on-site visits and is backed by the same Self-Funding Guarantee — Contractual.",
+            url: "/services#excel",
+          },
+          {
+            name: "Practice Professionals Playground™ — Ongoing Monthly Membership",
+            text: "Sustain the transformation with a private monthly community for practice managers, office managers, physician owners, and team leads. Members get early access to every AI tool and GPT Jennifer builds, monthly AI office hours, done-for-you templates, monthly training, and hot seat coaching. Founding member rate $99/month (locked permanently) vs. $197/month standard.",
+            url: "/services#playground",
+          },
+          {
+            name: "AI Blueprint Day™ — Hands-On Workshop for Groups & Associations",
+            text: "Bring the methodology to your association, hospital system, or conference with a customized one-day working session. Participants leave with a custom AI Integration Opportunity Map for the group and a 90-Day Implementation Roadmap — not a generic AI keynote. Available nationwide.",
+            url: "/services#blueprint-day",
+          },
+        ]
+      ),
       {
         "@context": "https://schema.org",
         "@type": "ItemList",
