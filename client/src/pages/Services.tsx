@@ -336,6 +336,7 @@ export default function Services() {
     title: "Services & Offer Stack | Patient eXperience Consulting (PXC) — AI-Powered Medical Practice Solutions in Bradenton, FL",
     description: "Explore PXC's full offer stack: Practice Clarity & AI Readiness Assessment™, PXC IMPACT Blueprint™, EXCEL Transformation Partnership™, Practice Professionals Playground™, and AI Blueprint Day™. AI-powered medical practice consulting backed by the Self-Funding Guarantee — Contractual: documented savings exceed your investment within 6 months, in writing. Founded by Jennifer Radu, fCAIOX, in Bradenton, FL. Serving Sarasota, Manatee County, all 16 Central + Southern Florida counties — and nationwide.",
     path: "/services",
+    ogImage: `${SITE_URL}/og/services.jpg`,
     keywords: "medical practice consulting services, Practice Clarity & AI Readiness Assessment, PXC IMPACT Blueprint, EXCEL Transformation Partnership, Practice Professionals Playground, AI Blueprint Day, Self-Funding Guarantee Contractual, healthcare AI integration, medical practice management Florida, patient experience services, Bradenton FL medical practice consulting, Sarasota healthcare consultant, Manatee County medical practice AI, Central Florida medical consulting, Southern Florida healthcare consulting, Jennifer Radu fCAIOX",
     jsonLd: [
       breadcrumbJsonLd([

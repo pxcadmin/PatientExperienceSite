@@ -23,6 +23,7 @@ export default function About() {
     title: "About Jennifer Radu, fCAIOX | Founder of Patient eXperience Consulting (PXC) — Bradenton, FL",
     description: "Meet Jennifer Radu, Founder & Fractional Chief AI Experience Officer (fCAIOX) of Patient eXperience Consulting in Bradenton, FL. 21+ years rebuilding medical practices through the Triple Perspective lens (Educator, Operator, Patient — 6 surgeries) and the AI-powered Unified PXC System™. Creator of the Practice Clarity & AI Readiness Assessment™, PXC IMPACT Blueprint™, EXCEL Transformation Partnership™, and Practice Professionals Playground™. Backed by the Self-Funding Guarantee — Contractual. Serving Sarasota, Manatee County, and all 16 Central + Southern Florida counties — plus nationwide.",
     path: "/about",
+    ogImage: `${SITE_URL}/og/about.jpg`,
     keywords: "Jennifer Radu, fCAIOX, fractional Chief AI Experience Officer, Patient eXperience Consulting founder, healthcare consultant Florida, medical practice management expert, Triple Perspective, CPPM, Bradenton FL healthcare consultant, Sarasota medical practice consultant, Manatee County healthcare consulting, Self-Funding Guarantee Contractual, Practice Clarity & AI Readiness Assessment, PXC IMPACT Blueprint, EXCEL Transformation Partnership, Practice Professionals Playground, Unified PXC System, Central Florida medical consulting, Southern Florida healthcare consulting",
     jsonLd: [
       breadcrumbJsonLd([
