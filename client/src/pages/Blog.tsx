@@ -6,6 +6,9 @@ import { Link } from "wouter";
 import { useSEO, breadcrumbJsonLd } from "@/lib/useSEO";
 import { AnswerCapsule } from "@/components/effects/AnswerCapsule";
 import { BeamCard } from "@/components/effects/BeamCard";
+import { AuroraBackdrop } from "@/components/effects/AuroraBackdrop";
+import { MagneticButton } from "@/components/effects/MagneticButton";
+import { SectionDivider } from "@/components/effects/SectionDivider";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 
 const samplePosts = [
@@ -94,8 +97,9 @@ export default function Blog() {
   return (
     <div className="flex flex-col">
       {/* Hero Section - BLACK background */}
-      <section className="relative py-20 bg-black">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="relative py-20 bg-black overflow-hidden">
+        <AuroraBackdrop opacity={0.1} />
+        <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <Breadcrumbs
             className="mb-6 justify-center flex"
             items={[{ label: "Blog", href: "/blog" }]}
@@ -117,6 +121,8 @@ export default function Blog() {
           </div>
         </div>
       </section>
+
+      <SectionDivider />
 
       {/* Category Filter - WHITE background */}
       <section className="py-8 bg-white border-b border-[#AEA1EA]/30">
@@ -169,18 +175,20 @@ export default function Blog() {
                         <span>{samplePosts[0].publishedDate.toLocaleDateString()}</span>
                       </div>
                     </div>
-                    <Button
-                      size="lg"
-                      className="w-fit cta-bounce bg-[#FB0000] text-white font-black"
-                      style={{ fontFamily: 'Nunito, sans-serif' }}
-                      asChild
-                      data-testid="button-read-featured"
-                    >
-                      <Link href={`/blog/${samplePosts[0].slug}`}>
-                        Read Article
-                        <ArrowRight className="ml-2 h-4 w-4" />
-                      </Link>
-                    </Button>
+                    <MagneticButton>
+                      <Button
+                        size="lg"
+                        className="w-fit cta-bounce bg-[#FB0000] text-white font-black"
+                        style={{ fontFamily: 'Nunito, sans-serif' }}
+                        asChild
+                        data-testid="button-read-featured"
+                      >
+                        <Link href={`/blog/${samplePosts[0].slug}`}>
+                          Read Article
+                          <ArrowRight className="ml-2 h-4 w-4" />
+                        </Link>
+                      </Button>
+                    </MagneticButton>
                   </div>
                 </div>
               </Card>
@@ -188,6 +196,8 @@ export default function Blog() {
           </div>
         </section>
       )}
+
+      <SectionDivider color="#AEA1EA" />
 
       {/* Blog Grid - BLACK background */}
       <section className="py-12 pb-20 bg-black">
@@ -243,6 +253,8 @@ export default function Blog() {
         </div>
       </section>
 
+      <SectionDivider color="#FB0000" />
+
       {/* Newsletter CTA - WHITE background */}
       <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -259,14 +271,16 @@ export default function Blog() {
               className="flex h-10 w-full rounded-md border border-[#AEA1EA]/40 bg-white px-3 py-2 text-sm text-black placeholder:text-black/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FB0000] focus-visible:ring-offset-2"
               data-testid="input-newsletter-email"
             />
-            <Button
-              size="lg"
-              className="whitespace-nowrap cta-bounce bg-[#FB0000] text-white font-black"
-              style={{ fontFamily: 'Nunito, sans-serif' }}
-              data-testid="button-subscribe"
-            >
-              Subscribe
-            </Button>
+            <MagneticButton>
+              <Button
+                size="lg"
+                className="whitespace-nowrap cta-bounce bg-[#FB0000] text-white font-black"
+                style={{ fontFamily: 'Nunito, sans-serif' }}
+                data-testid="button-subscribe"
+              >
+                Subscribe
+              </Button>
+            </MagneticButton>
           </div>
         </div>
       </section>
